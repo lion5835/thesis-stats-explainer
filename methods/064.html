@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 64 項</p><h1>64. 線性模型與異質變異穩健標準誤</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>線性模型；異質變異穩健標準誤；傳統標準誤</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四第四階段：前後期變化分析</dd><dt>出現位置</dt><dd>附錄五，附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 64 項</p><h1>64. 線性模型與異質變異穩健標準誤</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>線性模型；異質變異穩健標準誤；傳統標準誤</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四第四階段：前後期變化分析</dd><dt>出現位置</dt><dd>附錄五，附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>一般線性迴歸假設「誤差大小到處都一樣」，如果資料誤差忽大忽小，怎麼避免標準誤算錯？</dd>
 <dt>大概怎麼做</dt><dd>套用異質變異穩健標準誤（robust standard errors，如 HC 估計量），在誤差不均勻時修正 p 值；但小樣本下某些穩健標準誤可能因離群值而過度收窄，所以論文同時與傳統標準誤及排除離群值後交叉比對。</dd>
 <dt>為什麼用它</dt><dd>作為穩健性把關：確認表面顯著的線性模型結果不是來自單一估計方式或少數離群點的幻覺。</dd>
 <dt>方法清單中的白話說明</dt><dd>線性模型用直線關係描述資料。當每位病人資料的波動大小不同時，穩健標準誤用來調整不確定性的估計。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>用一條直線描述讀書時間和成績，但高分同學的成績比較分散、低分同學比較集中；計算不確定性時要考慮這種分散程度不同。</p></article><article class="card analogy"><h3>比喻 2</h3><p>測量不同距離時，近距離誤差小、遠距離誤差大，估計直線的可靠程度時不能假設每個點的誤差都一樣。</p></article><article class="card analogy"><h3>比喻 3</h3><p>商店規模越大，營業額的波動可能越大；畫出規模和營業額的直線關係後，要用能容許波動不一致的方法估計誤差。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第四階段：特質層級與前後期變化之穩健性把關）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>用一條直線描述讀書時間和成績，但高分同學的成績比較分散、低分同學比較集中；計算不確定性時要考慮這種分散程度不同。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/064-1.jpg" aria-label="線性模型與異質變異穩健標準誤：生活比喻 1">
+<source src="../media/analogies/videos/064-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:31｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「線性模型與異質變異穩健標準誤」。用一條直線描述讀書時間和成績，但高分同學的成績比較分散、低分同學比較集中；計算不確定性時要考慮這種分散程度不同。如果有些地方的誤差大、有些地方的誤差小，計算結果的不確定性時就要考慮這一點。</p><a href="../media/analogies/subtitles/064-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>測量不同距離時，近距離誤差小、遠距離誤差大，估計直線的可靠程度時不能假設每個點的誤差都一樣。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/064-2.jpg" aria-label="線性模型與異質變異穩健標準誤：生活比喻 2">
+<source src="../media/analogies/videos/064-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「線性模型與異質變異穩健標準誤」。測量不同距離時，近距離誤差小、遠距離誤差大，估計直線的可靠程度時不能假設每個點的誤差都一樣。如果有些地方的誤差大、有些地方的誤差小，計算結果的不確定性時就要考慮這一點。</p><a href="../media/analogies/subtitles/064-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>商店規模越大，營業額的波動可能越大；畫出規模和營業額的直線關係後，要用能容許波動不一致的方法估計誤差。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/064-3.jpg" aria-label="線性模型與異質變異穩健標準誤：生活比喻 3">
+<source src="../media/analogies/videos/064-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:30｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「線性模型與異質變異穩健標準誤」。商店規模越大，營業額的波動可能越大；畫出規模和營業額的直線關係後，要用能容許波動不一致的方法估計誤差。如果有些地方的誤差大、有些地方的誤差小，計算結果的不確定性時就要考慮這一點。</p><a href="../media/analogies/subtitles/064-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第四階段：特質層級與前後期變化之穩健性把關）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設四（第四階段：特質層級與前後期變化之穩健性把關）</dd>
 <dt>比較、描述或預測的對象</dt><dd>在第四階段線性模型中發現以異質變異穩健標準誤計算時出現顯著結果，隨即換用傳統標準誤並排除離群值重算檢驗</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>受試者平均 n = 28（40 項）；前後期變化 n = 23（40 項）</dd>

@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-09.html">第 9 類：重抽樣與置換檢定</a> › 第 89 項</p><h1>89. 受試者層級拔靴法</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>bootstrap；受試者 bootstrap；受試者叢集 bootstrap</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一至三：估計 ICC、相關差值與模型效能的信賴區間</dd><dt>出現位置</dt><dd>第三章第五節，第 34–35 頁；附圖 2-2（第 120 頁）；附圖 3-2（第 123 頁）；附圖 4-1（第 125 頁）；附表 4-3（第 128 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-09.html">第 9 類：重抽樣與置換檢定</a> › 第 89 項</p><h1>89. 受試者層級拔靴法</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>bootstrap；受試者 bootstrap；受試者叢集 bootstrap</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一至三：估計 ICC、相關差值與模型效能的信賴區間</dd><dt>出現位置</dt><dd>第三章第五節，第 34–35 頁；附圖 2-2（第 120 頁）；附圖 3-2（第 123 頁）；附圖 4-1（第 125 頁）；附表 4-3（第 128 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>每位病人有很多個夜晚（叢集資料），套用一般公式算信賴區間會因為忽略「同一人多晚不獨立」而過窄，怎麼辦？</dd>
 <dt>大概怎麼做</dt><dd>把「整位病人（連同他全部夜晚）」當作一包不可拆散的單位，有放回地隨機重抽 26 人（重複 2,000 次），每次重算 ρ、AUROC 或差值 Δρ，取這 2,000 次結果的 2.5% 到 97.5% 分位當作 95% 信賴區間。</dd>
 <dt>為什麼用它</dt><dd>完整尊重「夜晚鑲嵌在病人裡」的叢集結構（Field &amp; Welsh, 2007），確保信賴區間不會虛偽變窄。</dd>
 <dt>方法清單中的白話說明</dt><dd>以整位病人為單位，重複抽樣再重算。同一人的夜晚會一起被抽到。假設三與附圖 3-2 使用 2,000 次。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>把每位同學整學期的紀錄裝進一個信封，抽一個信封就拿走他的全部紀錄；抄下後放回，再抽下一次，同一個信封可能被抽到多次。</p></article><article class="card analogy"><h3>比喻 2</h3><p>從一箱家庭相簿中有放回地抽樣，每次抽到一個家庭，就使用這個家庭的所有照片，重複很多次看結果變化多大。</p></article><article class="card analogy"><h3>比喻 3</h3><p>把全班每個人的資料當作一張卡，抽卡、記錄、放回，抽滿相同人數後算一次平均；重複很多遍，就能看出平均數會變動多少。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（Belun 與三種 nFOPT 暴露之配對相關差值 Δ|ρ| 信賴區間）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>把每位同學整學期的紀錄裝進一個信封，抽一個信封就拿走他的全部紀錄；抄下後放回，再抽下一次，同一個信封可能被抽到多次。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/089-1.jpg" aria-label="受試者層級拔靴法：生活比喻 1">
+<source src="../media/analogies/videos/089-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:31｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「受試者層級拔靴法」。把每位同學整學期的紀錄裝進一個信封，抽一個信封就拿走他的全部紀錄；抄下後放回，再抽下一次，同一個信封可能被抽到多次。每次抽出一整個人的資料，記錄後放回去再抽，重複很多次，就能看出結果會變動多少。</p><a href="../media/analogies/subtitles/089-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>從一箱家庭相簿中有放回地抽樣，每次抽到一個家庭，就使用這個家庭的所有照片，重複很多次看結果變化多大。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/089-2.jpg" aria-label="受試者層級拔靴法：生活比喻 2">
+<source src="../media/analogies/videos/089-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:29｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「受試者層級拔靴法」。從一箱家庭相簿中有放回地抽樣，每次抽到一個家庭，就使用這個家庭的所有照片，重複很多次看結果變化多大。每次抽出一整個人的資料，記錄後放回去再抽，重複很多次，就能看出結果會變動多少。</p><a href="../media/analogies/subtitles/089-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>把全班每個人的資料當作一張卡，抽卡、記錄、放回，抽滿相同人數後算一次平均；重複很多遍，就能看出平均數會變動多少。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/089-3.jpg" aria-label="受試者層級拔靴法：生活比喻 3">
+<source src="../media/analogies/videos/089-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:31｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「受試者層級拔靴法」。把全班每個人的資料當作一張卡，抽卡、記錄、放回，抽滿相同人數後算一次平均；重複很多遍，就能看出平均數會變動多少。每次抽出一整個人的資料，記錄後放回去再抽，重複很多次，就能看出結果會變動多少。</p><a href="../media/analogies/subtitles/089-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（Belun 與三種 nFOPT 暴露之配對相關差值 Δ|ρ| 信賴區間）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設二（Belun 與三種 nFOPT 暴露之配對相關差值 Δ|ρ| 信賴區間）</dd>
 <dt>比較、描述或預測的對象</dt><dd>在 26 位共同受試者上以受試者層級 bootstrap 估計 nFOPT 與 Belun 暴露對 40 項結局之 Δρ 與 Δ|ρ| 的 95% CI</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>26 位共同受試者</dd>

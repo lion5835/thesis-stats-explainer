@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 33 項</p><h1>33. 相鄰差值均方根</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>RMSSD；均方根差；相鄰間隔均方根差；呼吸間隔均方根差</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：量化相鄰呼吸之間的短時間變化</dd><dt>出現位置</dt><dd>第三章第三節，第 23 頁；圖 3-2（第 24 頁）；第四章第五節，第 68 頁；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 33 項</p><h1>33. 相鄰差值均方根</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>RMSSD；均方根差；相鄰間隔均方根差；呼吸間隔均方根差</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：量化相鄰呼吸之間的短時間變化</dd><dt>出現位置</dt><dd>第三章第三節，第 23 頁；圖 3-2（第 24 頁）；第四章第五節，第 68 頁；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>怎麼衡量「上一口氣跟這一口氣（或上一次心跳跟這一次心跳）之間」的短期忽快忽慢程度？</dd>
 <dt>大概怎麼做</dt><dd>把相鄰兩次間隔相減，平方後取平均，再開根號（Root Mean Square of Successive Differences, RMSSD）。</dd>
 <dt>為什麼用它</dt><dd>標準差看的是整晚總體波動，而 RMSSD 專門抓住「相鄰兩拍之間」的急促變化，在呼吸上代表逐口氣不穩，在 Belun 脈率上代表副交感心率變異。</dd>
 <dt>方法清單中的白話說明</dt><dd>把相鄰兩次呼吸的差平方、平均後再開根號。床墊端只用來描述呼吸節律或振幅，不使用床墊心率。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>一位跑者每圈時間是 60、61、60、61 秒，另一位是 50、70、50、70 秒；後者相鄰兩圈的變化大很多。</p></article><article class="card analogy"><h3>比喻 2</h3><p>比較連續幾班公車的到站間隔，看每一班和上一班的間隔差多少，就能知道班距穩不穩。</p></article><article class="card analogy"><h3>比喻 3</h3><p>打鼓時，記錄每兩下之間的時間；相鄰間隔忽長忽短，這個數值就會變大。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（Belun 脈率變異指標：RMSSD）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>一位跑者每圈時間是 60、61、60、61 秒，另一位是 50、70、50、70 秒；後者相鄰兩圈的變化大很多。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/033-1.jpg" aria-label="相鄰差值均方根：生活比喻 1">
+<source src="../media/analogies/videos/033-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:30｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相鄰差值均方根」。一位跑者每圈時間是 60、61、60、61 秒，另一位是 50、70、50、70 秒；後者相鄰兩圈的變化大很多。比較每一個間隔和前一個間隔，就能知道連續的節奏是穩定，還是忽快忽慢。</p><a href="../media/analogies/subtitles/033-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>比較連續幾班公車的到站間隔，看每一班和上一班的間隔差多少，就能知道班距穩不穩。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/033-2.jpg" aria-label="相鄰差值均方根：生活比喻 2">
+<source src="../media/analogies/videos/033-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相鄰差值均方根」。比較連續幾班公車的到站間隔，看每一班和上一班的間隔差多少，就能知道班距穩不穩。比較每一個間隔和前一個間隔，就能知道連續的節奏是穩定，還是忽快忽慢。</p><a href="../media/analogies/subtitles/033-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>打鼓時，記錄每兩下之間的時間；相鄰間隔忽長忽短，這個數值就會變大。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/033-3.jpg" aria-label="相鄰差值均方根：生活比喻 3">
+<source src="../media/analogies/videos/033-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相鄰差值均方根」。打鼓時，記錄每兩下之間的時間；相鄰間隔忽長忽短，這個數值就會變大。比較每一個間隔和前一個間隔，就能知道連續的節奏是穩定，還是忽快忽慢。</p><a href="../media/analogies/subtitles/033-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（Belun 脈率變異指標：RMSSD）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設三（Belun 脈率變異指標：RMSSD）</dd>
 <dt>比較、描述或預測的對象</dt><dd>Belun 指環輸出之脈率相鄰間期均方根差（RMSSD），作為假設三 25 項結局之一</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>

@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 72 項</p><h1>72. 隨機森林</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>隨機森林；RF；Random Forest</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、三：估計 OSA 分類與預測倍靈指環指標</dd><dt>出現位置</dt><dd>第三章第五節，第 33、35 頁；圖 4-5（第 66 頁）；附表 2-1（第 115 頁）；附表 4-1（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 72 項</p><h1>72. 隨機森林</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>隨機森林；RF；Random Forest</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、三：估計 OSA 分類與預測倍靈指環指標</dd><dt>出現位置</dt><dd>第三章第五節，第 33、35 頁；圖 4-5（第 66 頁）；附表 2-1（第 115 頁）；附表 4-1（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>如果呼吸特徵和 OSA 之間不是單純的直線關係（有門檻效應或特徵交互作用），非線性的樹模型表現會比較好嗎？</dd>
 <dt>大概怎麼做</dt><dd>同時種 300 棵淺層決策樹（每棵深度最多 3 層、每個葉節點至少 3 筆資料，每棵只隨機抽部分資料和特徵來學），最後把 300 棵樹的預測平均起來（迴歸）或投票（分類）。</dd>
 <dt>為什麼用它</dt><dd>隨機森林能捕捉非線性交互作用，又刻意把樹限制得很淺（深度 3）來防止在小樣本下背答案過擬合。</dd>
 <dt>方法清單中的白話說明</dt><dd>建立很多棵判斷樹，再把各棵樹的結果合起來。假設三使用 300 棵、深度 3。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>請 300 位同學各自看一部分資料、回答幾個簡單問題，再把大家的答案平均或投票決定。</p></article><article class="card analogy"><h3>比喻 2</h3><p>猜水果重量時，每位朋友只參考不同的線索，例如顏色或大小，最後綜合所有人的猜測。</p></article><article class="card analogy"><h3>比喻 3</h3><p>多棵決策樹就像多位獨立評審，每位只看部分資訊，合起來的判斷通常比單一評審穩定。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（四種連續預測模型比較）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>請 300 位同學各自看一部分資料、回答幾個簡單問題，再把大家的答案平均或投票決定。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/072-1.jpg" aria-label="隨機森林：生活比喻 1">
+<source src="../media/analogies/videos/072-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「隨機森林」。請 300 位同學各自看一部分資料、回答幾個簡單問題，再把大家的答案平均或投票決定。隨機森林讓很多棵決策樹各自看一部分資料，再把大家的答案合起來。</p><a href="../media/analogies/subtitles/072-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>猜水果重量時，每位朋友只參考不同的線索，例如顏色或大小，最後綜合所有人的猜測。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/072-2.jpg" aria-label="隨機森林：生活比喻 2">
+<source src="../media/analogies/videos/072-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「隨機森林」。猜水果重量時，每位朋友只參考不同的線索，例如顏色或大小，最後綜合所有人的猜測。隨機森林讓很多棵決策樹各自看一部分資料，再把大家的答案合起來。</p><a href="../media/analogies/subtitles/072-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>多棵決策樹就像多位獨立評審，每位只看部分資訊，合起來的判斷通常比單一評審穩定。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/072-3.jpg" aria-label="隨機森林：生活比喻 3">
+<source src="../media/analogies/videos/072-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:24｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「隨機森林」。多棵決策樹就像多位獨立評審，每位只看部分資訊，合起來的判斷通常比單一評審穩定。隨機森林讓很多棵決策樹各自看一部分資料，再把大家的答案合起來。</p><a href="../media/analogies/subtitles/072-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（四種連續預測模型比較）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設三（四種連續預測模型比較）</dd>
 <dt>比較、描述或預測的對象</dt><dd>以 300 棵樹、深度 3、葉節點 ≥ 3 之隨機森林，在 LOSO-CV 與 LOOCV 下預測連續 Belun 指標</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）、108 項特徵</dd>

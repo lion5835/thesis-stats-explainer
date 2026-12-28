@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 82 項</p><h1>82. 迴歸係數與方向一致率</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>β；標準化 β；Ridge 平均係數；方向一致率</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：描述模型中各因素的方向與大小，以及跨折是否穩定</dd><dt>出現位置</dt><dd>表 4-5（第 53 頁）；表 4-6（第 56 頁）；第四章第五節，第 68 頁；附表 4-2（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 82 項</p><h1>82. 迴歸係數與方向一致率</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>β；標準化 β；Ridge 平均係數；方向一致率</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：描述模型中各因素的方向與大小，以及跨折是否穩定</dd><dt>出現位置</dt><dd>表 4-5（第 53 頁）；表 4-6（第 56 頁）；第四章第五節，第 68 頁；附表 4-2（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>模型裡每個特徵「拉高或拉低結果」的力量有多大？而且在交叉驗證的 26 個折裡面，這個特徵的方向（正或負）會不會每折亂翻？</dd>
 <dt>大概怎麼做</dt><dd>迴歸係數 β 表示自變項每增加 1 單位（標準化 β 為 1 個 SD）時，結果平均變動多少；「Ridge 平均係數」是 26 折 LOSO 係數的平均，「方向一致率」是 26 折裡係數維持同一個正負號的比例（1.00 = 每一折方向都一樣）。</dd>
 <dt>為什麼用它</dt><dd>如果某特徵在這折是正的、換一折變負的，代表它極不穩定；方向一致率 1.00 代表不論留出哪位病人，這個特徵對結果的方向都始終如一。</dd>
 <dt>方法清單中的白話說明</dt><dd>係數表示其他條件相同時，該因素和結果的關係。方向一致率看不同交叉驗證中，係數的正負方向是否相同。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>計程車每多走 1 公里，車資平均增加 20 元，這個 20 元就像迴歸係數。</p></article><article class="card analogy"><h3>比喻 2</h3><p>每次重新分組計算，讀書時間和成績的關係都是正向，方向一致率就是 100%。</p></article><article class="card analogy"><h3>比喻 3</h3><p>冷氣每調低 1 度，電費平均上升多少，可以用係數表示；重複分析時若每次都是上升，方向就很一致。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（逐步校正等級迴歸標準化 β）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>計程車每多走 1 公里，車資平均增加 20 元，這個 20 元就像迴歸係數。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/082-1.jpg" aria-label="迴歸係數與方向一致率：生活比喻 1">
+<source src="../media/analogies/videos/082-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「迴歸係數與方向一致率」。計程車每多走 1 公里，車資平均增加 20 元，這個 20 元就像迴歸係數。迴歸係數表示一個因素增加一些時，結果平均會變多少；方向一致率看重複分析時方向是否相同。</p><a href="../media/analogies/subtitles/082-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>每次重新分組計算，讀書時間和成績的關係都是正向，方向一致率就是 100%。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/082-2.jpg" aria-label="迴歸係數與方向一致率：生活比喻 2">
+<source src="../media/analogies/videos/082-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「迴歸係數與方向一致率」。每次重新分組計算，讀書時間和成績的關係都是正向，方向一致率就是 100%。迴歸係數表示一個因素增加一些時，結果平均會變多少；方向一致率看重複分析時方向是否相同。</p><a href="../media/analogies/subtitles/082-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>冷氣每調低 1 度，電費平均上升多少，可以用係數表示；重複分析時若每次都是上升，方向就很一致。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/082-3.jpg" aria-label="迴歸係數與方向一致率：生活比喻 3">
+<source src="../media/analogies/videos/082-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:30｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「迴歸係數與方向一致率」。冷氣每調低 1 度，電費平均上升多少，可以用係數表示；重複分析時若每次都是上升，方向就很一致。迴歸係數表示一個因素增加一些時，結果平均會變多少；方向一致率看重複分析時方向是否相同。</p><a href="../media/analogies/subtitles/082-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（逐步校正等級迴歸標準化 β）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設二（逐步校正等級迴歸標準化 β）</dd>
 <dt>比較、描述或預測的對象</dt><dd>估計四種 OSA 暴露在 M0–M5 模型中對收案時症狀與臨床參數之標準化迴歸係數 β</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人</dd>

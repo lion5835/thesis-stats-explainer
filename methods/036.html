@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 36 項</p><h1>36. 振幅變異拆解</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>振幅變異拆解；振幅變異之拆解；解釋比例 R²</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：分辨振幅變化有多少來自翻身或姿勢改變</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 69 頁；附圖 5-1（第 129 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 36 項</p><h1>36. 振幅變異拆解</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>振幅變異拆解；振幅變異之拆解；解釋比例 R²</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：分辨振幅變化有多少來自翻身或姿勢改變</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 69 頁；附圖 5-1（第 129 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>一整晚床墊呼吸振幅忽大忽小，到底有多少是因為「真的喘氣變深變淺」，又有多少只是因為「病人翻身換姿勢」？</dd>
 <dt>大概怎麼做</dt><dd>把整晚依翻身切成好幾個同姿勢的片段，計算「不同姿勢段之間的差異」能解釋多少百分比的 log 振幅總變異（R²），以及同一晚不同姿勢段振幅相差幾倍。</dd>
 <dt>為什麼用它</dt><dd>如果不拆解，研究者會誤以為振幅變大就是換氣量變大；拆解出姿勢佔比後，才能證明為何必須放棄絕對振幅、改用局部相對基準。</dd>
 <dt>方法清單中的白話說明</dt><dd>把一夜內的振幅變化拆開，看姿勢段切換解釋了多少。中位數為 73%。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>全校成績的差異，一部分來自不同班級平均成績不同，另一部分來自同一班內同學之間的差異。</p></article><article class="card analogy"><h3>比喻 2</h3><p>一條路上不同路段的車速不同；總車速變化可以拆成路段之間的差異，以及同一路段內的變化。</p></article><article class="card analogy"><h3>比喻 3</h3><p>冰箱和客廳的溫度不同，一天中溫度的變化，可以分成換房間造成的差異和同一房間內的波動。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第七階段第 4 項分析）與五階段演算法設計依據</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>全校成績的差異，一部分來自不同班級平均成績不同，另一部分來自同一班內同學之間的差異。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/036-1.jpg" aria-label="振幅變異拆解：生活比喻 1">
+<source src="../media/analogies/videos/036-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:26｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「振幅變異拆解」。全校成績的差異，一部分來自不同班級平均成績不同，另一部分來自同一班內同學之間的差異。把全部的變化拆開，就能看出多少來自不同段落之間，多少來自同一段落之內。</p><a href="../media/analogies/subtitles/036-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>一條路上不同路段的車速不同；總車速變化可以拆成路段之間的差異，以及同一路段內的變化。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/036-2.jpg" aria-label="振幅變異拆解：生活比喻 2">
+<source src="../media/analogies/videos/036-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:26｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「振幅變異拆解」。一條路上不同路段的車速不同；總車速變化可以拆成路段之間的差異，以及同一路段內的變化。把全部的變化拆開，就能看出多少來自不同段落之間，多少來自同一段落之內。</p><a href="../media/analogies/subtitles/036-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>冰箱和客廳的溫度不同，一天中溫度的變化，可以分成換房間造成的差異和同一房間內的波動。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/036-3.jpg" aria-label="振幅變異拆解：生活比喻 3">
+<source src="../media/analogies/videos/036-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「振幅變異拆解」。冰箱和客廳的溫度不同，一天中溫度的變化，可以分成換房間造成的差異和同一房間內的波動。把全部的變化拆開，就能看出多少來自不同段落之間，多少來自同一段落之內。</p><a href="../media/analogies/subtitles/036-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第七階段第 4 項分析）與五階段演算法設計依據</h3><dl>
 <dt>假設或研究問題</dt><dd>假設四（第七階段第 4 項分析）與五階段演算法設計依據</dd>
 <dt>比較、描述或預測的對象</dt><dd>量化單夜內 nFOPT log 振幅變異由姿勢段切換解釋的比例（R²）以及同夜各姿勢段間之振幅倍數差</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>502 個有效 nFOPT 夜</dd>

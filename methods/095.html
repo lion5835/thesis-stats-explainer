@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-10.html">第 10 類：多重比較校正</a> › 第 95 項</p><h1>95. 分族 Benjamini–Hochberg 偽發現率校正</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>BH-FDR；Benjamini–Hochberg；偽發現率；錯誤發現率；FDR；族內 q；分族 BH-FDR；false discovery rate；q</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：在各組相關檢定內校正多重比較</dd><dt>出現位置</dt><dd>摘要，第 II、IV 頁；名詞界定，第 XVI 頁；第三章第五節，第 35–37 頁；表 3-3（第 38 頁）；表 4-7（第 59 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-10.html">第 10 類：多重比較校正</a> › 第 95 項</p><h1>95. 分族 Benjamini–Hochberg 偽發現率校正</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>BH-FDR；Benjamini–Hochberg；偽發現率；錯誤發現率；FDR；族內 q；分族 BH-FDR；false discovery rate；q</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：在各組相關檢定內校正多重比較</dd><dt>出現位置</dt><dd>摘要，第 II、IV 頁；名詞界定，第 XVI 頁；第三章第五節，第 35–37 頁；表 3-3（第 38 頁）；表 4-7（第 59 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>同一個假設裡一次跑了 25 個或 87 個檢定，怎麼把「誤判為顯著（假發現）」的比例控制在 5% 以內，又不會嚴格到把真訊號全部殺光？</dd>
 <dt>大概怎麼做</dt><dd>依假設事前劃分「檢定族」（例如假設三的 25 項 Belun 結局為一族、假設二每個時間窗為一族），把族內所有 p 值從小到大排隊，依序用 Benjamini–Hochberg 公式換算成校正後的 q 值，規定 q &lt; .05 才算通過 FDR。</dd>
 <dt>為什麼用它</dt><dd>比傳統 Bonferroni 法（直接除以檢定次數）更有檢定力、不會過度保守，又能有效防止「做一堆檢定碰運氣」的假陽性氾濫。</dd>
 <dt>方法清單中的白話說明</dt><dd>把同一組檢定的 p 值一起調整，控制被判定為顯著的結果中，錯誤結果所占的比例。校正後以 q 值表示。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>老師分別檢查國文、數學兩類題目，在每一類內把多次檢查的結果一起校正，減少碰巧找到錯誤答案的比例。</p></article><article class="card analogy"><h3>比喻 2</h3><p>同一組實驗做了很多次比較，依各次結果的可疑程度排序，調整判定標準，控制被挑出的發現中混有多少錯誤發現。</p></article><article class="card analogy"><h3>比喻 3</h3><p>品管人員把不同產品線分開檢查，每條產品線內同時考量所有檢查項目，而不是每一項都只用原本的標準。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 4 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（分族校正：量表族、25 項高解析族、受試者內三時間窗共 87 項）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>老師分別檢查國文、數學兩類題目，在每一類內把多次檢查的結果一起校正，減少碰巧找到錯誤答案的比例。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/095-1.jpg" aria-label="分族 Benjamini–Hochberg 偽發現率校正：生活比喻 1">
+<source src="../media/analogies/videos/095-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:29｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「分族 Benjamini–Hochberg 偽發現率校正」。老師分別檢查國文、數學兩類題目，在每一類內把多次檢查的結果一起校正，減少碰巧找到錯誤答案的比例。同一類問題做了很多次檢查，就在這一類裡面一起調整標準，減少錯誤的發現。</p><a href="../media/analogies/subtitles/095-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>同一組實驗做了很多次比較，依各次結果的可疑程度排序，調整判定標準，控制被挑出的發現中混有多少錯誤發現。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/095-2.jpg" aria-label="分族 Benjamini–Hochberg 偽發現率校正：生活比喻 2">
+<source src="../media/analogies/videos/095-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:30｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「分族 Benjamini–Hochberg 偽發現率校正」。同一組實驗做了很多次比較，依各次結果的可疑程度排序，調整判定標準，控制被挑出的發現中混有多少錯誤發現。同一類問題做了很多次檢查，就在這一類裡面一起調整標準，減少錯誤的發現。</p><a href="../media/analogies/subtitles/095-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>品管人員把不同產品線分開檢查，每條產品線內同時考量所有檢查項目，而不是每一項都只用原本的標準。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/095-3.jpg" aria-label="分族 Benjamini–Hochberg 偽發現率校正：生活比喻 3">
+<source src="../media/analogies/videos/095-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:29｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「分族 Benjamini–Hochberg 偽發現率校正」。品管人員把不同產品線分開檢查，每條產品線內同時考量所有檢查項目，而不是每一項都只用原本的標準。同一類問題做了很多次檢查，就在這一類裡面一起調整標準，減少錯誤的發現。</p><a href="../media/analogies/subtitles/095-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 4 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（分族校正：量表族、25 項高解析族、受試者內三時間窗共 87 項）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設二（分族校正：量表族、25 項高解析族、受試者內三時間窗共 87 項）</dd>
 <dt>比較、描述或預測的對象</dt><dd>對四種 OSA 暴露 × 各結局族及受試者內當日／次日／未來 1–3 日各自進行族內 BH-FDR 校正</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>受試者層級 24–28 人；受試者內 444 夜／23 人</dd>

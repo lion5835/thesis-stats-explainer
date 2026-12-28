@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 40 項</p><h1>40. Fisher 精確檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Fisher 精確檢定</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：比較兩組的性別、吸菸與用藥等類別資料</dd><dt>出現位置</dt><dd>第三章第五節，第 33 頁；第四章第一節，表 4-1（第 44 頁），第 44–45 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 40 項</p><h1>40. Fisher 精確檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Fisher 精確檢定</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：比較兩組的性別、吸菸與用藥等類別資料</dd><dt>出現位置</dt><dd>第三章第五節，第 33 頁；第四章第一節，表 4-1（第 44 頁），第 44–45 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>把人數少少的病人分成 2×2 四格（例如「有／無 OSA」×「男／女」），怎麼精確判斷兩邊比例有沒有差？</dd>
 <dt>大概怎麼做</dt><dd>固定四格的邊際總人數，直接把所有可能排列組合的精確機率加起來算 p 值，完全不需要大樣本近似。</dd>
 <dt>為什麼用它</dt><dd>傳統卡方檢定在格子裡人數少於 5（例如 OSA 組只有 1 人用 clozapine、2 人吸菸）時會失準，Fisher 精確檢定在小樣本下永遠正確。</dd>
 <dt>方法清單中的白話說明</dt><dd>比較兩組中某件事發生的比例，適合人數少的資料。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>兩個小組人數很少，記錄每組喜歡和不喜歡某部電影的人數，列出所有可能的分配方式，精確算出這種差異有多罕見。</p></article><article class="card analogy"><h3>比喻 2</h3><p>把固定數量的紅球和白球分給兩個人，列舉所有分法，計算目前這種分配或更極端分配的機率。</p></article><article class="card analogy"><h3>比喻 3</h3><p>兩個小班級比較誰有帶午餐，在各班人數和帶午餐總人數固定下，直接計算所有可能表格的機率。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜基本特性之類別變項組間比較</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>兩個小組人數很少，記錄每組喜歡和不喜歡某部電影的人數，列出所有可能的分配方式，精確算出這種差異有多罕見。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/040-1.jpg" aria-label="Fisher 精確檢定：生活比喻 1">
+<source src="../media/analogies/videos/040-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Fisher 精確檢定」。兩個小組人數很少，記錄每組喜歡和不喜歡某部電影的人數，列出所有可能的分配方式，精確算出這種差異有多罕見。人數很少時，列出所有可能的分配，直接算出這種差異有多罕見。</p><a href="../media/analogies/subtitles/040-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>把固定數量的紅球和白球分給兩個人，列舉所有分法，計算目前這種分配或更極端分配的機率。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/040-2.jpg" aria-label="Fisher 精確檢定：生活比喻 2">
+<source src="../media/analogies/videos/040-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Fisher 精確檢定」。把固定數量的紅球和白球分給兩個人，列舉所有分法，計算目前這種分配或更極端分配的機率。人數很少時，列出所有可能的分配，直接算出這種差異有多罕見。</p><a href="../media/analogies/subtitles/040-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>兩個小班級比較誰有帶午餐，在各班人數和帶午餐總人數固定下，直接計算所有可能表格的機率。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/040-3.jpg" aria-label="Fisher 精確檢定：生活比喻 3">
+<source src="../media/analogies/videos/040-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Fisher 精確檢定」。兩個小班級比較誰有帶午餐，在各班人數和帶午餐總人數固定下，直接計算所有可能表格的機率。人數很少時，列出所有可能的分配，直接算出這種差異有多罕見。</p><a href="../media/analogies/subtitles/040-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜基本特性之類別變項組間比較</h3><dl>
 <dt>假設或研究問題</dt><dd>基本特性之類別變項組間比較</dd>
 <dt>比較、描述或預測的對象</dt><dd>比較 Belun OSA 組與非 OSA 組在性別（男性）、目前吸菸、使用苯二氮平類／Z 類與使用 clozapine 之比例差異</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>28 人（OSA 15 人 vs 非 OSA 13 人）</dd>

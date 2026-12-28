@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-13.html">第 13 類：報告準則與研究透明度</a> › 第 120 項</p><h1>120. 固定隨機種子與分析軟體</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>隨機種子固定；Python 3.13；pandas；NumPy；SciPy；statsmodels；scikit-learn</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>全研究：執行分析並使含隨機步驟的結果可以重現</dd><dt>出現位置</dt><dd>第三章第五節，第 28 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-13.html">第 13 類：報告準則與研究透明度</a> › 第 120 項</p><h1>120. 固定隨機種子與分析軟體</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>隨機種子固定；Python 3.13；pandas；NumPy；SciPy；statsmodels；scikit-learn</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>全研究：執行分析並使含隨機步驟的結果可以重現</dd><dt>出現位置</dt><dd>第三章第五節，第 28 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>交叉驗證、隨機森林、bootstrap 和置換檢定都會用到隨機亂數，怎麼保證明天重跑一次程式，會得到一模一樣的結果？</dd>
 <dt>大概怎麼做</dt><dd>在開源程式語言 Python 3.13 及標準科學套件（pandas、NumPy、SciPy、statsmodels、scikit-learn）中，事前固定「隨機種子（random seed）」，讓每次抽樣與置換序列完全可重現。</dd>
 <dt>為什麼用它</dt><dd>計算可重現性（reproducibility）是現代資料科學的基本門檻，也能確保論文中每一個 p 值、CI 和表格數字經得起他人稽核重算。</dd>
 <dt>方法清單中的白話說明</dt><dd>固定隨機種子後，重新執行時隨機抽樣等步驟會得到相同結果。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>遊戲設定同一個起始條件，就能再次出現相同的隨機地圖，方便別人重現。</p></article><article class="card analogy"><h3>比喻 2</h3><p>抽籤程式記下起始的種子數，下次用同一個種子，就會得到相同的抽籤順序。</p></article><article class="card analogy"><h3>比喻 3</h3><p>記錄使用的計算機程式和設定，別人才能照同樣步驟得到相同結果。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜全研究統計計算環境與可重現性保障</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>遊戲設定同一個起始條件，就能再次出現相同的隨機地圖，方便別人重現。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/120-1.jpg" aria-label="固定隨機種子與分析軟體：生活比喻 1">
+<source src="../media/analogies/videos/120-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「固定隨機種子與分析軟體」。遊戲設定同一個起始條件，就能再次出現相同的隨機地圖，方便別人重現。固定隨機種子並記錄使用的軟體，別人才能重新做出相同的結果。</p><a href="../media/analogies/subtitles/120-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>抽籤程式記下起始的種子數，下次用同一個種子，就會得到相同的抽籤順序。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/120-2.jpg" aria-label="固定隨機種子與分析軟體：生活比喻 2">
+<source src="../media/analogies/videos/120-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「固定隨機種子與分析軟體」。抽籤程式記下起始的種子數，下次用同一個種子，就會得到相同的抽籤順序。固定隨機種子並記錄使用的軟體，別人才能重新做出相同的結果。</p><a href="../media/analogies/subtitles/120-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>記錄使用的計算機程式和設定，別人才能照同樣步驟得到相同結果。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/120-3.jpg" aria-label="固定隨機種子與分析軟體：生活比喻 3">
+<source src="../media/analogies/videos/120-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「固定隨機種子與分析軟體」。記錄使用的計算機程式和設定，別人才能照同樣步驟得到相同結果。固定隨機種子並記錄使用的軟體，別人才能重新做出相同的結果。</p><a href="../media/analogies/subtitles/120-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜全研究統計計算環境與可重現性保障</h3><dl>
 <dt>假設或研究問題</dt><dd>全研究統計計算環境與可重現性保障</dd>
 <dt>比較、描述或預測的對象</dt><dd>所有資料清整、訊號處理、檢定、迴歸、交叉驗證、bootstrap 與置換檢定均於 Python 3.13（pandas、NumPy、SciPy、statsmodels、scikit-learn）執行並固定隨機種子</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>全研究所有定量分析</dd>

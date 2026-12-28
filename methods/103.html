@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 103 項</p><h1>103. 演算法版本與參數敏感度</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>第一版與第二版演算法；第二版演算法重算；K = 3／4／5；依更換範圍</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、四：更換訊號演算法、事件門檻或個人基線夜數後，結果是否一致</dd><dt>出現位置</dt><dd>第三章第五節，第 31、33、35 頁；表 3-3（第 38 頁）；第四章第六節，第 81 頁；附表 2-1（第 115 頁）；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 103 項</p><h1>103. 演算法版本與參數敏感度</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>第一版與第二版演算法；第二版演算法重算；K = 3／4／5；依更換範圍</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、四：更換訊號演算法、事件門檻或個人基線夜數後，結果是否一致</dd><dt>出現位置</dt><dd>第三章第五節，第 31、33、35 頁；表 3-3（第 38 頁）；第四章第六節，第 81 頁；附表 2-1（第 115 頁）；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>把演算法的小細節或參數調一下（例如次峰修正第一版 vs 第二版、個人基線用前 3 夜 vs 前 4 夜 vs 前 5 夜、或只更換受影響的 4 人／8 人 vs 全體），結論會不會變？</dd>
 <dt>大概怎麼做</dt><dd>把不同演算法版本與參數設定（K = 3、4、5）全部跑一遍，檢查主要方向與結論是否一致。</dd>
 <dt>為什麼用它</dt><dd>確認結果不是靠「剛好猜中某個神奇參數」才湊出來的。</dd>
 <dt>方法清單中的白話說明</dt><dd>並列不同版本的演算法與不同參數設定，確認結論不是只在某一種設定下出現。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>同一張照片用幾種不同的亮度設定處理，看主要內容是否都能辨認出來。</p></article><article class="card analogy"><h3>比喻 2</h3><p>用不同版本的計步程式計算同一段路程，檢查走路多寡的結論是否一致。</p></article><article class="card analogy"><h3>比喻 3</h3><p>調整篩子的孔徑大小，重複篩選同一批豆子，看分類結果對設定有多敏感。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜附錄一與假設四（第六階段：次峰修正第一版 vs 第二版演算法與更換範圍敏感度）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>同一張照片用幾種不同的亮度設定處理，看主要內容是否都能辨認出來。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/103-1.jpg" aria-label="演算法版本與參數敏感度：生活比喻 1">
+<source src="../media/analogies/videos/103-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「演算法版本與參數敏感度」。同一張照片用幾種不同的亮度設定處理，看主要內容是否都能辨認出來。換不同的版本或設定重新計算，看主要結論是否一致。</p><a href="../media/analogies/subtitles/103-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>用不同版本的計步程式計算同一段路程，檢查走路多寡的結論是否一致。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/103-2.jpg" aria-label="演算法版本與參數敏感度：生活比喻 2">
+<source src="../media/analogies/videos/103-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「演算法版本與參數敏感度」。用不同版本的計步程式計算同一段路程，檢查走路多寡的結論是否一致。換不同的版本或設定重新計算，看主要結論是否一致。</p><a href="../media/analogies/subtitles/103-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>調整篩子的孔徑大小，重複篩選同一批豆子，看分類結果對設定有多敏感。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/103-3.jpg" aria-label="演算法版本與參數敏感度：生活比喻 3">
+<source src="../media/analogies/videos/103-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「演算法版本與參數敏感度」。調整篩子的孔徑大小，重複篩選同一批豆子，看分類結果對設定有多敏感。換不同的版本或設定重新計算，看主要結論是否一致。</p><a href="../media/analogies/subtitles/103-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜附錄一與假設四（第六階段：次峰修正第一版 vs 第二版演算法與更換範圍敏感度）</h3><dl>
 <dt>假設或研究問題</dt><dd>附錄一與假設四（第六階段：次峰修正第一版 vs 第二版演算法與更換範圍敏感度）</dd>
 <dt>比較、描述或預測的對象</dt><dd>比較原版、第一版（局部主頻）與第二版（加整夜主頻 0.8 倍下限）演算法之品管表現，並依更換範圍（全體、8 人或 4 人）重算假設四 PANSS 關聯</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>444 夜／26 人</dd>

@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 84 項</p><h1>84. 決定係數</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>R²；交叉驗證外 R²；可解釋變異量</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：預測值能解釋實際指標多少變化</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 61、67 頁；表 4-8（第 63 頁）；附圖 4-1（第 125 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 84 項</p><h1>84. 決定係數</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>R²；交叉驗證外 R²；可解釋變異量</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：預測值能解釋實際指標多少變化</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 61、67 頁；表 4-8（第 63 頁）；附圖 4-1（第 125 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>預測模型不只排得出高低，那它猜出來的數值本身，到底能解釋實測數值總變異的百分之幾？</dd>
 <dt>大概怎麼做</dt><dd>把模型預測誤差的平方和，拿來跟「最笨的基準：全部猜訓練集平均值」的誤差平方和比較。R² = 1 代表完美猜中，R² = 0 代表跟猜平均一樣，交叉驗證外 R² 甚至可以是負數（代表猜得比直接猜平均還差）。</dd>
 <dt>為什麼用它</dt><dd>專門用來戳破「ρ 顯著就以為能替代原儀器」的錯覺：唯有 R² 夠高，預測數值才能直接拿來做定量診斷。</dd>
 <dt>方法清單中的白話說明</dt><dd>看模型預測的數值比直接用平均值好多少。R² 很低或小於 0，表示即使排序有些對應，數值預測仍不準。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>大家都猜平均分數時誤差很大；如果一個模型猜得完全正確，R² 是 1。</p></article><article class="card analogy"><h3>比喻 2</h3><p>預測明天氣溫，若模型和「每天都猜平均值」一樣準，R² 是 0；若比猜平均值更差，R² 會是負數。</p></article><article class="card analogy"><h3>比喻 3</h3><p>用一條規則預測每月電費，把它的平方誤差和一律猜平均值的平方誤差相比，看減少了多少誤差。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（25 項 Belun 指標之 LOSO-CV／LOOCV 定量解釋力與四模型、消融比較）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>大家都猜平均分數時誤差很大；如果一個模型猜得完全正確，R² 是 1。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/084-1.jpg" aria-label="決定係數：生活比喻 1">
+<source src="../media/analogies/videos/084-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「決定係數」。大家都猜平均分數時誤差很大；如果一個模型猜得完全正確，R² 是 1。決定係數把模型和平常只猜平均值的方法相比，看模型減少了多少平方誤差。</p><a href="../media/analogies/subtitles/084-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>預測明天氣溫，若模型和「每天都猜平均值」一樣準，R² 是 0；若比猜平均值更差，R² 會是負數。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/084-2.jpg" aria-label="決定係數：生活比喻 2">
+<source src="../media/analogies/videos/084-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「決定係數」。預測明天氣溫，若模型和「每天都猜平均值」一樣準，R² 是 0；若比猜平均值更差，R² 會是負數。決定係數把模型和平常只猜平均值的方法相比，看模型減少了多少平方誤差。</p><a href="../media/analogies/subtitles/084-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>用一條規則預測每月電費，把它的平方誤差和一律猜平均值的平方誤差相比，看減少了多少誤差。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/084-3.jpg" aria-label="決定係數：生活比喻 3">
+<source src="../media/analogies/videos/084-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:26｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「決定係數」。用一條規則預測每月電費，把它的平方誤差和一律猜平均值的平方誤差相比，看減少了多少誤差。決定係數把模型和平常只猜平均值的方法相比，看模型減少了多少平方誤差。</p><a href="../media/analogies/subtitles/084-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（25 項 Belun 指標之 LOSO-CV／LOOCV 定量解釋力與四模型、消融比較）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設三（25 項 Belun 指標之 LOSO-CV／LOOCV 定量解釋力與四模型、消融比較）</dd>
 <dt>比較、描述或預測的對象</dt><dd>計算 108 項特徵（及 4 種模型、五階段消融）預測 25 項 Belun 指標之交叉驗證外 R²</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>

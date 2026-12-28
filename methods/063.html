@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 63 項</p><h1>63. 混合效果模型</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>混合效果模型；混合模型；受試者內混合模型；評估前一夜配對混合模型</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：床墊訊號與多次 PANSS 評估的關係</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；表 3-3（第 38 頁）；第四章第五節，第 68 頁；附表 5-1（第 135 頁）；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 63 項</p><h1>63. 混合效果模型</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>混合效果模型；混合模型；受試者內混合模型；評估前一夜配對混合模型</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：床墊訊號與多次 PANSS 評估的關係</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；表 3-3（第 38 頁）；第四章第五節，第 68 頁；附表 5-1（第 135 頁）；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>每位病人在住院期間接受了 2 到 8 次連續分數的 PANSS 評估，怎麼同時容納「每個人起點不同」又分析「呼吸特徵跟症狀分數的關係」？</dd>
 <dt>大概怎麼做</dt><dd>混合效果模型包含「固定效應」（大家共同的呼吸特徵與共變項斜率）和「隨機效應」（允許每位病人有自己的截距基線），用來處理連續型結局的重複測量資料。</dd>
 <dt>為什麼用它</dt><dd>一般線性迴歸會假設 100 次評估來自 100 個陌生人，標準誤會算錯；混合效果模型正確承認這 100 次評估來自 28 位病人的重複測量。</dd>
 <dt>方法清單中的白話說明</dt><dd>一種會記得哪些資料來自同一位病人的迴歸。±4 天分析共 100 次評估、28 人。論文文字中未出現「LMM」這個縮寫。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>全班一起上同一門課，每位同學的起點成績不同，但大家可能有相似的進步趨勢；模型同時考慮個人起點和共同趨勢。</p></article><article class="card analogy"><h3>比喻 2</h3><p>不同盆栽的初始高度不同，追蹤每盆植物多次生長，估計共同的生長規律。</p></article><article class="card analogy"><h3>比喻 3</h3><p>多條公車路線各有不同的基本乘客人數，把每條路線多天的資料放在一起，分析下雨對所有路線的共同影響。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第一階段：研究計畫延伸版——評估前一夜配對混合模型）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>全班一起上同一門課，每位同學的起點成績不同，但大家可能有相似的進步趨勢；模型同時考慮個人起點和共同趨勢。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/063-1.jpg" aria-label="混合效果模型：生活比喻 1">
+<source src="../media/analogies/videos/063-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「混合效果模型」。全班一起上同一門課，每位同學的起點成績不同，但大家可能有相似的進步趨勢；模型同時考慮個人起點和共同趨勢。混合效果模型允許每個人有自己的起點，同時找出大家共同的趨勢。</p><a href="../media/analogies/subtitles/063-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>不同盆栽的初始高度不同，追蹤每盆植物多次生長，估計共同的生長規律。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/063-2.jpg" aria-label="混合效果模型：生活比喻 2">
+<source src="../media/analogies/videos/063-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「混合效果模型」。不同盆栽的初始高度不同，追蹤每盆植物多次生長，估計共同的生長規律。混合效果模型允許每個人有自己的起點，同時找出大家共同的趨勢。</p><a href="../media/analogies/subtitles/063-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>多條公車路線各有不同的基本乘客人數，把每條路線多天的資料放在一起，分析下雨對所有路線的共同影響。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/063-3.jpg" aria-label="混合效果模型：生活比喻 3">
+<source src="../media/analogies/videos/063-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:26｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「混合效果模型」。多條公車路線各有不同的基本乘客人數，把每條路線多天的資料放在一起，分析下雨對所有路線的共同影響。混合效果模型允許每個人有自己的起點，同時找出大家共同的趨勢。</p><a href="../media/analogies/subtitles/063-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第一階段：研究計畫延伸版——評估前一夜配對混合模型）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設四（第一階段：研究計畫延伸版——評估前一夜配對混合模型）</dd>
 <dt>比較、描述或預測的對象</dt><dd>以 5 項呼吸特徵（含呼吸間隔 RMSSD）預測次日 PANSS 分量表分數，並校正入院後天數、平均 bAHI、CPZ 與苯二氮平類／Z 類</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>81 次評估／25 人</dd>

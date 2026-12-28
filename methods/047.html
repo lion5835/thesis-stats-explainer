@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 47 項</p><h1>47. 相關係數差值與絕對相關平均</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Δρ；Δ|ρ|；Δ∣ρ∣；平均 |ρ|；配對差值</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二：比較床墊與倍靈指環何者和症狀關係較強；假設三：比較不同特徵組合</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 55 頁；附圖 3-2（第 123 頁）；附表 3-2（第 124 頁）；第四章第四節，第 65 頁；附表 4-3（第 128 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 47 項</p><h1>47. 相關係數差值與絕對相關平均</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Δρ；Δ|ρ|；Δ∣ρ∣；平均 |ρ|；配對差值</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二：比較床墊與倍靈指環何者和症狀關係較強；假設三：比較不同特徵組合</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 55 頁；附圖 3-2（第 123 頁）；附表 3-2（第 124 頁）；第四章第四節，第 65 頁；附表 4-3（第 128 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>怎麼公平比較「A 工具比 B 工具更相關」或「加上五階段特徵後預測有沒有真的變準」，而不是憑肉眼看 0.35 比 0.30 大就下結論？</dd>
 <dt>大概怎麼做</dt><dd>把同一批病人上兩種方法的相關係數直接相減（Δρ，或取絕對值相減 Δ|ρ| 看強度有沒有增加），並用 bootstrap 算差值的 95% CI；想總結一整個族群（例如 25 項結局）的整體強度，則把每個 |ρ| 取平均（平均 |ρ|）。</dd>
 <dt>為什麼用它</dt><dd>兩個相關係數看起來一個 .35、一個 .30，不代表真的有顯著進步；只有當「配對差值」的 95% CI 沒有跨過 0，才能說其中一個真的顯著勝出。</dd>
 <dt>方法清單中的白話說明</dt><dd>把兩個相關係數相減。取絕對值後再相減，是比較關係強弱，不看正負方向。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>甲方法預測成績的相關是 0.6，乙方法是 0.4，兩者相差 0.2，表示甲方法的相關數值較高。</p></article><article class="card analogy"><h3>比喻 2</h3><p>一個相關是 +0.5，另一個是 −0.5，方向相反但強度相同；取絕對值後平均，仍是 0.5。</p></article><article class="card analogy"><h3>比喻 3</h3><p>整理多科成績和運動時間的關係時，先不管正負方向，只把各科相關的強度平均，看整體關聯強弱。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（Belun vs 三種 nFOPT 暴露之正面比較與高解析參數整體強度）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>甲方法預測成績的相關是 0.6，乙方法是 0.4，兩者相差 0.2，表示甲方法的相關數值較高。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/047-1.jpg" aria-label="相關係數差值與絕對相關平均：生活比喻 1">
+<source src="../media/analogies/videos/047-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相關係數差值與絕對相關平均」。甲方法預測成績的相關是 0.6，乙方法是 0.4，兩者相差 0.2，表示甲方法的相關數值較高。兩個相關係數可以直接相減；如果只想看關聯強弱，就先不管正負方向。</p><a href="../media/analogies/subtitles/047-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>一個相關是 +0.5，另一個是 −0.5，方向相反但強度相同；取絕對值後平均，仍是 0.5。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/047-2.jpg" aria-label="相關係數差值與絕對相關平均：生活比喻 2">
+<source src="../media/analogies/videos/047-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相關係數差值與絕對相關平均」。一個相關是 +0.5，另一個是 −0.5，方向相反但強度相同；取絕對值後平均，仍是 0.5。兩個相關係數可以直接相減；如果只想看關聯強弱，就先不管正負方向。</p><a href="../media/analogies/subtitles/047-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>整理多科成績和運動時間的關係時，先不管正負方向，只把各科相關的強度平均，看整體關聯強弱。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/047-3.jpg" aria-label="相關係數差值與絕對相關平均：生活比喻 3">
+<source src="../media/analogies/videos/047-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「相關係數差值與絕對相關平均」。整理多科成績和運動時間的關係時，先不管正負方向，只把各科相關的強度平均，看整體關聯強弱。兩個相關係數可以直接相減；如果只想看關聯強弱，就先不管正負方向。</p><a href="../media/analogies/subtitles/047-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（Belun vs 三種 nFOPT 暴露之正面比較與高解析參數整體強度）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設二（Belun vs 三種 nFOPT 暴露之正面比較與高解析參數整體強度）</dd>
 <dt>比較、描述或預測的對象</dt><dd>在 26 位共同受試者上比較三種 nFOPT 暴露相對於 Belun bAHI 之 Δρ 與 Δ|ρ|，並計算各暴露對 25 項高解析參數及 15 項量表之平均 |ρ|</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>26 位共同受試者（40 項結局）</dd>

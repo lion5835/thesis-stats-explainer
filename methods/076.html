@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 76 項</p><h1>76. 多模態融合</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>多模態融合；多模態特徵融合；早期融合；晚融合；等權晚融合；堆疊</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：合併不同種類的特徵是否比單一類特徵更好</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 69 頁；圖 4-8（第 78 頁）；附圖 5-3（第 131 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 76 項</p><h1>76. 多模態融合</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>多模態融合；多模態特徵融合；早期融合；晚融合；等權晚融合；堆疊</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：合併不同種類的特徵是否比單一類特徵更好</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 69 頁；圖 4-8（第 78 頁）；附圖 5-3（第 131 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>把床墊（nFOPT）、倍靈指環（Belun）和用藥紀錄全部塞進同一個大鍋裡一起預測症狀，會比只用單一來源更準嗎？</dd>
 <dt>大概怎麼做</dt><dd>測試不同整合方式：直接把所有來源特徵拼在一起訓練（早期融合）、各自訓練模型再把預測機率平均（等權晚融合）或用第二層模型整合（堆疊）。</dd>
 <dt>為什麼用它</dt><dd>檢驗多資料來源整合是否帶來額外預測力，或在小樣本下反而因雜訊維度暴增而拖垮表現。</dd>
 <dt>方法清單中的白話說明</dt><dd>早期融合是先把特徵放在一起訓練；晚融合是各類先分別預測，再合併預測結果。論文比較了等權與堆疊兩種晚融合。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>判斷一道菜好不好，可以把顏色、香味、口感的資料全部放在一起評分。</p></article><article class="card analogy"><h3>比喻 2</h3><p>三位評審分別看外觀、聽聲音、讀文字，各自給分後再平均，這是另一種整合方式。</p></article><article class="card analogy"><h3>比喻 3</h3><p>先讓不同專家各自提出判斷，再請另一位整合者學習該如何參考每位專家的意見。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第七階段第 6 項：多模態特徵融合消融比較）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>判斷一道菜好不好，可以把顏色、香味、口感的資料全部放在一起評分。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/076-1.jpg" aria-label="多模態融合：生活比喻 1">
+<source src="../media/analogies/videos/076-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:22｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「多模態融合」。判斷一道菜好不好，可以把顏色、香味、口感的資料全部放在一起評分。不同來源的資料，可以一開始就合在一起，也可以各自預測後再整合答案。</p><a href="../media/analogies/subtitles/076-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>三位評審分別看外觀、聽聲音、讀文字，各自給分後再平均，這是另一種整合方式。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/076-2.jpg" aria-label="多模態融合：生活比喻 2">
+<source src="../media/analogies/videos/076-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「多模態融合」。三位評審分別看外觀、聽聲音、讀文字，各自給分後再平均，這是另一種整合方式。不同來源的資料，可以一開始就合在一起，也可以各自預測後再整合答案。</p><a href="../media/analogies/subtitles/076-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>先讓不同專家各自提出判斷，再請另一位整合者學習該如何參考每位專家的意見。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/076-3.jpg" aria-label="多模態融合：生活比喻 3">
+<source src="../media/analogies/videos/076-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「多模態融合」。先讓不同專家各自提出判斷，再請另一位整合者學習該如何參考每位專家的意見。不同來源的資料，可以一開始就合在一起，也可以各自預測後再整合答案。</p><a href="../media/analogies/subtitles/076-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第七階段第 6 項：多模態特徵融合消融比較）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設四（第七階段第 6 項：多模態特徵融合消融比較）</dd>
 <dt>比較、描述或預測的對象</dt><dd>比較單一模態（如平穩呼吸領域）與整合 nFOPT、Belun、藥物等多模態融合（早期融合、晚融合、堆疊）對逐日症狀之個人內預測力</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>第七階段逐日高解析臨床面板（502 夜）</dd>

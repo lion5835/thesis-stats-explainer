@@ -81,3 +81,12 @@
    update();
  });
 })();
+
+document.querySelectorAll('[data-play]').forEach(a=>a.addEventListener('click',ev=>{
+ const box=document.getElementById(a.dataset.play);
+ const v=box&&box.querySelector('video');
+ if(v){ev.preventDefault();box.scrollIntoView({block:'center'});v.play().catch(()=>{});}
+}));
+document.querySelectorAll('.analogy-player video').forEach(v=>v.addEventListener('play',()=>{
+ document.querySelectorAll('video').forEach(other=>{if(other!==v&&!other.paused)other.pause()});
+}));

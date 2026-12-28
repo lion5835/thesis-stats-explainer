@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 67 項</p><h1>67. 共變項校正與藥物控制</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>校正；共變項；控制變項；藥物控制；藥物校正</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：考慮人口學、藥物、佩戴情況等因素</dd><dt>出現位置</dt><dd>圖 3-1（第 20 頁）；第三章第五節，第 34、36 頁；第三章第七節，第 43 頁；第四章第五節，第 80 頁；附表 5-1（第 135 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 67 項</p><h1>67. 共變項校正與藥物控制</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>校正；共變項；控制變項；藥物控制；藥物校正</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：考慮人口學、藥物、佩戴情況等因素</dd><dt>出現位置</dt><dd>圖 3-1（第 20 頁）；第三章第五節，第 34、36 頁；第三章第七節，第 43 頁；第四章第五節，第 80 頁；附表 5-1（第 135 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>住院病人同時在吃抗精神病藥和安眠鎮靜藥，這些藥既改變症狀又影響呼吸，怎麼確定我們看到的關係不是藥物造成的？</dd>
 <dt>大概怎麼做</dt><dd>把可能干擾關係的第三變項（年齡、性別、BMI、CPZ 等效劑量、苯二氮平類／Z 類、排程鎮靜藥、必要時給藥、住院天數、當日症狀、佩戴覆蓋）一起放進迴歸模型裡當控制變項。</dd>
 <dt>為什麼用它</dt><dd>如果放進這些控制變項後關聯依然存在，代表它不能單靠藥物或體型解釋；反之如果關聯消失，就代表原本看到的只是混雜。</dd>
 <dt>方法清單中的白話說明</dt><dd>把可能同時影響兩邊的因素放進模型，減少它們對結果的干擾。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>比較冰淇淋銷量和溺水人數時，把氣溫一起考慮，因為天氣熱可能同時增加兩者。</p></article><article class="card analogy"><h3>比喻 2</h3><p>比較兩班的運動成績時，把年齡和身高一起納入，讓比較更接近條件相同的情況。</p></article><article class="card analogy"><h3>比喻 3</h3><p>比較兩種手機的電池續航力時，同時考慮螢幕亮度，避免把亮度造成的差異算到手機種類上。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（人口學、體型、藥物、住院天數與佩戴覆蓋之校正）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>比較冰淇淋銷量和溺水人數時，把氣溫一起考慮，因為天氣熱可能同時增加兩者。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/067-1.jpg" aria-label="共變項校正與藥物控制：生活比喻 1">
+<source src="../media/analogies/videos/067-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:24｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「共變項校正與藥物控制」。比較冰淇淋銷量和溺水人數時，把氣溫一起考慮，因為天氣熱可能同時增加兩者。把可能干擾結果的其他因素一起放進模型，讓比較更接近條件相同的情況。</p><a href="../media/analogies/subtitles/067-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>比較兩班的運動成績時，把年齡和身高一起納入，讓比較更接近條件相同的情況。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/067-2.jpg" aria-label="共變項校正與藥物控制：生活比喻 2">
+<source src="../media/analogies/videos/067-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:24｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「共變項校正與藥物控制」。比較兩班的運動成績時，把年齡和身高一起納入，讓比較更接近條件相同的情況。把可能干擾結果的其他因素一起放進模型，讓比較更接近條件相同的情況。</p><a href="../media/analogies/subtitles/067-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>比較兩種手機的電池續航力時，同時考慮螢幕亮度，避免把亮度造成的差異算到手機種類上。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/067-3.jpg" aria-label="共變項校正與藥物控制：生活比喻 3">
+<source src="../media/analogies/videos/067-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:26｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「共變項校正與藥物控制」。比較兩種手機的電池續航力時，同時考慮螢幕亮度，避免把亮度造成的差異算到手機種類上。把可能干擾結果的其他因素一起放進模型，讓比較更接近條件相同的情況。</p><a href="../media/analogies/subtitles/067-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（人口學、體型、藥物、住院天數與佩戴覆蓋之校正）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設二（人口學、體型、藥物、住院天數與佩戴覆蓋之校正）</dd>
 <dt>比較、描述或預測的對象</dt><dd>於等級迴歸 M1–M5 校正年齡、性別、BMI、全住院 CPZ、苯二氮平類／Z 類日比例、log 住院天數、佩戴／覆蓋及 Belun 失敗夜數／有效夜數</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人</dd>

@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 102 項</p><h1>102. 消融分析</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>消融；消融分析；五階段消融；消融與穩健性</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：不同特徵組合各自貢獻多少</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 65 頁；圖 4-5（第 66 頁）；附表 4-3（第 128 頁）；附圖 5-3（第 131 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 102 項</p><h1>102. 消融分析</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>消融；消融分析；五階段消融；消融與穩健性</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：不同特徵組合各自貢獻多少</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 65 頁；圖 4-5（第 66 頁）；附表 4-3（第 128 頁）；附圖 5-3（第 131 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>我們新設計的「五階段 Recovery-Surge 23 項特徵」或「多模態融合」，拿掉或單獨保留時，模型效能到底會變好還是變差？</dd>
 <dt>大概怎麼做</dt><dd>把模型當積木一樣拆開來測：分別跑「只有既有 85 項 (a)」、「只有新設計五階段 23 項 (b)」、「合併全部 108 項 (c)」，直接比較誰貢獻最大。</dd>
 <dt>為什麼用它</dt><dd>避免把所有特徵一股腦塞進去就以為新特徵立了大功；消融分析能精準拆出每一組特徵的真實貢獻與適用邊界。</dd>
 <dt>方法清單中的白話說明</dt><dd>分別使用部分特徵或全部特徵，比較模型表現，藉此看出哪一組特徵有幫助。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>做蛋糕時，分別只用原有材料、只用新材料、以及兩種材料一起用，比較哪一部分對成品有幫助。</p></article><article class="card analogy"><h3>比喻 2</h3><p>測試手機時，分別關閉某些功能，看拿掉哪一項功能後表現下降，藉此了解各部分的貢獻。</p></article><article class="card analogy"><h3>比喻 3</h3><p>比較只用地圖、只用路況、以及兩者一起用的導航結果，看不同資訊各自帶來多少幫助。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（五階段 Recovery-Surge 特徵消融分析）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>做蛋糕時，分別只用原有材料、只用新材料、以及兩種材料一起用，比較哪一部分對成品有幫助。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/102-1.jpg" aria-label="消融分析：生活比喻 1">
+<source src="../media/analogies/videos/102-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「消融分析」。做蛋糕時，分別只用原有材料、只用新材料、以及兩種材料一起用，比較哪一部分對成品有幫助。把模型的不同部分拆開，分別測試，就能知道每一部分有多少幫助。</p><a href="../media/analogies/subtitles/102-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>測試手機時，分別關閉某些功能，看拿掉哪一項功能後表現下降，藉此了解各部分的貢獻。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/102-2.jpg" aria-label="消融分析：生活比喻 2">
+<source src="../media/analogies/videos/102-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:25｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「消融分析」。測試手機時，分別關閉某些功能，看拿掉哪一項功能後表現下降，藉此了解各部分的貢獻。把模型的不同部分拆開，分別測試，就能知道每一部分有多少幫助。</p><a href="../media/analogies/subtitles/102-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>比較只用地圖、只用路況、以及兩者一起用的導航結果，看不同資訊各自帶來多少幫助。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/102-3.jpg" aria-label="消融分析：生活比喻 3">
+<source src="../media/analogies/videos/102-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:23｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「消融分析」。比較只用地圖、只用路況、以及兩者一起用的導航結果，看不同資訊各自帶來多少幫助。把模型的不同部分拆開，分別測試，就能知道每一部分有多少幫助。</p><a href="../media/analogies/subtitles/102-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（五階段 Recovery-Surge 特徵消融分析）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設三（五階段 Recovery-Surge 特徵消融分析）</dd>
 <dt>比較、描述或預測的對象</dt><dd>以 LOSO Ridge 比較 (a) 既有 85 項、(b) 五階段 23 項、(c) 合併 108 項對 bAHI、ODI4、平均／最低 SpO₂、REM% 與覺醒次數之預測力及 Δρ（95% CI）</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>

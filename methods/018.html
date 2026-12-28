@@ -10,13 +10,31 @@
 <a class="skip" href="#content">跳到主要內容</a>
 <header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
 <div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
-<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
-<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-02.html">第 2 類：樣本數、信賴區間與檢定力</a> › 第 18 項</p><h1>18. Clopper–Pearson 精確信賴區間</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Clopper–Pearson 精確法；Clopper–Pearson 95% CI；精確信賴區間；精確 95% CI；exact confidence intervals</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：估計各盛行率的不確定範圍</dd><dt>出現位置</dt><dd>摘要，第 II、IV 頁；第三章第五節，第 33 頁；表 3-3（第 38 頁）；表 4-3（第 47 頁）；圖 4-1（第 48 頁）；附表 2-1（第 115 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../analogy-videos.html">生活比喻影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-02.html">第 2 類：樣本數、信賴區間與檢定力</a> › 第 18 項</p><h1>18. Clopper–Pearson 精確信賴區間</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻與動畫</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Clopper–Pearson 精確法；Clopper–Pearson 95% CI；精確信賴區間；精確 95% CI；exact confidence intervals</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：估計各盛行率的不確定範圍</dd><dt>出現位置</dt><dd>摘要，第 II、IV 頁；第三章第五節，第 33 頁；表 3-3（第 38 頁）；表 4-3（第 47 頁）；圖 4-1（第 48 頁）；附表 2-1（第 115 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
 <dt>它在回答什麼問題</dt><dd>只有二十幾個人時，怎麼算出一個「保證不會低估不確定性」的盛行率 95% 信賴區間？</dd>
 <dt>大概怎麼做</dt><dd>不套用大樣本常態近似公式，而是直接用二項分布的精確機率計算上下界。</dd>
 <dt>為什麼用它</dt><dd>當樣本數小（n = 26–31）或比例接近 0%（例如重度 OSA 只有 2 人或 0 人）時，傳統近似公式會算歪甚至跑出負數，Clopper–Pearson 精確法絕對準確且保守。</dd>
 <dt>方法清單中的白話說明</dt><dd>人數不多時，用來計算比例可能落在哪個範圍。主要盛行率 53.6% 的 95% 信賴區間為 33.9–72.5%。</dd>
-</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>只問了 10 個人，有 3 人喜歡某部電影；用每次回答「喜歡或不喜歡」的精確機率，算出可能的比例範圍。</p></article><article class="card analogy"><h3>比喻 2</h3><p>投籃 8 次進 2 球，次數很少，直接用二項分布計算，估計範圍不會小於 0%，也不會大於 100%。</p></article><article class="card analogy"><h3>比喻 3</h3><p>抽查一小箱 12 顆雞蛋，發現 1 顆破掉；不用大樣本的近似公式，而是逐一計算各種破蛋比例出現這種結果的可能性。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（倍靈指環主要定義與 7 種敏感度定義＋意向篩檢）</h3><dl>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy" id="analogy-1"><div class="analogy-copy"><h3>比喻 1</h3><p>只問了 10 個人，有 3 人喜歡某部電影；用每次回答「喜歡或不喜歡」的精確機率，算出可能的比例範圍。</p><p><a class="button watch-analogy" href="#analogy-video-1" data-play="analogy-video-1">▶ 播放比喻 1 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-1">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/018-1.jpg" aria-label="Clopper–Pearson 精確信賴區間：生活比喻 1">
+<source src="../media/analogies/videos/018-1.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Clopper–Pearson 精確信賴區間」。只問了 10 個人，有 3 人喜歡某部電影；用每次回答「喜歡或不喜歡」的精確機率，算出可能的比例範圍。人數少的時候，可以直接用精確的機率，算出比例可能落在哪個範圍。</p><a href="../media/analogies/subtitles/018-1.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-2"><div class="analogy-copy"><h3>比喻 2</h3><p>投籃 8 次進 2 球，次數很少，直接用二項分布計算，估計範圍不會小於 0%，也不會大於 100%。</p><p><a class="button watch-analogy" href="#analogy-video-2" data-play="analogy-video-2">▶ 播放比喻 2 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-2">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/018-2.jpg" aria-label="Clopper–Pearson 精確信賴區間：生活比喻 2">
+<source src="../media/analogies/videos/018-2.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:27｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Clopper–Pearson 精確信賴區間」。投籃 8 次進 2 球，次數很少，直接用二項分布計算，估計範圍不會小於 0%，也不會大於 100%。人數少的時候，可以直接用精確的機率，算出比例可能落在哪個範圍。</p><a href="../media/analogies/subtitles/018-2.srt" download>下載字幕檔（SRT）</a></details>
+</div></article><article class="card analogy" id="analogy-3"><div class="analogy-copy"><h3>比喻 3</h3><p>抽查一小箱 12 顆雞蛋，發現 1 顆破掉；不用大樣本的近似公式，而是逐一計算各種破蛋比例出現這種結果的可能性。</p><p><a class="button watch-analogy" href="#analogy-video-3" data-play="analogy-video-3">▶ 播放比喻 3 的動畫</a></p></div>
+<div class="analogy-player" id="analogy-video-3">
+<video controls playsinline preload="none" poster="../assets/analogy-posters/018-3.jpg" aria-label="Clopper–Pearson 精確信賴區間：生活比喻 3">
+<source src="../media/analogies/videos/018-3.mp4" type="video/mp4"></video>
+<p class="analogy-info">生活比喻動畫｜片長 0:28｜影片內含同步字幕</p>
+<details><summary>閱讀旁白字幕</summary><p>我們用一個生活中的例子，認識「Clopper–Pearson 精確信賴區間」。抽查一小箱 12 顆雞蛋，發現 1 顆破掉；不用大樣本的近似公式，而是逐一計算各種破蛋比例出現這種結果的可能性。人數少的時候，可以直接用精確的機率，算出比例可能落在哪個範圍。</p><a href="../media/analogies/subtitles/018-3.srt" download>下載字幕檔（SRT）</a></details>
+</div></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（倍靈指環主要定義與 7 種敏感度定義＋意向篩檢）</h3><dl>
 <dt>假設或研究問題</dt><dd>假設一（倍靈指環主要定義與 7 種敏感度定義＋意向篩檢）</dd>
 <dt>比較、描述或預測的對象</dt><dd>為每一種倍靈指環定義下的 bAHI ≥ 5 與 ≥ 15 盛行率計算 95% 精確信賴區間</dd>
 <dt>對象與樣本（幾人、幾夜）</dt><dd>26–29 人（意向篩檢 N = 31）</dd>
