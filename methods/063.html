@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>63. 混合效果模型｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 63 項</p><h1>63. 混合效果模型</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>混合效果模型；混合模型；受試者內混合模型；評估前一夜配對混合模型</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：床墊訊號與多次 PANSS 評估的關係</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；表 3-3（第 38 頁）；第四章第五節，第 68 頁；附表 5-1（第 135 頁）；附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>每位病人在住院期間接受了 2 到 8 次連續分數的 PANSS 評估，怎麼同時容納「每個人起點不同」又分析「呼吸特徵跟症狀分數的關係」？</dd>
+<dt>大概怎麼做</dt><dd>混合效果模型包含「固定效應」（大家共同的呼吸特徵與共變項斜率）和「隨機效應」（允許每位病人有自己的截距基線），用來處理連續型結局的重複測量資料。</dd>
+<dt>為什麼用它</dt><dd>一般線性迴歸會假設 100 次評估來自 100 個陌生人，標準誤會算錯；混合效果模型正確承認這 100 次評估來自 28 位病人的重複測量。</dd>
+<dt>方法清單中的白話說明</dt><dd>一種會記得哪些資料來自同一位病人的迴歸。±4 天分析共 100 次評估、28 人。論文文字中未出現「LMM」這個縮寫。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>全班一起上同一門課，每位同學的起點成績不同，但大家可能有相似的進步趨勢；模型同時考慮個人起點和共同趨勢。</p></article><article class="card analogy"><h3>比喻 2</h3><p>不同盆栽的初始高度不同，追蹤每盆植物多次生長，估計共同的生長規律。</p></article><article class="card analogy"><h3>比喻 3</h3><p>多條公車路線各有不同的基本乘客人數，把每條路線多天的資料放在一起，分析下雨對所有路線的共同影響。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第一階段：研究計畫延伸版——評估前一夜配對混合模型）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第一階段：研究計畫延伸版——評估前一夜配對混合模型）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 5 項呼吸特徵（含呼吸間隔 RMSSD）預測次日 PANSS 分量表分數，並校正入院後天數、平均 bAHI、CPZ 與苯二氮平類／Z 類</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>81 次評估／25 人</dd>
+<dt>論文結果</dt><dd>全部未通過 FDR；最接近顯著者為呼吸間隔 RMSSD 預測 Kay G（β = −5.01，95% CI −10.27 至 0.25，p = .062，q = .697）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 68 頁；附錄五，第 135–136 頁</dd>
+<dt>相關表圖</dt><dd>附表 5-1、附表 5-2</dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設四（第三階段：±4 天配對窗混合效果模型）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第三階段：±4 天配對窗混合效果模型）</dd>
+<dt>比較、描述或預測的對象</dt><dd>將每次 PANSS 評估日前後 4 天內之 nFOPT 夜與該次評估配對，以混合效果模型檢驗呼吸特徵與症狀分數之關聯</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>100 次評估／28 人</dd>
+<dt>論文結果</dt><dd>0 項通過 FDR（q &lt; .05）；呼吸間隔 RMSSD 預測 Kay G 降為 β = −2.719（95% CI −6.36 至 0.92，q = .844）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35、38 頁；第四章第五節，第 68 頁；附錄五，第 136 頁</dd>
+<dt>相關表圖</dt><dd>表 3-3、附表 5-2</dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（第五階段：新呼吸特徵 56 項預先設定分析）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第五階段：新呼吸特徵 56 項預先設定分析）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 7 項新增呼吸特徵（週期性呼吸、嘆息等）× 8 項 PANSS 結局（共 56 項）進行受試者內混合模型檢驗</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>444 夜／26 人（週期性呼吸比例 × Marder 負性為 89 次評估／24 人）</dd>
+<dt>論文結果</dt><dd>週期性呼吸比例預測 Marder 負性 β = 37.4（95% CI 15.6–59.2，族內 q = .028，合併 q = .044），但僅 10 人有明顯受試者內變化，經逐一剔除、排名與二分法檢查後僅列為探索線索</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 67–68、80 頁；附錄五，第 136 頁；附錄六，第 140 頁</dd>
+<dt>相關表圖</dt><dd>附表 5-2、附表 6-1</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>混合效果模型雖然能善用重複測量資料，但當某個特徵只在少數人（例如 10 人）身上有波動時，幾個極端夜晚就可能拉出看似很陡的 β，所以必須搭配逐一剔除與排名穩健性檢查。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-06.html#category-figures">查看「迴歸與重複測量模型」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="22"><h3>影片 22｜混合效果模型（Mixed Effects Model）</h3><p>片長 1:22</p>
+<video controls playsinline preload="none" poster="../assets/posters/22.jpg" aria-label="混合效果模型（Mixed Effects Model）">
+<source src="../media/videos/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹混合效果模型。住院病人每隔一週就會重新評估一次精神症狀，有人評估兩次、有人評估八次，總共一百多次。如果把這上百筆資料當成一百個互不相干的人去跑普通迴歸，統計上是不允許的。混合效果模型就是為這種重複測量資料量身打造的利器。為什麼叫『混合』呢？因為它把兩種效果混在同一個模型裡。第一種叫固定效果，代表我們最想估計的全體共同關係，例如呼吸指標每增加一單位，症狀分數平均變多少；第二種叫隨機效果，允許每一位病人有自己專屬的基準高度。它還能優雅處理每個人評估次數不一致的情況，不會浪費任何一筆有效資料。在這篇論文的假設四第一與第三階段，作者就是用混合效果模型來分析二十八位病人、一百次配對評估的縱貫資料。它既承認每位病人原本的症狀基準不同，又能妥善處理住院天數與評估次數不一的狀況，給出最乾淨的重複測量估計。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/062.html">← 上一個：62. 條件邏輯迴歸</a><a class="button" href="../category-06.html">回到本類別</a><a class="button" href="../methods/064.html">下一個：64. 線性模型與異質變異穩健標準誤 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

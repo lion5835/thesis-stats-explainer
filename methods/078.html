@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>78. 留一夜交叉驗證｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 78 項</p><h1>78. 留一夜交叉驗證</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>LOOCV；留一夜；夜層級 LOOCV；留一法</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：對照以夜為單位和以人為單位的驗證差異</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁；第三章第七節，第 41 頁；第四章第四節，第 62 頁；表 4-8（第 63 頁）；圖 4-5（第 66 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>如果不把整個人留出來，只每次留出「一個晚上」（同一病人的其他夜晚還留在訓練集裡），分數會膨脹多少？</dd>
+<dt>大概怎麼做</dt><dd>64 個夜晚輪流每次留 1 夜當考卷、用其餘 63 夜訓練，共跑 64 折（夜層級 LOOCV）。</dd>
+<dt>為什麼用它</dt><dd>刻意與 LOSO-CV 並列對照，向讀者具體示範「身份洩漏（模型認出這是誰）」會如何把沒有跨人預測力的指標捧出很高的數字。</dd>
+<dt>方法清單中的白話說明</dt><dd>每次只留下一晚，同一人的其他夜晚仍在訓練資料中，模型可能因此認出這個人而使表現偏高。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>一位同學有五次考試紀錄，每次只留一次考試當測驗，其他四次仍用來練習，因此模型可能已經認得這位同學。</p></article><article class="card analogy"><h3>比喻 2</h3><p>從同一本書抽出一頁當考題，其他頁留在練習資料中，答題者可能靠記住這本書的特色得到高分。</p></article><article class="card analogy"><h3>比喻 3</h3><p>每天記錄同一批人的資料，只留一天測試，其餘天數訓練；這種考法通常比預測全新的人容易。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（與 LOSO-CV 並列呈現身份洩漏之影響）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（與 LOSO-CV 並列呈現身份洩漏之影響）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在 64 個配對夜上執行夜層級 LOOCV（Ridge 及其他 3 種模型），直接對照 LOSO-CV 之 ρ、R² 與 q 值</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>LOOCV 全面高於 LOSO：覺醒次數 ρ = .60 vs .25、REM% .59 vs .44、TIB .46 vs −.25、Belun 平均脈率 .37 vs −.26（明明 nFOPT 根本沒心率特徵，LOOCV 竟 q = .016！），鐵證說明 LOOCV 顯著主要來自身份洩漏</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第三章第七節，第 41 頁；第四章第四節，第 62–63 頁；附錄四，第 125–126 頁；附錄六，第 138 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8、附圖 4-1、附表 4-1、附表 6-1　<a href="#image-fig-17">查看 表 4-8</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜附錄六（探索性次群分析之歷史對照說明）</h3><dl>
+<dt>假設或研究問題</dt><dd>附錄六（探索性次群分析之歷史對照說明）</dd>
+<dt>比較、描述或預測的對象</dt><dd>交代先前將 010 號無效夜納入重度 OSA 次群之探索分析曾產出 LOOCV AUROC 0.89（中重度 0.73），明確說明不列入主要結論</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>早期探索次群定義</dd>
+<dt>論文結果</dt><dd>僅作探索性參考，不作為論文正式結論</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 69 頁；附錄六，第 143 頁</dd>
+<dt>相關表圖</dt><dd>無獨立圖表</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>表 4-8 裡「Belun 平均脈率在 LOOCV 竟然顯著（ρ = .37，q = .016），但 nFOPT 根本沒有心率訊號」是最經典的教材：只要同一人的其他夜晚留在訓練集，模型就能偷認出病人的呼吸特徵並直接背出他的平均心跳！</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="25"><h3>影片 25｜留一夜交叉驗證（LOOCV）與身份洩漏</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="../assets/posters/25.jpg" aria-label="留一夜交叉驗證（LOOCV）與身份洩漏">
+<source src="../media/videos/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹留一夜交叉驗證，簡稱 LOOCV，以及它為什麼會引發『身份洩漏』。如果一位病人有三個夜晚的資料，LOOCV 只抽其中一晚當考題，卻把同一個人的另外兩晚留在訓練集裡。結果模型不需要真的學會睡眠呼吸的規律，它只要認出『喔，這個波形風格是剛才看過的那個人』，就能把答案猜得很準。對比這張圖左右兩邊，左邊 LOSO-CV 把同一位病人的全部夜晚都移出訓練集；右邊 LOOCV 只抽出一個夜晚，同一個人的其他夜晚依然留在左邊讓模型偷學。這種做法會讓模型看起來準得嚇人，但其實只是在『認人』，一換到從沒見過的新病人身上，表現就會大幅滑落。這篇論文在假設三表四之八做了一個非常精彩的示範：作者刻意把嚴格的 LOSO-CV 和寬鬆的 LOOCV 並排呈現。以覺醒次數為例，在 LOSO 下相關係數只有零點二五，屬於名義顯著；換成 LOOCV 卻瞬間暴衝到零點六零。這個對照清楚提醒學界：只要忘記按病人分組切分資料，身份洩漏就會製造出虛假的高準確度。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/077.html">← 上一個：77. 留一受試者交叉驗證</a><a class="button" href="../category-07.html">回到本類別</a><a class="button" href="../methods/079.html">下一個：79. 內層分組五折交叉驗證與網格搜尋 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

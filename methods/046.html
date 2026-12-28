@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>46. 解析 Spearman p 值｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 46 項</p><h1>46. 解析 Spearman p 值</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>解析 Spearman p</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：隨機森林消融分析的顯著性</dd><dt>出現位置</dt><dd>第四章第四節，圖 4-5（第 66 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>算出 Spearman ρ 之後，論文有時直接給公式算出的 p 值，有時改用置換檢定 p 值，兩者差在哪裡？</dd>
+<dt>大概怎麼做</dt><dd>解析 Spearman p 值是用統計公式（t 分布或精確排序分布）直接計算「若兩者其實無關，偶然出現這麼大 ρ 的機率」，速度極快。</dd>
+<dt>為什麼用它</dt><dd>在單純的「每人只有一筆獨立資料」的相關檢定（如假設一、假設二）中，解析 p 值準確又省時；但碰到「同一個人有多晚資料、又跑了複雜交叉驗證」的假設三，公式假設不成立，就必須改用完整管線置換檢定。</dd>
+<dt>方法清單中的白話說明</dt><dd>圖 4-5 說明 Ridge 使用完整流程置換檢定，隨機森林則使用解析 Spearman p，也就是依公式計算的 p 值。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>假設兩件事其實沒有關係，用公式直接計算：光靠巧合，出現目前這麼強或更強排名關聯的機會有多大。</p></article><article class="card analogy"><h3>比喻 2</h3><p>像是先假設抽籤完全隨機，再用數學公式算出抽到目前這種排列的可能性，而不必真的重抽上千次。</p></article><article class="card analogy"><h3>比喻 3</h3><p>老師用現成公式檢查讀書排名和成績排名的關聯，算出在兩者無關的前提下，偶然得到這種結果的機率。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一、二、三（單變項獨立樣本相關檢定）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一、二、三（單變項獨立樣本相關檢定）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對受試者層級單變項 Spearman 相關（表 4-5、附表 4-2）計算解析 p 值作為未校正顯著性依據</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>假設一 28 人；假設二 24–28 人；假設三單變項 64 配對夜</dd>
+<dt>論文結果</dt><dd>例如假設二 Belun bAHI × Marder 激動 p &lt; .001；附表 4-2 頻譜呼吸速率標準差 × bAHI p &lt; .001、下降深度 P90 p = .002</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第二至四節，第 50、52–56 頁；附錄四，第 126 頁</dd>
+<dt>相關表圖</dt><dd>表 4-5、附表 4-2　<a href="#image-fig-15">查看 表 4-5</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>解析 p 值假設每一筆資料彼此獨立；只要資料有「同一病人多晚重複測量」或經過「模型訓練與選特徵」，解析 p 值會過於樂觀，這就是為什麼假設三和假設四的正式顯著性全部改採置換檢定。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-15"><figure><a href="../assets/images/a15.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a15.png" width="1187" height="312" alt="論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。"></a><figcaption>論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。 <a href="../assets/images/a15.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/045.html">← 上一個：45. 以 r 標示的其他相關</a><a class="button" href="../category-04.html">回到本類別</a><a class="button" href="../methods/047.html">下一個：47. 相關係數差值與絕對相關平均 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

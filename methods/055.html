@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>55. McNemar 檢定｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-05.html">第 5 類：一致性、信度與篩檢指標</a> › 第 55 項</p><h1>55. McNemar 檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>McNemar 檢定；McNemar p</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：兩種工具對同一批人的判定，是否有一邊系統性偏多</dd><dt>出現位置</dt><dd>第三章第五節，第 33 頁；第四章第二節，第 49 頁；附表 2-2（第 116 頁）；附圖 2-2（第 120 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>兩種工具判不一樣的那群人（FP 和 FN），是「兩邊互有高估低估」，還是「某一台機器系統性地拼命高估」？</dd>
+<dt>大概怎麼做</dt><dd>專門檢查 2×2 表裡判不一致的那兩格（偽陽性 FP vs 偽陰性 FN）人數有沒有嚴重失衡。</dd>
+<dt>為什麼用它</dt><dd>Cohen&#x27;s κ 看的是「整體一不一致」，McNemar 檢定看的是「有沒有單方向系統性偏高或偏低」（例如 Ridge 預測 bAHI 套原始切點時 FP = 9、FN = 0）。</dd>
+<dt>方法清單中的白話說明</dt><dd>只看兩種工具判定不一致的人，檢查其中一種不一致是否明顯多於另一種。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>同一群同學在看廣告前後，分別回答想不想買；只看改變答案的人，比較「從不想到想」和「從想到不想」的人數。</p></article><article class="card analogy"><h3>比喻 2</h3><p>同一批人用兩種方法判斷，兩種方法都相同的情況先不管，只比較兩種方法意見相反的兩類各有多少人。</p></article><article class="card analogy"><h3>比喻 3</h3><p>同一群學生參加兩次投票，檢查從贊成改成反對的人，是否明顯多於從反對改成贊成的人。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（檢驗 nFOPT 各方法是否存在系統性邊際誤分）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（檢驗 nFOPT 各方法是否存在系統性邊際誤分）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對主要方法、代表性敏感度方法、預測 bAHI 原始切點對照及 Belun 內部參照執行 McNemar 檢定</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>26 位共同受試者</dd>
+<dt>論文結果</dt><dd>預測 bAHI 套用原始臨床切點 ≥ 5 出現 9 位偽陽性、0 位偽陰性，McNemar p = .004，證實存在嚴重系統性高估（故排除作為盛行率估計）；主要方法 ≥ 5（p = 1.000）與 ≥ 15（p = .375）及其他代表性方法均無顯著單向偏移</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 33 頁；第四章第二節，第 49 頁；附錄二，第 116–117 頁；附錄六，第 139 頁</dd>
+<dt>相關表圖</dt><dd>附表 2-2、附表 6-1　<a href="#image-fig-21">查看 附表 2-2</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>McNemar p = 1.000 不代表兩台機器很一致（主要方法 ≥ 5 時 FP = 6、FN = 7，κ = 0.00，其實各錯一半），只代表它「高估跟低估的人數差不多，沒有單邊傾斜」。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-21"><figure><a href="../assets/images/a21.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a21.png" width="1438" height="279" alt="論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a21.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-07"><figure><a href="../assets/images/a7.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a7.png" width="1259" height="907" alt="論文原圖表：附圖 2-2，論文第 120 頁。原圖左上方 A：2×2 表、敏感度、特異度與 Cohen&#x27;s κ。"></a><figcaption>論文原圖表：附圖 2-2，論文第 120 頁。原圖左上方 A：2×2 表、敏感度、特異度與 Cohen&#x27;s κ。 <a href="../assets/images/a7.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="9"><h3>影片 09｜McNemar 檢定</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="../assets/posters/09.jpg" aria-label="McNemar 檢定">
+<source src="../media/videos/09_McNemar%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/09_McNemar%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/09_McNemar%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 McNemar 檢定。想像同一批病人，我們同時用倍靈指環和非接觸床墊來判斷他們有沒有睡眠呼吸中止症。這種同一群人測兩次的資料叫做配對資料。McNemar 檢定要回答的問題很精準：當兩種工具意見不同時，它們是兩邊各錯一半，還是明顯偏向同一邊系統性高估或低估？看這張二乘二表格，左上角和右下角是兩種工具意見一致的人，McNemar 檢定根本不管這兩格，它只盯著意見不一致的右上格 b 和左下格 c。如果沒有系統偏差，b 和 c 的人數應該差不多，就像丟公平硬幣正反面差不多一樣；如果一邊遠大於另一邊，p 值就會很小，提醒我們其中一個工具的切點偏掉了。在這篇論文的假設一裡，當作者把床墊預測模型直接套用原始切點，和倍靈指環做比對時，McNemar 檢定跑出 p 值等於零點零零四，立刻揪出明顯的系統性誤分。這就是為什麼作者決定不拿原始切點來報盛行率，而是改做切點校準，展現了非常嚴謹的統計把關。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/054.html">← 上一個：54. Cohen&#x27;s κ 一致性係數</a><a class="button" href="../category-05.html">回到本類別</a><a class="button" href="../methods/056.html">下一個：56. 巢狀 LOSO Youden 切點 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

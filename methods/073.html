@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>73. 梯度提升｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 73 項</p><h1>73. 梯度提升</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>梯度提升；GB</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：與其他預測模型比較</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；表 3-3（第 38 頁）；第四章第四節，第 65 頁；附表 4-1（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>除了把 300 棵樹平行平均（隨機森林）之外，另一種「讓下一棵樹專門修正上一棵樹猜錯的地方」的集成方法表現如何？</dd>
+<dt>大概怎麼做</dt><dd>依序種 60 棵極淺的樹（深度 2、學習率 0.05），每一棵新樹都針對前面所有樹加起來還猜錯的殘差去補救，慢慢逼近答案。</dd>
+<dt>為什麼用它</dt><dd>作為第四種非線性對照模型，確認在 64 夜小樣本下，複雜的梯度提升樹是否勝過簡單的 Ridge 線性模型。</dd>
+<dt>方法清單中的白話說明</dt><dd>一棵接一棵建立判斷樹，後面的樹專門修正前面還預測不好的地方。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>第一次投籃偏左，下一次針對偏差修正一點點；之後每一次都只修正前面累積下來還剩下的誤差。</p></article><article class="card analogy"><h3>比喻 2</h3><p>老師改作文，第一位先改大方向，第二位修正第一位沒改好的地方，後面的人繼續小幅補強。</p></article><article class="card analogy"><h3>比喻 3</h3><p>調整體溫時，每次只把目前還差的溫度修正一小部分，經過多次小修正後接近目標。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（四種預測模型橫向比較）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（四種預測模型橫向比較）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以深度 2、學習率 0.05、60 棵樹之梯度提升模型，在 LOSO-CV 與 LOOCV 下預測 25 項 Belun 指標</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）、108 項特徵</dd>
+<dt>論文結果</dt><dd>LOSO-CV 下均未通過族內 FDR（REM% ρ = .22、bAHI ρ = .32／R² = .17、REM 分鐘 .11、ODI4 .11）；LOOCV 下 REM% .47、bAHI .46、覺醒次數 .42（q &lt; .05）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 65 頁；附錄四，第 125–126 頁</dd>
+<dt>相關表圖</dt><dd>附表 4-1</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>梯度提升通常在大數據表格式資料上很強，但在只有 26 位病人的小樣本裡容易過度擬合雜訊；本論文橫向比較四種模型後，清楚示範「小樣本高維度時，簡單的 Ridge 反而是最穩健的選擇」。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-07.html#category-figures">查看「預測模型與交叉驗證」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="30"><h3>影片 30｜梯度提升（Gradient Boosting）</h3><p>片長 1:18</p>
+<video controls playsinline preload="none" poster="../assets/posters/30.jpg" aria-label="梯度提升（Gradient Boosting）">
+<source src="../media/videos/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹梯度提升，英文叫 Gradient Boosting。如果說隨機森林是三百位評審各自獨立打分再取平均，那梯度提升就是一場『接力訂正考卷』的團隊賽。第一棵小樹先給出初步答案，接著算算看每一筆還差了多少誤差；第二棵小樹不重頭猜，而是專門負責修補第一棵樹留下的誤差，一棒接一棒往前推進。看這張接力圖解：每一棵新加入的小樹都很淺，深度只有兩層，而且它修補的幅度還會乘上零點零五的小小學習率，只往前微調一點點。這樣慢慢疊加六十棵樹，既能捕捉微妙的非線性組合，又不會因為步子邁太大而在六十四個夜晚裡過度擬合。在假設三的模型評比中，梯度提升與隨機森林、Ridge、彈性網並列四大家族。作者特地選用深度二、學習率零點零五、六十棵樹的保守配置，讓這個強大的接力模型在小樣本下也不會走火入魔，完整檢驗非線性預測的真實潛力。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/072.html">← 上一個：72. 隨機森林</a><a class="button" href="../category-07.html">回到本類別</a><a class="button" href="../methods/074.html">下一個：74. 邏輯迴歸與 L2 正則化邏輯迴歸 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

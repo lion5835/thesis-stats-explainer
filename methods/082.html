@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>82. 迴歸係數與方向一致率｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 82 項</p><h1>82. 迴歸係數與方向一致率</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>β；標準化 β；Ridge 平均係數；方向一致率</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二至四：描述模型中各因素的方向與大小，以及跨折是否穩定</dd><dt>出現位置</dt><dd>表 4-5（第 53 頁）；表 4-6（第 56 頁）；第四章第五節，第 68 頁；附表 4-2（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>模型裡每個特徵「拉高或拉低結果」的力量有多大？而且在交叉驗證的 26 個折裡面，這個特徵的方向（正或負）會不會每折亂翻？</dd>
+<dt>大概怎麼做</dt><dd>迴歸係數 β 表示自變項每增加 1 單位（標準化 β 為 1 個 SD）時，結果平均變動多少；「Ridge 平均係數」是 26 折 LOSO 係數的平均，「方向一致率」是 26 折裡係數維持同一個正負號的比例（1.00 = 每一折方向都一樣）。</dd>
+<dt>為什麼用它</dt><dd>如果某特徵在這折是正的、換一折變負的，代表它極不穩定；方向一致率 1.00 代表不論留出哪位病人，這個特徵對結果的方向都始終如一。</dd>
+<dt>方法清單中的白話說明</dt><dd>係數表示其他條件相同時，該因素和結果的關係。方向一致率看不同交叉驗證中，係數的正負方向是否相同。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>計程車每多走 1 公里，車資平均增加 20 元，這個 20 元就像迴歸係數。</p></article><article class="card analogy"><h3>比喻 2</h3><p>每次重新分組計算，讀書時間和成績的關係都是正向，方向一致率就是 100%。</p></article><article class="card analogy"><h3>比喻 3</h3><p>冷氣每調低 1 度，電費平均上升多少，可以用係數表示；重複分析時若每次都是上升，方向就很一致。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（逐步校正等級迴歸標準化 β）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（逐步校正等級迴歸標準化 β）</dd>
+<dt>比較、描述或預測的對象</dt><dd>估計四種 OSA 暴露在 M0–M5 模型中對收案時症狀與臨床參數之標準化迴歸係數 β</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人</dd>
+<dt>論文結果</dt><dd>Belun bAHI 對 Marder 激動 M1 β = −.59（p = .003）、M3 −.44（p = .031）；對 Kay P M1 −.56、Kay G −.53、Marder 正性 −.52</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第三節，第 53–56 頁</dd>
+<dt>相關表圖</dt><dd>表 4-5、表 4-6　<a href="#image-fig-15">查看 表 4-5</a>、<a href="#image-fig-16">查看 表 4-6</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設三（驅動特徵之 Ridge 平均係數與 26 折方向一致率）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（驅動特徵之 Ridge 平均係數與 26 折方向一致率）</dd>
+<dt>比較、描述或預測的對象</dt><dd>列出驅動 bAHI、ODI4、REM 分鐘與覺醒次數預測之主要 nFOPT 特徵之 Ridge 平均係數與方向一致率</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 配對夜／26 人（26 折 LOSO-CV）</dd>
+<dt>論文結果</dt><dd>10 項核心驅動特徵之方向一致率全數為 1.00：例如驅動 bAHI 為最長體動（對數）+0.420、呼吸週期 CV +0.379、下降深度 P90 −0.377、濾除後嘆息率 +0.310；REM 分鐘為嘆息型大呼吸占比 +3.721；覺醒次數為翻身率 +2.594</dd>
+<dt>章節與論文印刷頁碼</dt><dd>附錄四，第 126 頁</dd>
+<dt>相關表圖</dt><dd>附表 4-2</dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（第一、三、五階段混合模型 β 與第七階段負性／退縮校正 β）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第一、三、五階段混合模型 β 與第七階段負性／退縮校正 β）</dd>
+<dt>比較、描述或預測的對象</dt><dd>估計各階段 nFOPT 特徵對應 PANSS 分數或逐日退縮症狀之迴歸係數 β</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>第一階段 81 次／25 人；第三階段 100 次／28 人；第五階段 89 次／24 人；第七階段 502 夜</dd>
+<dt>論文結果</dt><dd>第一階段 RMSSD → Kay G β = −5.01（p = .062）；第三階段 β = −2.719（q = .844）；第五階段週期性呼吸比例 → Marder 負性 β = 37.4（q = .028，探索線索）；第七階段退縮 → 週期調變深度校正藥物後 β = +.48（95% CI .13–.82）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 68–69 頁；附錄五，第 135–136 頁</dd>
+<dt>相關表圖</dt><dd>附表 5-1、附表 5-2</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>方向一致率 1.00 說明特徵在這個樣本裡方向非常穩定，但因為 108 個特徵彼此高度相關，單看 Ridge 係數大小仍須對照附表 4-2 旁邊的單變項 ρ 一起判讀。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-15"><figure><a href="../assets/images/a15.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a15.png" width="1187" height="312" alt="論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。"></a><figcaption>論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。 <a href="../assets/images/a15.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-16"><figure><a href="../assets/images/a16.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a16.png" width="1316" height="458" alt="論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a16.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/081.html">← 上一個：81. 勝算比</a><a class="button" href="../category-08.html">回到本類別</a><a class="button" href="../methods/083.html">下一個：83. 標準化差異 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>64. 線性模型與異質變異穩健標準誤｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 64 項</p><h1>64. 線性模型與異質變異穩健標準誤</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>線性模型；異質變異穩健標準誤；傳統標準誤</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四第四階段：前後期變化分析</dd><dt>出現位置</dt><dd>附錄五，附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>一般線性迴歸假設「誤差大小到處都一樣」，如果資料誤差忽大忽小，怎麼避免標準誤算錯？</dd>
+<dt>大概怎麼做</dt><dd>套用異質變異穩健標準誤（robust standard errors，如 HC 估計量），在誤差不均勻時修正 p 值；但小樣本下某些穩健標準誤可能因離群值而過度收窄，所以論文同時與傳統標準誤及排除離群值後交叉比對。</dd>
+<dt>為什麼用它</dt><dd>作為穩健性把關：確認表面顯著的線性模型結果不是來自單一估計方式或少數離群點的幻覺。</dd>
+<dt>方法清單中的白話說明</dt><dd>線性模型用直線關係描述資料。當每位病人資料的波動大小不同時，穩健標準誤用來調整不確定性的估計。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>用一條直線描述讀書時間和成績，但高分同學的成績比較分散、低分同學比較集中；計算不確定性時要考慮這種分散程度不同。</p></article><article class="card analogy"><h3>比喻 2</h3><p>測量不同距離時，近距離誤差小、遠距離誤差大，估計直線的可靠程度時不能假設每個點的誤差都一樣。</p></article><article class="card analogy"><h3>比喻 3</h3><p>商店規模越大，營業額的波動可能越大；畫出規模和營業額的直線關係後，要用能容許波動不一致的方法估計誤差。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第四階段：特質層級與前後期變化之穩健性把關）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第四階段：特質層級與前後期變化之穩健性把關）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在第四階段線性模型中發現以異質變異穩健標準誤計算時出現顯著結果，隨即換用傳統標準誤並排除離群值重算檢驗</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>受試者平均 n = 28（40 項）；前後期變化 n = 23（40 項）</dd>
+<dt>論文結果</dt><dd>線性模型異質變異穩健標準誤所見之顯著結果，在換用傳統標準誤與排除離群值後完全消失，因此判定第四階段未獲支持</dd>
+<dt>章節與論文印刷頁碼</dt><dd>附錄五，第 136 頁</dd>
+<dt>相關表圖</dt><dd>附表 5-2</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>這是一個很棒的教學案例：穩健標準誤在大樣本很有用，但在只有二十幾人的小樣本裡反而可能低估變異而製造假顯著；只要換個標準誤或拿掉一兩個離群值就消失的結果，就絕不該當成主要發現。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-06.html#category-figures">查看「迴歸與重複測量模型」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="21"><h3>影片 21｜線性模型與異質變異穩健標準誤</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="../assets/posters/21.jpg" aria-label="線性模型與異質變異穩健標準誤">
+<source src="../media/videos/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹線性模型與異質變異穩健標準誤。一般線性迴歸有個隱藏前提，就是資料點在趨勢線上下散開的寬度到處都差不多。但如果左邊的點緊緊貼著線、右邊的點卻像扇子一樣散得很開，這種現象叫異質變異，會讓傳統的標準誤和 p 值失真，因此統計學家發明了異質變異穩健標準誤。穩健標準誤的做法，是不用單一平均寬度來代表全場誤差，而是直接拿每個資料點自己的殘差平方去修正誤差估計。不過在人數只有二十幾人的小樣本裡，穩健標準誤有時反而會被單一離群值拉低、製造出假顯著，所以最嚴謹的做法，是同時對照傳統標準誤，並且檢查拿掉離群值後結果還在不在。這篇論文假設四的第四階段就是一個極佳的教材示範：當作者跑線性模型時，異質變異穩健標準誤原本曾跳出看似顯著的結果，但一換回傳統標準誤並排除離群值後，顯著性就完全消失了。作者選擇誠實呈現這個對照並判定不顯著，完美示範了怎麼防止小樣本的假陽性。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/063.html">← 上一個：63. 混合效果模型</a><a class="button" href="../category-06.html">回到本類別</a><a class="button" href="../methods/065.html">下一個：65. 斜率對斜率與時間趨勢分析 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

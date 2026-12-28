@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21. 資料稽核、去重複與有效夜篩選｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 21 項</p><h1>21. 資料稽核、去重複與有效夜篩選</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>資料稽核；資料稽核與清整；有效夜；高缺漏</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>全研究：決定哪些夜晚與特徵可以進入分析</dd><dt>出現位置</dt><dd>第三章第三節，表 3-2（第 25 頁）；第三章第五節，第 29–31 頁；圖 3-3（第 28 頁）；附表 1-2（第 114 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>原始醫療與感測器資料常有貼錯、沒戴好、換床或太短的雜訊，怎麼在分析前把髒資料清乾淨？</dd>
+<dt>大概怎麼做</dt><dd>逐筆核對原始檔案：刪掉跨人重複貼上和無效紀錄、依床位配置表修正換床歸屬、訂出最短有效時數門檻（Belun 總睡眠時間 TST ≥ 180 分鐘；nFOPT 在床 ≥ 1 小時且穩定呼吸 ≥ 0.25 小時），並剔除缺漏 &gt; 30% 的特徵。</dd>
+<dt>為什麼用它</dt><dd>垃圾進、垃圾出（garbage in, garbage out）；例如 030 號病人有一晚只睡了 4 分鐘，不刪掉會把個人平均 bAHI 從 1.1 拉高到 5.8，直接判錯 OSA。</dd>
+<dt>方法清單中的白話說明</dt><dd>排除重複、無效或太短的紀錄。倍靈指環主要分析要求總睡眠時間至少 180 分鐘；缺漏超過 30% 的平均呼吸暫停時長特徵也被排除。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>整理班費帳目時，刪掉重複登記的同一筆支出，並把記錯人的帳改回正確的人。</p></article><article class="card analogy"><h3>比喻 2</h3><p>老師收作業時，先確認每份作業是誰的、有沒有缺頁，頁數太少的作業另外標記。</p></article><article class="card analogy"><h3>比喻 3</h3><p>整理運動手錶紀錄時，只保留記錄時間足夠長、資料完整的日子，太短的紀錄不拿來分析。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 4 個）</h2><article class="card context" id="context-1"><h3>情境 1｜倍靈指環資料清整（93 筆 → 87 獨立夜 → 73 有效夜）</h3><dl>
+<dt>假設或研究問題</dt><dd>倍靈指環資料清整（93 筆 → 87 獨立夜 → 73 有效夜）</dd>
+<dt>比較、描述或預測的對象</dt><dd>排除 4 筆跨受試者完全相同之重複貼上（010／011 之 2025-12-17；012／013 之 2026-01-13）、1 筆無效紀錄（030 之 2026-11-09），合併 1 夜同夜分段，再排除 14 夜（10 人）TST &lt; 180 分鐘短紀錄</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>原始 93 筆（29 人）→ 87 個獨立夜 → 73 個有效夜（28 人）</dd>
+<dt>論文結果</dt><dd>得 73 個有效夜（83.9%，28 人）；例如 030 移除 TST 4 分鐘夜後平均 bAHI 由 5.8 降為 1.1；010 唯一夜 TST 88 分鐘不列入主分析</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 29–30 頁；第三章第七節，第 40 頁；第四章第一節，第 45 頁</dd>
+<dt>相關表圖</dt><dd>圖 3-3、表 4-2、附表 6-1</dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜nFOPT 床墊資料清整與換床歸屬（507 正式夜 → 504 有效夜）</h3><dl>
+<dt>假設或研究問題</dt><dd>nFOPT 床墊資料清整與換床歸屬（507 正式夜 → 504 有效夜）</dd>
+<dt>比較、描述或預測的對象</dt><dd>依「受試者 × 床墊配置區間」歸屬每一夜，排除 007／008 互換床位當晚（2025-12-04）、更正 024 感測器識別碼誤植、排除配置邊界短片段及未達「在床 ≥ 1 小時且穩定呼吸 ≥ 0.25 小時」之 3 夜</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>507 個正式夜（27 人）→ 504 個有效夜（27 人）</dd>
+<dt>論文結果</dt><dd>有效率 99.4%（504/507 夜），每人中位數 18 夜（範圍 1–47）；假設四第七至八階段再依事件濾除品質標準保留 502 夜</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 30 頁；第三章第七節，第 40 頁；第四章第一節，第 45 頁；附錄一，第 114 頁</dd>
+<dt>相關表圖</dt><dd>圖 3-3、附表 1-2</dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜nFOPT 特徵高缺漏剔除</h3><dl>
+<dt>假設或研究問題</dt><dd>nFOPT 特徵高缺漏剔除</dd>
+<dt>比較、描述或預測的對象</dt><dd>在建立最終 108 項特徵架構時，剔除缺漏比例 &gt; 30% 的特徵</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>nFOPT 候選特徵清單</dd>
+<dt>論文結果</dt><dd>排除高缺漏之「平均呼吸暫停時長」1 項特徵</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第三節，第 25 頁</dd>
+<dt>相關表圖</dt><dd>表 3-2</dd>
+</dl></article><article class="card context" id="context-4"><h3>情境 4｜臨床量表與醫囑資料稽核</h3><dl>
+<dt>假設或研究問題</dt><dd>臨床量表與醫囑資料稽核</dd>
+<dt>比較、描述或預測的對象</dt><dd>逐題核對 120 筆紙本與電子 PANSS 表單、標註 3 組 36 題完全相同之疑似重複謄錄（005 第 2–3 次、006 第 5–6 次、021 第 6–7 次），並修正藥物事件定義（改為「相異藥名＋夜間 21:00 生效」）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>31 人、129 次 PANSS 評估、13,191 筆護理紀錄、1,057 個住院日</dd>
+<dt>論文結果</dt><dd>紙本與電子差異 0 題；原醫囑行數誤判之 80 次「增加」中有 37 次屬次日回復之同藥換單，修正後避免假性調藥</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第三節，第 26–27 頁；第三章第五節，第 31 頁；附錄六，第 140 頁</dd>
+<dt>相關表圖</dt><dd>附表 6-1</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>資料稽核不是「挑喜歡的資料留」，而是用事前一致的客觀規則把明確錯誤清掉；同時所有排除筆數與原因都必須像本論文一樣透明交代，並於敏感度分析中檢驗納入短夜的影響。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-03.html#category-figures">查看「資料前處理與訊號統計特徵」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/020.html">← 上一個：20. 假設判定規則</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/022.html">下一個：22. 日期位移診斷與精確配對 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

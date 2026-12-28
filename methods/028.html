@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>28. 對數轉換｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 28 項</p><h1>28. 對數轉換</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>log；對數；log 住院天數；log 振幅</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二、四及特徵計算：轉換住院天數、體動時間與振幅</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁；表 3-2（第 25 頁）；表 4-6（第 56 頁）；圖 4-3（第 60 頁）；附錄一，第 111 頁；附表 4-2（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>有些數值呈現倍數成長或嚴重右偏（例如住院 7 天到 60 天、振幅相差 4.7 倍），怎麼拉平尺度讓線性模型好處理？</dd>
+<dt>大概怎麼做</dt><dd>把原本的數值取對數（log），把「乘除倍數關係」變成「加減距離關係」，同時把極端大值的尾巴拉回來。</dd>
+<dt>為什麼用它</dt><dd>取對數後，振幅差 2 倍和差 4 倍變成等距增量，住院天數也不會因為少數住很久的病人而主導整條迴歸線。</dd>
+<dt>方法清單中的白話說明</dt><dd>把數值取對數，縮小特別大的數值與一般數值之間的差距。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>地震規模每增加一級，代表的能量或振幅是乘上固定倍數；對數把倍數關係變成相等的刻度。</p></article><article class="card analogy"><h3>比喻 2</h3><p>聲音的分貝用對數表示，讓從很小聲到非常大聲的範圍都能放在容易閱讀的尺上。</p></article><article class="card analogy"><h3>比喻 3</h3><p>存款從 100 元變 200 元、從 1000 元變 2000 元，都是變成 2 倍；取對數後，這兩段增加的距離相同。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（逐步校正等級迴歸模型 M2、M3）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（逐步校正等級迴歸模型 M2、M3）</dd>
+<dt>比較、描述或預測的對象</dt><dd>將住院天數取對數（log 住院天數）作為共變項加入 M2 與 M3 模型，控制住院長短對 OSA 與收案時激動關聯的混雜</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人</dd>
+<dt>論文結果</dt><dd>Belun bAHI 對收案時 Marder 激動之 β 由 M1 的 −.59 略降為 M2（加 log 住院天數）的 −.56（p = .005）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 56 頁</dd>
+<dt>相關表圖</dt><dd>表 4-6　<a href="#image-fig-16">查看 表 4-6</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設三（驅動特徵：最長體動取對數）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（驅動特徵：最長體動取對數）</dd>
+<dt>比較、描述或預測的對象</dt><dd>將整夜最長體動時長取對數作為預測同夜 Belun bAHI 之 nFOPT 特徵（同時排除 6 項與原值高度重複之對數重複特徵，見表 3-2）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>最長體動（對數）為驅動 bAHI 預測之首位 Ridge 特徵（Ridge 平均係數 +0.420，方向一致率 1.00，單變項 ρ = .24，p = .060）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第三節，第 25 頁；附錄四，第 126 頁</dd>
+<dt>相關表圖</dt><dd>表 3-2、附表 4-2</dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（第七階段：振幅變異拆解）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第七階段：振幅變異拆解）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對 nFOPT 振幅取對數（log 振幅），拆解單夜內振幅變異有多少比例是由翻身切換姿勢段所解釋</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>502 個有效 nFOPT 夜</dd>
+<dt>論文結果</dt><dd>姿勢段切換解釋之 log 振幅變異中位數達 73%（IQR 58–85%），同夜各姿勢段振幅相差中位 4.7 倍，證明原始振幅不能跨姿勢直接當換氣量</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 69 頁；附錄一，第 111 頁；附錄五，第 129 頁</dd>
+<dt>相關表圖</dt><dd>附圖 5-1　<a href="#image-fig-10">查看 附圖 5-1</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>取對數能壓平極端值、把倍數變成加減，但前提是原始數值必須大於 0；對數尺度的係數代表「比例變化」而非原始單位的線性加減。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-16"><figure><a href="../assets/images/a16.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a16.png" width="1316" height="458" alt="論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a16.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-10"><figure><a href="../assets/images/a10.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a10.png" width="2348" height="608" alt="論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。"></a><figcaption>論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。 <a href="../assets/images/a10.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="45"><h3>影片 45｜對數轉換（Log Transformation）</h3><p>片長 1:23</p>
+<video controls playsinline preload="none" poster="../assets/posters/45.jpg" aria-label="對數轉換（Log Transformation）">
+<source src="../media/videos/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹高中數學大家最熟悉的工具在統計上的妙用：對數轉換，也就是取 Log。在醫院裡，像住院天數這種數字常常拖著一條長長的右尾巴——大多數人住兩三週，但偶爾有人住到一百多天。如果直接拿原始天數放進線性迴歸當校正變項，少數住很久的極端點就會產生超大槓桿，把整條線拉歪。看這張前後對比圖：左邊原始資料擠在左側、右邊拖著一根長尾巴；經過對數轉換變成右邊後，整個山丘瞬間變得左右對稱多了！因為對數會把極大的數字溫和壓縮，讓『十天變二十天』跟『二十天變四十天』這種同樣加倍的變化，在數線上變成一樣寬的距離，模型校正起來既公平又穩定。在這篇論文假設二的 M2 逐步校正模型裡，作者特別把住院天數先做對數轉換，再放進模型裡當作控制變項。這個看似簡單的高中數學技巧，有效防止了少數超長住院天數的病人主導整個迴歸校正，是生物統計裡最經典又實用的資料轉換工具。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/027.html">← 上一個：27. 個人內標準化</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/029.html">下一個：29. 零洩漏前處理 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>96. 全域偽發現率校正｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-10.html">第 10 類：多重比較校正</a> › 第 96 項</p><h1>96. 全域偽發現率校正</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>全域 FDR；合併所有終點之全域 FDR；全域最小 q；合併 q</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四及其他多項分析：把更多檢定合併後再次校正</dd><dt>出現位置</dt><dd>名詞界定，第 XVI 頁；第三章第五節，第 36 頁；第四章第五節，第 67、74 頁；表 4-13（第 83 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>把同一個階段裡「所有終點、所有特徵」全部混在一起當成一個超大檢定族，用最嚴格的一把尺重算 FDR，結果還站得住腳嗎？</dd>
+<dt>大概怎麼做</dt><dd>不再分成小族，而是把所有主要終點的 p 值通通合併成一個大集合執行 BH-FDR，報告全域最小 q 值。</dd>
+<dt>為什麼用它</dt><dd>作為最嚴格的誠實煞車：避免因為分了太多小族而漏看整體假陽性風險，清楚界定哪些發現已達確證等級、哪些仍屬探索性。</dd>
+<dt>方法清單中的白話說明</dt><dd>把不同組的檢定合在一起校正。假設四預警結果的全域 FDR 最小 q = .115，沒有結果通過。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>不只在各班內部分別校正，而是把全校所有班級的檢查結果合成一大組，再一起校正。</p></article><article class="card analogy"><h3>比喻 2</h3><p>把所有部門提出的異常訊號放進同一個清單，統一調整標準，避免分組時忽略整體檢查次數。</p></article><article class="card analogy"><h3>比喻 3</h3><p>一次檢查整座果園的所有樹木，全部樹一起納入多重比較校正，而不是每一區各自校正。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第五階段合併 q、第七階段第 1 項 511 檢定全域 FDR、第八階段所有預警終點全域 FDR）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第五階段合併 q、第七階段第 1 項 511 檢定全域 FDR、第八階段所有預警終點全域 FDR）</dd>
+<dt>比較、描述或預測的對象</dt><dd>分別對第五階段 56 項（合併 q）、第七階段呼吸形態 511 項（全域 FDR）與第八階段全部預警終點（全域 FDR）執行全域多重比較校正</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>第五階段 444 夜／26 人；第七階段 23 人／445 夜；第八階段 502 夜</dd>
+<dt>論文結果</dt><dd>第五階段週期呼吸 × Marder 負性合併 q = .044（僅 10 人變動，列探索線索）；第七階段 511 項僅 1 組通過全域 FDR（夜眠時數 × 短暫體動 r = −.416，屬效度驗證）；第八階段預警合併所有主要終點之全域 FDR 最小 q = .115（0 項通過），故全體預警發現誠實定調為探索性</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 67–68、74、80 頁；第四章第七節，第 83 頁；附錄五，第 136–137 頁</dd>
+<dt>相關表圖</dt><dd>表 4-13、附表 5-2</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>「族內 q = .040／.048，但全域最小 q = .115」是本論文對假設四預警結果最精準的一句評價：方向一致、值得前瞻驗證，但還沒強到可以在今天直接寫進臨床準則。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-10.html#category-figures">查看「多重比較校正」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="39"><h3>影片 39｜BH-FDR 偽發現率校正（分族、全域與三級判讀）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="../assets/posters/39.jpg" aria-label="BH-FDR 偽發現率校正（分族、全域與三級判讀）">
+<source src="../media/videos/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹這篇論文最常出現的統計名詞：Benjamini–Hochberg 偽發現率校正，簡稱 BH-FDR，以及校正後的 q 值。如果我們只做一次檢定，p 值小於零點零五代表誤報機率不到百分之五；但如果一次做一百個檢定，就算資料全是亂數，光靠運氣也會蹦出五個假顯著！BH-FDR 就是專門解決多重比較假陽性的聰明方法。看這張圖就能秒懂 BH-FDR 的算法：把同一個檢定家族裡所有 p 值從最小排到最大，跟一條慢慢上升的斜線門檻比較，並換算成校正後的 q 值。這篇論文還定下清楚的三級判讀：q 小於零點零五才算通過多重比較校正；如果原始 p 小於零點零五但 q 大於等於零點零五，則誠實稱為『名義顯著』，只當探索參考，絕不當作定論。在這篇論文裡，BH-FDR 貫穿了假設二、假設三與假設四的全部檢定。作者不只依照預先設定的檢定族做分族校正，還同時報告更嚴格的全域校正，並嚴格遵守『通過 FDR』與『名義顯著』的三級判讀規則，是防止假陽性、展現研究誠信的最佳典範。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/094.html">94. 未校正 p 值</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/095.html">95. 分族 Benjamini–Hochberg 偽發現率校正</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/097.html">97. 三級顯著性判讀</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/095.html">← 上一個：95. 分族 Benjamini–Hochberg 偽發現率校正</a><a class="button" href="../category-10.html">回到本類別</a><a class="button" href="../methods/097.html">下一個：97. 三級顯著性判讀 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

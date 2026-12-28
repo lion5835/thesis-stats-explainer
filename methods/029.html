@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>29. 零洩漏前處理｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 29 項</p><h1>29. 零洩漏前處理</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>零洩漏前處理；零洩漏</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：避免測試資料的資訊提前進入訓練</dd><dt>出現位置</dt><dd>摘要，第 II、IV 頁；名詞界定，第 XVI 頁；第三章第五節，第 34 頁；第三章第七節，第 41 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>為什麼大家常說機器學習論文容易「自己騙自己」？怎麼保證模型在考試前完全沒偷看過答案？</dd>
+<dt>大概怎麼做</dt><dd>所有會用到資料統計量的步驟——中位數補值、近零變異剔除、共線性過濾、z 標準化、超參數挑選、最佳切點挑選——全部嚴格關在「訓練折」裡面重新算一次，再套用到被留出的測試病人；且個人化基線只用「當夜以前」的紀錄，絕不偷看未來。</dd>
+<dt>為什麼用它</dt><dd>如果先把全部 26 人的資料一起標準化或選切點再切測試集，測試病人的資訊早就滲進模型了，會把沒用的模型捧成看起來很準。</dd>
+<dt>方法清單中的白話說明</dt><dd>補值、篩選特徵與標準化都只用訓練資料來決定，內層交叉驗證時也重新做一次。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>準備模擬考時，只能用練習題整理複習重點，不能偷看正式考題來決定要讀什麼。</p></article><article class="card analogy"><h3>比喻 2</h3><p>猜明天的天氣時，只能參考今天以前的資料，不能把明天之後的紀錄拿來幫忙。</p></article><article class="card analogy"><h3>比喻 3</h3><p>教練用甲隊的資料制定戰術，再去測試乙隊；制定戰術的每一步都不能使用乙隊的資料。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（nFOPT 巢狀 LOSO Youden 切點）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（nFOPT 巢狀 LOSO Youden 切點）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在每一外層折中，僅以其他受試者資料決定 Youden 最佳切點，再套用於被留出受試者</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>26 位共同受試者（延伸套用至 27 人含 010）</dd>
+<dt>論文結果</dt><dd>如實揭露主要方法個人層級一致性僅 ≥ 5 κ = 0.00、≥ 15 κ = 0.43，避免以全資料選切點造成的樂觀假象</dd>
+<dt>章節與論文印刷頁碼</dt><dd>名詞界定，第 XVII 頁；第三章第五節，第 33 頁；第四章第二節，第 49 頁</dd>
+<dt>相關表圖</dt><dd>附表 2-1、附表 2-2　<a href="#image-fig-21">查看 附表 2-2</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設三（LOSO-CV 與 1,000 次完整管線置換）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（LOSO-CV 與 1,000 次完整管線置換）</dd>
+<dt>比較、描述或預測的對象</dt><dd>中位數補值、近零變異剔除、|r| &gt; 0.95 共線性過濾、z 標準化與內層超參數選擇均只在訓練折擬合</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）、108 項特徵、25 項 Belun 指標</dd>
+<dt>論文結果</dt><dd>產出真實的樣本外預測效能（REM% ρ = .44、bAHI ρ = .35、REM 分鐘 ρ = .35、ODI4 ρ = .33，R² 0.03–0.11）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第三章第七節，第 41 頁；第四章第四節，第 61–65 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8、圖 4-4　<a href="#image-fig-17">查看 表 4-8</a>、<a href="#image-fig-04">查看 圖 4-4</a></dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（第八階段：提前 1–3 天多特徵預警模型）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：提前 1–3 天多特徵預警模型）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在 LOSO-CV 中所有前處理只於訓練折擬合，且個人化基線偏離嚴格只減去「該夜之前」所有有錄夜平均（不用未來夜）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>可錄得夜晚（至多 24 人／502 夜；表 4-12 各終點 6–22 人）</dd>
+<dt>論文結果</dt><dd>新發激躁／約束／緊急肌肉注射加入 nFOPT 之 ΔAUROC = +.100（p = .004，q = .048），並經 500 次受試者區塊置換驗證</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 76–79 頁</dd>
+<dt>相關表圖</dt><dd>表 4-12、圖 4-8　<a href="#image-fig-20">查看 表 4-12</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>零洩漏前處理往往會讓數字看起來「沒有別人的論文那麼漂亮」，但那才是真實臨床上遇到新病人時真正拿得到的表現；教實習生看論文時，第一件該問的事就是「前處理有沒有關在交叉驗證裡面」。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-21"><figure><a href="../assets/images/a21.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a21.png" width="1438" height="279" alt="論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a21.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-04"><figure><a href="../assets/images/a4.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a4.png" width="1598" height="727" alt="論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。"></a><figcaption>論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。 <a href="../assets/images/a4.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-20"><figure><a href="../assets/images/a20.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a20.png" width="1546" height="405" alt="論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a20.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="26"><h3>影片 26｜零洩漏資料前處理（補值、剔除、過濾與標準化）</h3><p>片長 1:25</p>
+<video controls playsinline preload="none" poster="../assets/posters/26.jpg" aria-label="零洩漏資料前處理（補值、剔除、過濾與標準化）">
+<source src="../media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹零洩漏資料前處理。資料在送進機器學習模型前，通常要先經過四道清潔程序：用中位數補齊缺漏值、剔除幾乎不會變動的近零變異特徵、過濾高度重複的共線性特徵，以及把單位統一的 z 標準化。但魔鬼藏在細節裡：如果先把全部資料混在一起做這四步，就已經把測試集的資訊偷偷洩漏給模型了。看這張管線圖：每一次切分出訓練折和測試折後，中位數補值要填哪個數字、哪些特徵變異太小要刪掉、哪兩項特徵相關超過零點九五要過濾、以及 z 標準化的平均與標準差，通通只能從訓練折裡面算出來，然後拿著這把尺去量測試折。連內層挑參數的五折交叉驗證，也要每一折重新算一次。在這篇論文的假設三裡，面對一百零八項單位各異的床墊特徵，作者把中位數補值、近零變異剔除、共線性過濾與 z 標準化全部包進交叉驗證管線中，每一折都只在訓練資料裡重新擬合。這種零洩漏設計，確保我們看到的每一分預測力都是紮紮實實的真功夫。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/023.html">23. 中位數補值</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/024.html">24. 近零變異剔除</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/026.html">26. z 標準化</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/025.html">25. 共線性過濾</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/028.html">← 上一個：28. 對數轉換</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/030.html">下一個：30. 藥物等效劑量換算 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

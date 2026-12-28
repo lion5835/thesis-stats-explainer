@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>88. AUROC 增量｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 88 項</p><h1>88. AUROC 增量</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>ΔAUROC；AUROC 增量</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：加入床墊特徵後，預警能力增加多少</dd><dt>出現位置</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 76 頁；表 4-12（第 77 頁）；圖 4-8（第 78 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>原本護理師只看臨床資料已經有一定預測力，現在把 nFOPT 床墊訊號加進去，AUROC 到底多提升了幾分？</dd>
+<dt>大概怎麼做</dt><dd>把「臨床＋nFOPT 模型」的 AUROC 減去「僅臨床基線模型」的 AUROC（ΔAUROC），再用受試者區塊置換檢定判斷這段增量是不是偶然。</dd>
+<dt>為什麼用它</dt><dd>直接回答床墊的「額外臨床價值」，而不是只看模型單獨跑出來的絕對分數。</dd>
+<dt>方法清單中的白話說明</dt><dd>用加入床墊特徵後的 AUROC，減去只用臨床基線模型的 AUROC。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>原本只看雲量，區分下雨和晴天的能力是 0.70；加入濕度後變成 0.80，增加的 0.10 就是增量。</p></article><article class="card analogy"><h3>比喻 2</h3><p>原本只用入學成績排序，加入平時成績後，分辨能力提高多少，就是新資料帶來的增量。</p></article><article class="card analogy"><h3>比喻 3</h3><p>比較兩支球隊的辨識或預測工具時，先後使用同一批資料，計算新工具讓 AUROC 上升或下降多少。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第八階段：提前 1–3 天預警之臨床＋nFOPT 相對臨床基線增量）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：提前 1–3 天預警之臨床＋nFOPT 相對臨床基線增量）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對全部 9 項未來 1–3 天預警終點計算合併與病患內 ΔAUROC，並以 500 次受試者區塊置換與族內 BH-FDR 檢定顯著性</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>可錄得夜晚（表 4-12 各終點 6–22 人）</dd>
+<dt>論文結果</dt><dd>新發激躁／約束／緊急肌肉注射：合併 ΔAUROC = +.100（p = .004，q = .048）、病患內 +.053（p = .004，q = .048），為本階段唯一通過族內 FDR 之增量結果；惡化 vs 穩定病患內 +.225（p = .032，q = .13）、急性惡化病患內 +.034（p = .018，q = .11）為名義顯著；非出院連續缺錄 −.066／−.105（無增量）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>中文摘要，第 III 頁；第三章第五節，第 36 頁；第四章第五節，第 76–80 頁</dd>
+<dt>相關表圖</dt><dd>表 4-12、圖 4-8　<a href="#image-fig-20">查看 表 4-12</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>ΔAUROC = +.100 通過了該終點族內 FDR（q = .048），但合併全體終點的全域 FDR 最小 q = .115 未通過，因此論文誠實定位它為「值得前瞻驗證的探索性增量預警」，而非已定案的臨床工具。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-20"><figure><a href="../assets/images/a20.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a20.png" width="1546" height="405" alt="論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a20.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="35"><h3>影片 35｜AUROC：合併、病患內與增量（ΔAUROC）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/35.jpg" aria-label="AUROC：合併、病患內與增量（ΔAUROC）">
+<source src="../media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹醫學和機器學習最常見的分類成績單：AUROC，也就是受試者工作特徵曲線下面積，以及它在這篇論文中的進階變形：病患內 AUROC 和增量 ΔAUROC。AUROC 的白話意思超級好懂：隨機抽一個有事的夜晚和一個沒事的夜晚，模型有多大機率給有事的那晚打比較高的風險分數？零點五等於丟硬幣亂猜，一點零就是完美分開。看這張圖，橫軸是偽陽性率，縱軸是真陽性率，中間的虛線就是零點五的丟硬幣水準。曲線越往左上角拱起，下面的面積 AUROC 就越大。如果原本只靠臨床資料畫出灰線，加入床墊特徵後變成更高的藍線，兩條線中間多出來的面積就是 ΔAUROC，專門衡量『多加了床墊到底有沒有額外幫助』。在這篇論文的假設三與假設四裡，AUROC、病患內 AUROC 與 ΔAUROC 三管齊下。最亮眼的探索性發現是在提前一到三天預警分析中，把非接觸床墊的個人化基線偏離加到臨床基線模型後，對新發激躁、約束或緊急肌肉注射的合併 ΔAUROC 提升了正零點一零零，客觀量化了床墊帶來的額外預警價值。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/075.html">75. 臨床基線模型與多特徵模型</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/087.html">87. 受試者工作特徵曲線下面積</a> <span class="badge used">本研究使用</span></li></ul></details><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="38"><h3>影片 38｜受試者區塊置換檢定（500 次）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/38.jpg" aria-label="受試者區塊置換檢定（500 次）">
+<source src="../media/videos/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者區塊置換檢定。前面看到在提前一到三天多特徵預警模型裡，加入床墊特徵讓 AUROC 增加了零點一零零。但這零點一零零的進步到底是不是運氣好？因為資料是按病人分群的多夜資料，而且模型跑的是完整的留一受試者交叉驗證，作者設計了五百次受試者區塊置換檢定來驗證這個增量。看這張圖，我們把每位病人的資料當作獨立區塊來處理，在破壞床墊特徵與未來事件真實關聯的同時，完整保留臨床基線與病人區塊結構。每次置換都重新跑 LOSO 模型並算出一次虛無的 ΔAUROC，重複五百次。如果真實的 ΔAUROC 遠高於絕大多數虛無結果，就證明床墊真的帶來實質的預警增量。在這篇論文的表四之十二裡，五百次受試者區塊置換檢定當了最終裁判：在全部提前一到三天的臨床終點中，只有新發激躁、約束或緊急肌肉注射的 ΔAUROC 達到正零點一零零、置換 p 值零點零零四、並通過族內多重比較校正。這種嚴格把關，讓探索性預警發現既可信又不過度解讀。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/092.html">92. 受試者區塊置換檢定</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/087.html">← 上一個：87. 受試者工作特徵曲線下面積</a><a class="button" href="../category-08.html">回到本類別</a><a class="button" href="../methods/089.html">下一個：89. 受試者層級拔靴法 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

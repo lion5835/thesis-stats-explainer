@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>34. 滑動窗、局部基準與相對門檻｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 34 項</p><h1>34. 滑動窗、局部基準與相對門檻</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>滑動窗；滑動視窗；局部基準；相對門檻；最大 − 最小；包絡</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>床墊訊號處理：在姿勢改變時仍能偵測呼吸事件</dd><dt>出現位置</dt><dd>名詞界定，第 XIV 頁；圖 3-2（第 24 頁）；第三章第五節，第 31–33 頁；附表 1-1（第 112 頁）；附圖 1-2（第 113 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>病人翻一次身，床墊振幅就可能暴增或縮小好幾倍，怎麼在訊號忽大忽小的情況下抓出「呼吸突然變淺又大口喘氣」？</dd>
+<dt>大概怎麼做</dt><dd>不設死板的絕對數字門檻，而是用 5 秒滑動窗算出「最大值 − 最小值」包絡振幅，再以事件前 120 秒包絡中位數當成「當下的局部基準」，只要振幅掉到基準的 0.65 倍以下維持 10–60 秒、接著 15 秒內衝到掙扎期的 1.8 倍以上、並在 90 秒內回到 0.7–1.4 倍基準維持 ≥ 20 秒，就抓為一次完整五階段阻塞事件。</dd>
+<dt>為什麼用它</dt><dd>因為單夜內約 73% 的振幅變化來自換姿勢，只有用「跟前兩分鐘自己相比」的局部相對門檻，才能避開姿勢增益污染、抓出真正的阻塞呼吸作功事件。</dd>
+<dt>方法清單中的白話說明</dt><dd>拿當下的波形和前 120 秒的中位數相比，而不是整晚使用同一個固定門檻。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>判斷教室裡是不是突然變吵，要和前幾分鐘的音量比，而不是整天都用同一個固定音量。</p></article><article class="card analogy"><h3>比喻 2</h3><p>看股票時，每次只看最近幾天的高低差，並隨著時間往後移動，這就是滑動窗。</p></article><article class="card analogy"><h3>比喻 3</h3><p>判斷一個人今天走得是不是特別慢，可以拿他剛才一段時間的走路速度當基準，再看下降了多少比例。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜nFOPT 訊號極性不變包絡與主頻滑動窗</h3><dl>
+<dt>假設或研究問題</dt><dd>nFOPT 訊號極性不變包絡與主頻滑動窗</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 5 秒「最大 − 最小」滑動窗建立極性不變振幅包絡；以 60 秒滑動窗頻譜估計局部主頻供次峰修正</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>全研究 504 個有效夜（次峰品管 444 夜）</dd>
+<dt>論文結果</dt><dd>徹底消除極性反轉影響（上下翻轉數值完全不變），並將呼吸速率雙計誤差夜從 102 夜降至 5 夜</dd>
+<dt>章節與論文印刷頁碼</dt><dd>名詞界定，第 XIV 頁；第三章第五節，第 31 頁；附錄一，第 110 頁</dd>
+<dt>相關表圖</dt><dd>圖 3-2、附圖 1-1　<a href="#image-fig-01">查看 圖 3-2</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設一、二、三（五階段 Recovery-Surge 局部相對門檻事件偵測）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一、二、三（五階段 Recovery-Surge 局部相對門檻事件偵測）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以前 120 秒局部基準建構 23 項五階段特徵（排除振幅 &gt; 4 倍基準之體動片段），用於假設一主要 nFOPT 盛行率估計、假設二暴露比較與逐夜分析、以及假設三同夜 bAHI 預測</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>假設一 27 人／504 夜；假設二 27 人與 444 夜／23 人；假設三 64 配對夜／26 人</dd>
+<dt>論文結果</dt><dd>假設三單變項五階段完整事件指數（×1.8）與 bAHI 之 ρ = .53（q = .009）為全 108 項最強，×2.2 與 T90 ρ = .44（q = .015）；假設一主要方法盛行率 51.9%；假設二逐夜同日必要時給藥 OR = 1.67（q = .043）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>名詞界定，第 XIV–XV 頁；第三章第五節，第 32–33 頁；第四章第二至四節，第 49、58、65 頁；附錄一，第 111–113 頁</dd>
+<dt>相關表圖</dt><dd>附表 1-1、附圖 1-2</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>局部相對門檻能巧妙避開翻身造成的整體振幅跳躍，但也意味著它量的是「呼吸作功的相對起伏」，而不是絕對肺活量，因此無法直接換算成氣流下降百分之多少。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-01"><figure><a href="../assets/images/a1.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a1.png" width="2264" height="677" alt="論文原圖表：圖 3-2，論文第 24 頁。原圖右上方：呼吸間隔變異係數與相鄰呼吸間隔均方根差。"></a><figcaption>論文原圖表：圖 3-2，論文第 24 頁。原圖右上方：呼吸間隔變異係數與相鄰呼吸間隔均方根差。 <a href="../assets/images/a1.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/033.html">← 上一個：33. 相鄰差值均方根</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/035.html">下一個：35. 波形相似性與其他衍生比值 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

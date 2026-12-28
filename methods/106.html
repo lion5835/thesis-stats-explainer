@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>106. 排名與二分法穩健性檢查｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 106 項</p><h1>106. 排名與二分法穩健性檢查</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>逐一剔除、排名、二分法</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：檢查第五階段唯一通過族內 FDR 的結果</dd><dt>出現位置</dt><dd>附錄六，附表 6-1（第 138 頁），第 140 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>某個連續特徵在混合模型裡看似通過 FDR，但如果把它轉成「排名」或切成「高／低兩組（二分法）」再跑一次，結果還成立嗎？</dd>
+<dt>大概怎麼做</dt><dd>把原本的連續特徵改用排名轉換（消掉極端值距離）與二分法（只分有／無或高／低）重跑同一模型，加上逐一剔除一起把關。</dd>
+<dt>為什麼用它</dt><dd>如果一個訊號只在原始連續尺度上靠少數幾個超大值撐出來，轉成排名或二分法就會立刻露餡。</dd>
+<dt>方法清單中的白話說明</dt><dd>論文列出逐一剔除、排名與二分法，作為該探索性結果的檢查；沒有進一步說明排名與二分法的計算細節。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>把實際分數改成名次，或只分成及格和不及格，再重新分析，看原本的關係是否還在。</p></article><article class="card analogy"><h3>比喻 2</h3><p>比較身高時，分別使用實際公分、身高排名、以及高或矮兩類，檢查結論是否一致。</p></article><article class="card analogy"><h3>比喻 3</h3><p>把每月支出從精確金額改成高低順序或兩個等級，若結果方向相同，表示結論不只依賴某一種表示方式。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第五階段：新呼吸特徵 56 項中唯一 FDR 結果之把關）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第五階段：新呼吸特徵 56 項中唯一 FDR 結果之把關）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對「週期性呼吸比例預測 Marder 負性（β = 37.4，族內 q = .028，合併 q = .044）」進行逐一剔除、排名與二分法三項穩健性檢查</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>89 次評估／24 人（僅 10 人有明顯受試者內變化）</dd>
+<dt>論文結果</dt><dd>顯示該結果高度依賴少數人與少數夜晚，故審慎降為探索線索，不作為支持原框架之證據</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 67–68、80 頁；附錄六，第 140 頁</dd>
+<dt>相關表圖</dt><dd>附表 6-1</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>當連續指標出現很高的 β（像 37.4）且只有少數人有變動時，用「排名＋二分法＋逐一剔除」三連檢能立刻看出它是不是少數極端點製造的假象。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-11.html#category-figures">查看「敏感度、穩健性與缺漏分析」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/105.html">← 上一個：105. 適應症配對敏感度分析</a><a class="button" href="../category-11.html">回到本類別</a><a class="button" href="../methods/107.html">下一個：107. 次分析與事後探索 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

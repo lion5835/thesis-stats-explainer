@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>70. Ridge 迴歸｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 70 項</p><h1>70. Ridge 迴歸</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Ridge 迴歸；Ridge；Ridge 模型；L2 懲罰；均值收縮；Ridge 收縮</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、三：由床墊特徵預測倍靈指環指標</dd><dt>出現位置</dt><dd>第三章第五節，第 33–35 頁；第三章第七節，第 41 頁；表 4-8（第 63 頁）；圖 4-4（第 64 頁）；附表 4-1（第 126 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>只有 64 個夜晚，卻有 108 個床墊特徵（特徵比樣本還多！），一般線性迴歸會直接崩潰過擬合，怎麼讓它乖乖收斂？</dd>
+<dt>大概怎麼做</dt><dd>在線性迴歸加上「L2 懲罰項」（α），規定所有係數的平方和不能太大，強迫每個特徵的係數都往 0 縮一點（均值收縮），把權重平均分散到所有相關特徵上，不讓任何單一特徵過度囂張。</dd>
+<dt>為什麼用它</dt><dd>在「高維度、小樣本、特徵又彼此高度相關」的醫學訊號裡，Ridge 通常是最穩健的線性預測模型；本研究中它也確實是四種模型裡唯一讓 4 項 Belun 指標全部通過 FDR 的。</dd>
+<dt>方法清單中的白話說明</dt><dd>一種會限制係數不要過大的線性迴歸，可同時處理很多特徵。它會把預測值往平均值拉，論文稱為收縮。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>多位同學一起猜一個答案，如果某位同學的意見被放得過大，就限制每個人的影響力，讓大家的比重都溫和一點。</p></article><article class="card analogy"><h3>比喻 2</h3><p>調整音響時，不讓任何一個音軌的音量過大，把各個音軌都稍微轉小，使整體聲音比較穩定。</p></article><article class="card analogy"><h3>比喻 3</h3><p>做菜時有很多調味料，限制每種調味料的用量，避免過度依賴其中一種，但通常不會把任何一種完全拿掉。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（主要預測模型：108 項特徵預測 25 項 Belun 指標）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（主要預測模型：108 項特徵預測 25 項 Belun 指標）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 α ∈ {0.1, 1, 10, 100, 1000}（內層分組 5 折交叉驗證挑選）訓練 Ridge 迴歸，進行 LOSO-CV、LOOCV、五階段消融與驅動特徵係數分析</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）；排除共用指環敏感度 59 夜</dd>
+<dt>論文結果</dt><dd>LOSO-CV 下 4 項通過 FDR：REM%（ρ = .44，R² = .08，q = .025）、bAHI（ρ = .35，R² = .03，q = .031）、REM 分鐘（ρ = .35，R² = .11，q = .031）、ODI4（ρ = .33，R² = .07，q = .031）；覺醒次數（.25）與覺醒指數（.20）名義顯著；其餘 19 項不顯著</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 61–67 頁；附錄四，第 125–128 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8、圖 4-4、圖 4-5、附表 4-1、附表 4-2、附表 4-3　<a href="#image-fig-17">查看 表 4-8</a>、<a href="#image-fig-04">查看 圖 4-4</a>、<a href="#image-fig-05">查看 圖 4-5</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設一與假設二（Ridge LOSO 預測 bAHI 作為衍生 OSA 暴露與盛行率敏感度對照）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一與假設二（Ridge LOSO 預測 bAHI 作為衍生 OSA 暴露與盛行率敏感度對照）</dd>
+<dt>比較、描述或預測的對象</dt><dd>將 LOSO Ridge 模型套用到全住院 504 個有效 nFOPT 夜取得個人平均預測 bAHI，作為假設一盛行率敏感度方法（及均值收縮示範）與假設二三種 nFOPT 暴露之一</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>27 位具 nFOPT 有效夜受試者（504 夜）</dd>
+<dt>論文結果</dt><dd>預測 bAHI 中位數 9.1（範圍 0.8–21.5，明顯均值收縮），套原始切點 ≥ 5 高達 88.9%（McNemar p = .004），改用盛行率校準切點於 ≥ 15 達 κ = 0.70；假設二中預測 bAHI 對 40 項結局 0 項通過 FDR（平均 Δ|ρ| = −.069）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第七節，第 41 頁；第四章第二節，第 49–50 頁；第四章第三節，第 53–56 頁；附錄二，第 115–116 頁</dd>
+<dt>相關表圖</dt><dd>表 4-5、表 4-6、附表 2-1、附表 2-2　<a href="#image-fig-15">查看 表 4-5</a>、<a href="#image-fig-16">查看 表 4-6</a>、<a href="#image-fig-21">查看 附表 2-2</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>Ridge 迴歸的 L2 懲罰帶來一個必然副作用叫「均值收縮」：它能排得出誰高誰低（排序好），但預測數值會全部往平均值擠，把重度病人嚴重低估（例如 42.9 猜成 10.3），因此絕不能直接拿預測值套臨床切點。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-04"><figure><a href="../assets/images/a4.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a4.png" width="1598" height="727" alt="論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。"></a><figcaption>論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。 <a href="../assets/images/a4.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-15"><figure><a href="../assets/images/a15.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a15.png" width="1187" height="312" alt="論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。"></a><figcaption>論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。 <a href="../assets/images/a15.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-16"><figure><a href="../assets/images/a16.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a16.png" width="1316" height="458" alt="論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a16.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-21"><figure><a href="../assets/images/a21.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a21.png" width="1438" height="279" alt="論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a21.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="27"><h3>影片 27｜Ridge 迴歸（L2 正則化線性迴歸）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="../assets/posters/27.jpg" aria-label="Ridge 迴歸（L2 正則化線性迴歸）">
+<source src="../media/videos/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Ridge 迴歸，也就是 L2 正則化線性迴歸。想像一下，我們有一百零八個床墊特徵，卻只有六十四個配對夜晚。如果直接跑普通線性迴歸，方程式的未知數比資料還多，模型會瘋狂調整權重去死背訓練資料裡的每一個雜訊，遇到新病人就完全失準。Ridge 迴歸就是專門馴服這匹野馬的韁繩。看這個公式和柱狀圖：Ridge 迴歸不只要求預測誤差平方越小越好，還在後面加上一項『懲罰強度 alpha 乘上所有權重平方和』。這代表模型如果要把某個特徵的權重拉得很大，就會被重重罰分。結果所有特徵的權重都會被平滑地縮小，預測值也更穩定、不容易被雜訊帶偏。在這篇論文的假設三裡，Ridge 迴歸是表現最穩健的主力模型。作者在內層五折交叉驗證中，從零點一到一千之間自動挑選最適合的懲罰強度 alpha，最後在留一受試者驗證下，成功讓快速動眼期比例、呼吸中止指數等四項倍靈指環指標通過多重比較校正，展現了 L2 正則化在小樣本高維度資料上的強大威力。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/069.html">← 上一個：69. 藥物事件研究</a><a class="button" href="../category-07.html">回到本類別</a><a class="button" href="../methods/071.html">下一個：71. Elastic Net 彈性網迴歸 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

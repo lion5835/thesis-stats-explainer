@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>113. 點估計與信賴區間圖｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-12.html">第 12 類：統計圖表呈現方式</a> › 第 113 項</p><h1>113. 點估計與信賴區間圖</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>95% CI；對數軸</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一、二、四：同時畫出估計值與其不確定範圍</dd><dt>出現位置</dt><dd>圖 4-1（第 48 頁）；圖 4-3（第 60 頁）；圖 4-6（第 73 頁）；附圖 3-2（第 123 頁）；附圖 5-5（第 133 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>怎麼把「點估計」跟「95% 信賴區間」畫在同一個座標軸上，一眼看出有沒有跨過無效基準線？</dd>
+<dt>大概怎麼做</dt><dd>每個指標畫一個點代表估計值、左右拉出鬚線（誤差棒）代表 95% 信賴區間，再畫一條虛線當無效參考線（差值畫在 0、勝算比用對數軸畫在 1）。</dd>
+<dt>為什麼用它</dt><dd>不用逐格背數字，只要看誤差棒有沒有碰到那條參考虛線，就能立刻判斷統計顯著性與不確定度寬窄；勝算比用對數軸則讓 OR = 0.5 與 OR = 2.0 距離 1 一樣遠，視覺不扭曲。</dd>
+<dt>方法清單中的白話說明</dt><dd>中間的點是估計值，兩側線段是信賴區間。勝算比圖使用對數軸，讓大於 1 和小於 1 的倍數較容易一起看。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>每個城市畫一個點表示平均溫度，再畫一條橫線表示估計的不確定範圍。</p></article><article class="card analogy"><h3>比喻 2</h3><p>比較多種產品時，每個產品用一個點和一段區間呈現，並畫一條代表「沒有差異」的參考線。</p></article><article class="card analogy"><h3>比喻 3</h3><p>民調結果用點標出支持率，用線段標出信賴區間，讓人同時看到估計值和它的不確定性。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（圖 4-1：各定義盛行率 Clopper–Pearson 95% CI 與文獻範圍藍色帶）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（圖 4-1：各定義盛行率 Clopper–Pearson 95% CI 與文獻範圍藍色帶）</dd>
+<dt>比較、描述或預測的對象</dt><dd>並列倍靈指環各定義與 nFOPT 各方法之 OSA 盛行率點估計與 95% CI，疊加思覺失調症文獻範圍（15%–48%）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>26–31 人</dd>
+<dt>論文結果</dt><dd>一眼看出所有敏感度定義點估計均落在文獻上緣附近（46.4%–64.3%）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第二節，第 48 頁</dd>
+<dt>相關表圖</dt><dd>圖 4-1　<a href="#image-fig-02">查看 圖 4-1</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設二（圖 4-3 逐夜 OR、附圖 3-2 相關差值 Δρ／Δ|ρ|）與假設三（圖 4-5 消融、附圖 4-1）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（圖 4-3 逐夜 OR、附圖 3-2 相關差值 Δρ／Δ|ρ|）與假設三（圖 4-5 消融、附圖 4-1）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以點與 95% CI 呈現受試者內逐夜 OR（對數軸）、共同受試者 Δρ／Δ|ρ|、五階段消融比較與 25 項 Belun 指標可預測性</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>假設二 26 人／444 夜；假設三 64 配對夜</dd>
+<dt>論文結果</dt><dd>視覺化呈現哪些誤差棒明確跨過 0 或 1（無顯著）與哪些明確未跨過</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第三至四節，第 60、66 頁；附錄三，第 123 頁；附錄四，第 125 頁</dd>
+<dt>相關表圖</dt><dd>圖 4-3、圖 4-5、附圖 3-2、附圖 4-1　<a href="#image-fig-05">查看 圖 4-5</a>、<a href="#image-fig-09">查看 附圖 3-2</a></dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（圖 4-6 缺錄 OR 對數軸、附圖 5-4 調藥位移、附圖 5-5 負性退縮效應）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（圖 4-6 缺錄 OR 對數軸、附圖 5-4 調藥位移、附圖 5-5 負性退縮效應）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以點估計與 95% CI 呈現缺錄日同病人勝算比（對數軸）、調藥前後標準化位移及排除鎮靜日前後之退縮個人內效應</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>24 人／795 天；藥物事件 10 人；退縮逐日面板</dd>
+<dt>論文結果</dt><dd>對數軸清晰並陳 OR = 2.01（緊急肌肉注射）至 OR = 24.8（約束／保護室）的懸殊尺度</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 73 頁；附錄五，第 132–133 頁</dd>
+<dt>相關表圖</dt><dd>圖 4-6、附圖 5-4、附圖 5-5</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>讀勝算比圖表時留意橫軸是否為「對數軸」：在對數軸上看起來跟右邊一樣長的區間，換算回實際倍數可能代表從 11 倍跨到 55 倍。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-02"><figure><a href="../assets/images/a2.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a2.png" width="1842" height="793" alt="論文原圖表：圖 4-1，論文第 48 頁。原圖上方節錄：左側保留方法名稱，右側為盛行率與信賴區間。"></a><figcaption>論文原圖表：圖 4-1，論文第 48 頁。原圖上方節錄：左側保留方法名稱，右側為盛行率與信賴區間。 <a href="../assets/images/a2.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-09"><figure><a href="../assets/images/a9.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a9.png" width="1885" height="982" alt="論文原圖表：附圖 3-2，論文第 123 頁。原圖節錄：左側為結局名稱，右側為相關強度差值與信賴區間；下方接上原圖橫軸與圖例。"></a><figcaption>論文原圖表：附圖 3-2，論文第 123 頁。原圖節錄：左側為結局名稱，右側為相關強度差值與信賴區間；下方接上原圖橫軸與圖例。 <a href="../assets/images/a9.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/112.html">← 上一個：112. 熱圖</a><a class="button" href="../category-12.html">回到本類別</a><a class="button" href="../methods/114.html">下一個：114. 長條圖與堆疊比例圖 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

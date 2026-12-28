@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>58. 原始臨床切點與固定機率切點｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-05.html">第 5 類：一致性、信度與篩檢指標</a> › 第 58 項</p><h1>58. 原始臨床切點與固定機率切點</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>原始臨床切點；原始切點；臨床切點；機率 ≥ 0.5</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：對照不同分類門檻的結果</dd><dt>出現位置</dt><dd>第三章第五節，第 33 頁；第四章第二節，第 49–50 頁；附表 2-1（第 115 頁），第 115–116 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>如果偷懶不做切點校準，直接把臨床標準（5、15、30）套在模型預測值上，或是規定分類器機率 ≥ 0.5 才算陽性，會發生什麼事？</dd>
+<dt>大概怎麼做</dt><dd>直接以 bAHI = 5／15／30 切分 Ridge 預測值，或以預設機率 0.5 切分邏輯迴歸／隨機森林的輸出機率。</dd>
+<dt>為什麼用它</dt><dd>作為反面教材與敏感度對照，實際展示「均值收縮」與「類別不平衡」會如何讓未校準的預設切點徹底失靈。</dd>
+<dt>方法清單中的白話說明</dt><dd>一種直接套用 5、15、30 的臨床門檻；另一種在模型給出的機率至少 0.5 時判為陽性。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>學校事先規定 60 分及格，不管這次考試難不難，都用 60 分判定。</p></article><article class="card analogy"><h3>比喻 2</h3><p>遊樂設施規定身高 120 公分以上才能搭乘，所有人都用同一個固定標準。</p></article><article class="card analogy"><h3>比喻 3</h3><p>天氣預報事先規定降雨機率達到 50% 就提醒帶傘，不依每次資料重新調整。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設一（Ridge 預測 bAHI 套用原始臨床切點 5／15／30 對照）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（Ridge 預測 bAHI 套用原始臨床切點 5／15／30 對照）</dd>
+<dt>比較、描述或預測的對象</dt><dd>展示 Ridge 均值收縮後直接套用原始臨床切點會造成嚴重誤分</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>27 人（一致性 26 人）</dd>
+<dt>論文結果</dt><dd>≥ 5 高達 24/27（88.9%，特異度僅 25%，McNemar p = .004）、≥ 15 僅 2/27（7.4%，κ = −0.07）、重度 0 人；兩位重度病人均被嚴重低估（011：42.9→10.3；019：38.2→11.5）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第二節，第 49 頁；附錄二，第 116 頁；附錄六，第 139 頁</dd>
+<dt>相關表圖</dt><dd>附表 2-1、附表 2-2、附表 6-1　<a href="#image-fig-21">查看 附表 2-2</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設一（邏輯迴歸與隨機森林套用固定機率 ≥ 0.5 切點）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（邏輯迴歸與隨機森林套用固定機率 ≥ 0.5 切點）</dd>
+<dt>比較、描述或預測的對象</dt><dd>檢驗在類別不平衡（訓練夜中 bAHI ≥ 15 僅 11/64 夜）下，直接以機率 ≥ 0.5 判定的結果</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>27 人（含 010 號）</dd>
+<dt>論文結果</dt><dd>≥ 5 分別判出 44.4%（κ = 0.16）與 33.3%（κ = 0.25）；≥ 15 兩者皆判出 0/27（0.0%，κ = 0.00），連極高風險的 010 號都未判為 ≥ 15</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第二節，第 50 頁；附錄二，第 115–116 頁</dd>
+<dt>相關表圖</dt><dd>附表 2-1</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>機器學習分類器預設的 0.5 機率門檻只在「陽性、陰性各佔一半」時合理；當陽性只佔 17%（11/64 夜）時，模型很少會給出超過 0.5 的機率，結果就是一個都抓不到。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-21"><figure><a href="../assets/images/a21.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a21.png" width="1438" height="279" alt="論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：附表 2-2，論文第 116 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a21.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="33"><h3>影片 33｜盛行率校準切點（Prevalence-Calibrated Cutoff）</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="../assets/posters/33.jpg" aria-label="盛行率校準切點（Prevalence-Calibrated Cutoff）">
+<source src="../media/videos/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹盛行率校準切點。前面我們看過，Ridge 這類正則化模型有個天生特性：它會把預測值往平均數方向壓扁，讓最高分沒那麼高、最低分沒那麼低。如果直接拿原始臨床門檻去硬切被壓扁後的預測值，就會發生嚴重的系統性誤判。盛行率校準切點就是為了解決這個問題。看這張圖就能一眼明白：上面是倍靈指環寬廣的真實分布，下面是模型被壓扁的預測分布。如果直接套用紅線原始門檻，預測出來的陽性比例會整個歪掉。盛行率校準切點的做法，是依照訓練集原本的盛行率比例，在預測分數的對應分位數上畫出新的綠線切點，讓群體層級的陽性比例重新對齊真實世界。在這篇論文的假設一裡，作者發現床墊模型預測值的範圍明顯比倍靈指環窄，直接套原始門檻會出現顯著誤分。透過改用盛行率校準切點，並把『排序區辨』與『切點校準』分開報告，讓群體盛行率估計重新貼近參照工具，這是非常紮實的預測模型方法學實踐。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/057.html">57. 盛行率校準切點</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/059.html">59. 區辨與校準的分開報告</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/057.html">← 上一個：57. 盛行率校準切點</a><a class="button" href="../category-05.html">回到本類別</a><a class="button" href="../methods/059.html">下一個：59. 區辨與校準的分開報告 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

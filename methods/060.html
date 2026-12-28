@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>60. 逐步校正等級迴歸｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 60 項</p><h1>60. 逐步校正等級迴歸</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>逐步校正等級迴歸；等級迴歸；標準化 β；校正後 β；M0；M1；M2；M3；M4；M5</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二：排除年齡、性別、BMI、藥物等因素後，OSA 與症狀是否仍有關</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁；第四章第三節，表 4-5（第 53 頁）；表 4-6（第 56 頁）；圖 4-2（第 57 頁）；附表 5-1（第 135 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>發現「bAHI 越高、收案時越不激動」之後，怎麼一層一層把年齡、性別、BMI、藥物、住院天數和「戴不戴得住指環」放進來，看這條關係會不會消失？</dd>
+<dt>大概怎麼做</dt><dd>先把數值轉成等級（不怕偏態）再做多變項迴歸，並設計 6 個由簡到繁的模型（M0 未校正 → M1 加人口學與藥物 → M2 再加 log 住院天數 → M3 再加佩戴與覆蓋 → M4 僅校正 BMI → M5 於 M1 加失敗夜數與有效夜數），觀察 OSA 係數 β 每加一層怎麼變。</dd>
+<dt>為什麼用它</dt><dd>如果加進某一組共變項後 β 大幅縮小或消失，就抓到造成表面關聯的「幕後混雜因素」。</dd>
+<dt>方法清單中的白話說明</dt><dd>先把資料轉成等級，再分幾組模型加入不同的校正因素。這裡是依事先定義的 M0 至 M5 組合比較，論文沒有描述成自動挑選變項的逐步迴歸。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>先看兩班成績的差異，再加上讀書時間、睡眠時間等因素，一層一層檢查原本的差異是否還在。</p></article><article class="card analogy"><h3>比喻 2</h3><p>比較兩家店的價格時，先直接比較，再逐步考慮地點、店面大小和商品種類，看價格差異會不會改變。</p></article><article class="card analogy"><h3>比喻 3</h3><p>比較兩種運動和體能的關係，先把成績轉成名次，再分階段加入年齡、飲食等條件，觀察關係是否穩定。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（四種 OSA 暴露 × 主要臨床結局之 M1 校正後 β）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（四種 OSA 暴露 × 主要臨床結局之 M1 校正後 β）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對收案時 Marder 激動／正性、Kay P／G、全住院夜間失眠日比例與 PANSS 末次 − 首次 Kay P 等主要結局，以 M1（年齡、性別、BMI、CPZ、苯二氮平類／Z 類）估計校正後標準化 β</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人（護理指標 24–25 人）</dd>
+<dt>論文結果</dt><dd>Belun bAHI 經 M1 校正後對 Marder 激動 β = −.59（p = .003）、Marder 正性 −.52（.005）、Kay P −.56（.003）、Kay G −.53（.005）、全住院失眠 −.48（.034）；三種 nFOPT 暴露經 M1 校正後全數不顯著（p = .232–.862）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 53–54 頁；附錄三，第 124 頁</dd>
+<dt>相關表圖</dt><dd>表 4-5、附表 3-2　<a href="#image-fig-15">查看 表 4-5</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設二（收案時 Marder 激動之 M0–M5 逐步校正機制解析）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（收案時 Marder 激動之 M0–M5 逐步校正機制解析）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對四種 OSA 暴露逐層加入人口學／藥物（M1）、log 住院天數（M2）、佩戴／覆蓋（M3）、僅 BMI（M4）與 Belun 失敗夜數＋有效夜數（M5）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>Belun 28 人、nFOPT 27 人</dd>
+<dt>論文結果</dt><dd>Belun bAHI 對 Marder 激動：M0 −.59（&lt; .001）、M1 −.59（.003）、M2 −.56（.005）、M3 −.44（.031）、M4 −.64（&lt; .001）、M5 −.44（.013）；證明佩戴失敗與覆蓋部分解釋了反向關聯（從 −.59 降到 −.44），三種 nFOPT 暴露在 M0–M4 皆無顯著</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 55–56 頁</dd>
+<dt>相關表圖</dt><dd>表 4-6　<a href="#image-fig-16">查看 表 4-6</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>在只有 28 人時放入 7–8 個共變項自由度已經很緊繃，所以逐步校正的結果重點在於看「係數移動的方向與幅度」（例如加進佩戴失敗後從 −.59 掉到 −.44），而不能把沒歸零的 −.44 當成「剩下的一定是純生物效應」。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-15"><figure><a href="../assets/images/a15.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a15.png" width="1187" height="312" alt="論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。"></a><figcaption>論文原圖表：表 4-5，論文第 53 頁。原表節錄：選取部分欄位與前幾列。 <a href="../assets/images/a15.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-16"><figure><a href="../assets/images/a16.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a16.png" width="1316" height="458" alt="論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-6，論文第 56 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a16.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-03"><figure><a href="../assets/images/a3.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a3.png" width="2442" height="1029" alt="論文原圖表：圖 4-2，論文第 57 頁。原圖 A、B：散布圖與 Spearman 相關。"></a><figcaption>論文原圖表：圖 4-2，論文第 57 頁。原圖 A、B：散布圖與 Spearman 相關。 <a href="../assets/images/a3.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="18"><h3>影片 18｜逐步校正等級迴歸（M0 至 M5）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="../assets/posters/18.jpg" aria-label="逐步校正等級迴歸（M0 至 M5）">
+<source src="../media/videos/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹逐步校正等級迴歸。在臨床觀察中，我們常看到兩件事有相關，但這會不會只是背後的第三個因素造成的假象？比如說年紀、體重、或是抗精神病藥物的劑量。逐步校正等級迴歸的做法，是先把數值轉成穩健的等級，再像剝洋蔥一樣，從未校正的 M0 模型開始，一層一層把可能的干擾因子放進來控制。看這張流程圖：M0 是完全不校正的原始關聯；M1 加入年齡、性別、身體質量指數、抗精神病藥劑量與鎮靜藥；M2 再加上住院天數的對數；M3 再加上指環佩戴覆蓋率；M4 與 M5 則進一步做單獨體重校正與失敗夜數校正。每加進一層，我們就觀察原本的迴歸係數有沒有縮水或消失。在這篇論文的假設二裡，作者發現睡眠呼吸中止指標越高，收案時的激動因子分數反而越低。為了確認這不是體重、年齡、或鎮靜藥物造成的錯覺，作者建立了從 M0 到 M5 的逐步校正等級迴歸，結果每一層校正完後反向關聯依然存在，讓後續探討背後選樣機制的推論更加紮實。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/067.html">67. 共變項校正與藥物控制</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/059.html">← 上一個：59. 區辨與校準的分開報告</a><a class="button" href="../category-06.html">回到本類別</a><a class="button" href="../methods/061.html">下一個：61. 基線校正之變化分析 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

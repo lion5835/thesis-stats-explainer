@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>38. 時間窗對齊與滯後分析｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 38 項</p><h1>38. 時間窗對齊與滯後分析</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>±4 天配對窗；時間窗；同日／次日／未來 1–3 日；當日；次日</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二、四：決定哪幾晚的床墊資料對應哪一天的症狀或事件</dd><dt>出現位置</dt><dd>第三章第五節，第 34–36 頁；第三章第七節，第 42 頁；表 4-7（第 59 頁）；圖 4-3（第 60 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>量表約一週才評一次、床墊則是每晚都錄，要怎麼決定「哪幾晚的睡眠」對應「哪一次評估或哪幾天的事件」？</dd>
+<dt>大概怎麼做</dt><dd>事前明確規定對齊視窗：例如把評估日前後 4 天（±4 天）內的床墊夜與該次 PANSS 配對；或在逐夜分析中刻意拆開「當日（同期）」、「次日」與「未來 1–3 日（前瞻滯後）」三個視窗。</dd>
+<dt>為什麼用它</dt><dd>不用插補造出不存在的量表分數，又能分清楚「同一天一起發生（分不清誰先誰後）」和「今晚訊號先出現、未來 1–3 天事件才發生（具前瞻預警時間序）」。</dd>
+<dt>方法清單中的白話說明</dt><dd>把床墊夜晚和同一天、之後幾天，或量表評估前後幾天配在一起，分別分析。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>想知道下雨和隔天交通的關係，可以把今天的雨量和今天、明天、後天的交通分別配對。</p></article><article class="card analogy"><h3>比喻 2</h3><p>寫讀書日記時，把考試前後幾天內的讀書紀錄，和那次考試成績放在一起看。</p></article><article class="card analogy"><h3>比喻 3</h3><p>觀察施肥後植物的變化，分別記錄施肥當天和之後三天的生長情形。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（受試者內逐夜分析：當日／次日／未來 1–3 日三時間窗）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（受試者內逐夜分析：當日／次日／未來 1–3 日三時間窗）</dd>
+<dt>比較、描述或預測的對象</dt><dd>分別檢驗當夜 nFOPT OSA 相關指標對當日、次日及未來 1–3 日臨床事件的勝算比，每時間窗為一個獨立 FDR 族</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>444 夜／23 人（共 87 項可估計檢定）</dd>
+<dt>論文結果</dt><dd>僅「當日」五階段完整事件指數 ×1.8 與任一必要時給藥通過 FDR（OR = 1.67，q = .043）；未來 1–3 日僅數項名義顯著（q = .300），故論文明確將當日結果定調為同期關聯而非預警</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 58–60 頁</dd>
+<dt>相關表圖</dt><dd>表 4-7、圖 4-3</dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設四（第一、三、七、八階段：前一夜、±4 天窗、調藥前後 3 夜與未來 1–3 天預警窗）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第一、三、七、八階段：前一夜、±4 天窗、調藥前後 3 夜與未來 1–3 天預警窗）</dd>
+<dt>比較、描述或預測的對象</dt><dd>依序使用評估前一夜配對（第一階段）、±4 天配對窗（第三階段）、調藥前 3 夜 vs 調藥後 t0–t+2 夜（第七階段藥物事件研究）、以及次日至第 3 日前瞻預警窗（第八階段）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>第一階段 81 次評估／25 人；第三階段 100 次評估／28 人；藥物事件 12 事件／10 人；第八階段 502 夜</dd>
+<dt>論文結果</dt><dd>±4 天配對 0 項 q &lt; .05；藥物事件研究 CPZ 減量後嘆息樣大波 +0.88 SD（q = .042）；未來 1–3 天預警窗找到振幅 CV 趨勢（OR = 1.95，q = .040）與多特徵 ΔAUROC = +.100（q = .048）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35–36 頁；第四章第五節，第 68–69、74–77 頁；附錄五，第 132、136–137 頁</dd>
+<dt>相關表圖</dt><dd>表 4-11、表 4-12、附圖 5-4、附表 5-2　<a href="#image-fig-19">查看 表 4-11</a>、<a href="#image-fig-20">查看 表 4-12</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>時間窗的先後順序非常重要：「當日（同期）」相關永遠無法排除反向因果（例如先打了鎮靜針才讓當晚呼吸中止變多），只有嚴格排在後面的「未來 1–3 天新發事件」才具備提前預警的時間序。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-19"><figure><a href="../assets/images/a19.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a19.png" width="1507" height="424" alt="論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a19.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-20"><figure><a href="../assets/images/a20.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a20.png" width="1546" height="405" alt="論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a20.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這個方法沒有獨立的解說影片。你可以觀看<a href="../videos.html#video-00">全部統計方法總覽影片</a>，先了解整篇論文的統計方法。</p><p><a class="button" href="../videos.html#video-00">前往總覽影片</a></p></section><div class="pager"><a class="button" href="../methods/037.html">← 上一個：37. 個人化基線偏離與滑動趨勢</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/039.html">下一個：39. Mann–Whitney U 檢定 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/site.js"></script>
+</body></html>

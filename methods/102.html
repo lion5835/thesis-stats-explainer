@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>102. 消融分析｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-11.html">第 11 類：敏感度、穩健性與缺漏分析</a> › 第 102 項</p><h1>102. 消融分析</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>消融；消融分析；五階段消融；消融與穩健性</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三、四：不同特徵組合各自貢獻多少</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 65 頁；圖 4-5（第 66 頁）；附表 4-3（第 128 頁）；附圖 5-3（第 131 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>我們新設計的「五階段 Recovery-Surge 23 項特徵」或「多模態融合」，拿掉或單獨保留時，模型效能到底會變好還是變差？</dd>
+<dt>大概怎麼做</dt><dd>把模型當積木一樣拆開來測：分別跑「只有既有 85 項 (a)」、「只有新設計五階段 23 項 (b)」、「合併全部 108 項 (c)」，直接比較誰貢獻最大。</dd>
+<dt>為什麼用它</dt><dd>避免把所有特徵一股腦塞進去就以為新特徵立了大功；消融分析能精準拆出每一組特徵的真實貢獻與適用邊界。</dd>
+<dt>方法清單中的白話說明</dt><dd>分別使用部分特徵或全部特徵，比較模型表現，藉此看出哪一組特徵有幫助。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>做蛋糕時，分別只用原有材料、只用新材料、以及兩種材料一起用，比較哪一部分對成品有幫助。</p></article><article class="card analogy"><h3>比喻 2</h3><p>測試手機時，分別關閉某些功能，看拿掉哪一項功能後表現下降，藉此了解各部分的貢獻。</p></article><article class="card analogy"><h3>比喻 3</h3><p>比較只用地圖、只用路況、以及兩者一起用的導航結果，看不同資訊各自帶來多少幫助。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（五階段 Recovery-Surge 特徵消融分析）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（五階段 Recovery-Surge 特徵消融分析）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 LOSO Ridge 比較 (a) 既有 85 項、(b) 五階段 23 項、(c) 合併 108 項對 bAHI、ODI4、平均／最低 SpO₂、REM% 與覺醒次數之預測力及 Δρ（95% CI）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>bAHI：既有 .30、五階段 .34、合併 .35（Δρ c−a = +.06，CI −.09 至 +.22 跨過 0）；五階段 23 項單獨即可達與既有 85 項相當之 bAHI 排序力，但對 REM%（.09 vs .56）與覺醒次數（−.44 vs .25）遠不如既有特徵，說明五階段專精於呼吸事件而非睡眠結構</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 65–66 頁；附錄四，第 128 頁</dd>
+<dt>相關表圖</dt><dd>圖 4-5、附表 4-3　<a href="#image-fig-05">查看 圖 4-5</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設四（第七階段第 6 項：多模態特徵融合消融比較）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第七階段第 6 項：多模態特徵融合消融比較）</dd>
+<dt>比較、描述或預測的對象</dt><dd>拆解比較各單一模態與不同多模態融合組合之個人內預測表現</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>第七階段逐日高解析面板（502 夜）</dd>
+<dt>論文結果</dt><dd>融合未穩定勝過最佳單一模態；平穩呼吸領域單獨即於 K = 5 對當日幻聽／妄想達 AUROC = .651（q = .038）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 69 頁；附錄五，第 131 頁</dd>
+<dt>相關表圖</dt><dd>附圖 5-3　<a href="#image-fig-11">查看 附圖 5-3</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>消融分析告訴實習生「術業有專攻」：新設計的五階段特徵在抓呼吸事件（bAHI）很精煉（23 項就能打平 85 項），但它不擅長抓 REM% 或翻身覺醒，所以合併 108 項才兼顧不同領域。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-11"><figure><a href="../assets/images/a11.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a11.png" width="2205" height="1696" alt="論文原圖表：附圖 5-3，論文第 131 頁。原圖左側 A：不同特徵融合方式的比較。"></a><figcaption>論文原圖表：附圖 5-3，論文第 131 頁。原圖左側 A：不同特徵融合方式的比較。 <a href="../assets/images/a11.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="44"><h3>影片 44｜特徵消融分析與逐一剔除受試者穩健性分析</h3><p>片長 1:34</p>
+<video controls playsinline preload="none" poster="../assets/posters/44.jpg" aria-label="特徵消融分析與逐一剔除受試者穩健性分析">
+<source src="../media/videos/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹兩個讓研究結論更有說服力的壓力測試：特徵消融分析，以及逐一剔除受試者分析。第一，如果我們新設計了一組五階段呼吸特徵，怎麼證明它真的有幫到模型，而不是可有可無？答案是『消融』——把它拆掉比比看！第二，如果整個研究的顯著結果只是靠某一位特別極端的病人硬撐起來的，那就太危險了，答案是『逐一剔除』——輪流刪掉每一個人重算一次！看左邊的特徵消融設計：作者把預測特徵分成三組上擂台比較——只用原本的八十五項、只用新開發的五階段二十三項、以及全部合併的一百零八項，再算它們表現的差值與拔靴信賴區間。看右邊的逐一剔除分析：從第一號到最後一號病人，每次故意拿掉一位重算相關係數，如果全部二十八次結果都穩穩待在同一個方向，就證明結論絕不是少數離群病人撐出來的。在這篇論文裡，假設三用特徵消融分析量化了五階段新特徵對預測倍靈指環指標的貢獻，而假設二用逐一剔除受試者分析驗證了反向關聯不會因為少掉任何一位病人就消失。經過這兩道壓力測試，研究結論的穩健度立刻提升一個檔次。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/101.html">101. 逐一剔除受試者</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/101.html">← 上一個：101. 逐一剔除受試者</a><a class="button" href="../category-11.html">回到本類別</a><a class="button" href="../methods/103.html">下一個：103. 演算法版本與參數敏感度 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

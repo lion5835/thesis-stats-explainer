@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>解說影片｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="index.html">首頁</a><a href="methods.html">方法總覽</a><a href="categories.html">依類別瀏覽</a><a href="contexts.html">全部使用情境</a><a href="videos.html" aria-current="page">影片</a><a href="unused.html">論文提到但未採用的方法</a><a href="figures.html">圖表</a></nav></header>
+<main id="content"><h1>解說影片</h1><p>共 48 支：1 支總覽、46 支方法短片、1 支未採用方法總整理。總片長 76 分 11 秒。每支影片下方會同步顯示大字字幕，也可以閱讀完整字幕。</p><ul class="toc"><li><a href="#video-00">00. 住院思覺失調症睡眠研究：全部統計方法總覽</a></li><li><a href="#video-01">01. 描述性統計：平均數、中位數與百分比</a></li><li><a href="#video-02">02. 總睡眠時間加權平均與日期位移檢核</a></li><li><a href="#video-03">03. 樣本數估計、檢定力與最小可偵測效應</a></li><li><a href="#video-04">04. Clopper–Pearson 精確信賴區間</a></li><li><a href="#video-05">05. 意向篩檢上下界敏感度分析</a></li><li><a href="#video-06">06. 受試者叢集拔靴法（Bootstrap）</a></li><li><a href="#video-07">07. Mann–Whitney U 檢定</a></li><li><a href="#video-08">08. Fisher 精確檢定</a></li><li><a href="#video-09">09. McNemar 檢定</a></li><li><a href="#video-10">10. Spearman 等級相關（ρ）</a></li><li><a href="#video-11">11. Pearson 線性相關（r）</a></li><li><a href="#video-12">12. 重複測量相關（Repeated Measures Correlation）</a></li><li><a href="#video-13">13. 等級雙列相關（Rank-biserial Correlation）</a></li><li><a href="#video-14">14. 組內相關係數（ICC 與單向隨機效果 ICC(1)）</a></li><li><a href="#video-15">15. 受試者內變異係數與單夜分級錯誤模擬</a></li><li><a href="#video-16">16. Cohen&#x27;s κ（卡帕）一致性係數</a></li><li><a href="#video-17">17. 2×2 列聯表：敏感度、特異度、陽性與陰性預測值</a></li><li><a href="#video-18">18. 逐步校正等級迴歸（M0 至 M5）</a></li><li><a href="#video-19">19. 基線分數校正之變化分析（檢驗回歸均值）</a></li><li><a href="#video-20">20. 斜率對斜率分析（Slope-on-Slope）</a></li><li><a href="#video-21">21. 線性模型與異質變異穩健標準誤</a></li><li><a href="#video-22">22. 混合效果模型（Mixed Effects Model）</a></li><li><a href="#video-23">23. 受試者分層條件邏輯迴歸與勝算比（OR）</a></li><li><a href="#video-24">24. 留一受試者交叉驗證（LOSO-CV）與巢狀驗證</a></li><li><a href="#video-25">25. 留一夜交叉驗證（LOOCV）與身份洩漏</a></li><li><a href="#video-26">26. 零洩漏資料前處理（補值、剔除、過濾與標準化）</a></li><li><a href="#video-27">27. Ridge 迴歸（L2 正則化線性迴歸）</a></li><li><a href="#video-28">28. Elastic Net（彈性網）迴歸</a></li><li><a href="#video-29">29. 隨機森林（Random Forest）</a></li><li><a href="#video-30">30. 梯度提升（Gradient Boosting）</a></li><li><a href="#video-31">31. 邏輯迴歸與 L2 正則化邏輯迴歸</a></li><li><a href="#video-32">32. Youden 指數最佳切點法（巢狀 LOSO）</a></li><li><a href="#video-33">33. 盛行率校準切點（Prevalence-Calibrated Cutoff）</a></li><li><a href="#video-34">34. 決定係數（R²）與平均絕對誤差（MAE）</a></li><li><a href="#video-35">35. AUROC：合併、病患內與增量（ΔAUROC）</a></li><li><a href="#video-36">36. 完整管線置換檢定（1,000 次）</a></li><li><a href="#video-37">37. 受試者內循環平移置換檢定（1,000 次）</a></li><li><a href="#video-38">38. 受試者區塊置換檢定（500 次）</a></li><li><a href="#video-39">39. BH-FDR 偽發現率校正（分族、全域與三級判讀）</a></li><li><a href="#video-40">40. 帶通濾波（0.10–0.60 Hz）與頻譜滑動窗主頻</a></li><li><a href="#video-41">41. 振幅變異拆解（姿勢段切換的影響比例）</a></li><li><a href="#video-42">42. 個人化基線偏離、前 K 夜校正與滑動趨勢</a></li><li><a href="#video-43">43. 藥物事件研究（調藥前後標準化位移）</a></li><li><a href="#video-44">44. 特徵消融分析與逐一剔除受試者穩健性分析</a></li><li><a href="#video-45">45. 對數轉換（Log Transformation）</a></li><li><a href="#video-46">46. 首夜效應檢驗、陽性對照與多面向敏感度分析</a></li><li><a href="#video-47">47. 論文提及但本研究未採用的 10 項方法總整理</a></li></ul><section><h2>總覽影片</h2><div class="videogrid"><article class="card video player" id="video-00" data-video="0"><h3>影片 00｜住院思覺失調症睡眠研究：全部統計方法總覽</h3><p>片長 6:45</p>
+<video controls playsinline preload="none" poster="assets/posters/00.jpg" aria-label="住院思覺失調症睡眠研究：全部統計方法總覽">
+<source src="media/videos/00_%E5%85%A8%E9%83%A8%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E8%A6%BD%EF%BC%88%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%AE%8C%E7%89%88%EF%BC%89.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/00_%E5%85%A8%E9%83%A8%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E8%A6%BD%EF%BC%88%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%AE%8C%E7%89%88%EF%BC%89.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/00_%E5%85%A8%E9%83%A8%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E8%A6%BD%EF%BC%88%E4%B8%80%E6%AC%A1%E7%9C%8B%E5%AE%8C%E7%89%88%EF%BC%89.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>大家好，歡迎收看這支全部統計方法總覽影片。這篇碩士論文研究住院思覺失調症病人的睡眠呼吸中止症，利用非接觸式光纖床墊與參照工具倍靈指環，探討睡眠呼吸與精神症狀及急性事件的關聯。因為真實病房資料人數有限、每人有多個夜晚、還有翻身與調藥干擾，作者動用了一整套非常嚴謹的統計方法。接下來我們用十一個主題，一次帶大家把所有方法的原理完整串起來。第一與第二個主題是看清資料與估計誤差範圍。一，描述性統計用平均數與標準差描述對稱資料，用中位數與四分位距避免被極端值拉偏。二，同夜分段紀錄用總睡眠時間加權合併，並以日期位移檢核確認零天配對最多、沒有錯位。三，樣本數與檢定力算出在二十八人下，八成把握能偵測相關係數絕對值零點五一以上。四，小樣本比例用 Clopper–Pearson 精確信賴區間。五，意向篩檢上下界把未測的三人放回分母算最保守與最樂觀界線。六，遇到沒有現成公式的複雜指標，用受試者叢集拔靴法整位病人一起重抽兩千次算出誤差範圍。第三與第四個主題是組間比較與相關分析。人數少又偏態時，比較兩組連續數值用排隊看名次的 Mann–Whitney U 檢定，並搭配等級雙列相關報告差距強度；比較小樣本分類表格用精確排列組合的 Fisher 精確檢定；檢驗兩種工具測同一批人有沒有偏向一邊的系統性誤分，用只盯著意見不同兩格的 McNemar 檢定。相關分析方面，抗極端值看單調趨勢用 Spearman 等級相關；抓直線重複特徵做共線性過濾用 Pearson 線性相關；同一人連測多晚則用重複測量相關，扣掉個人體質差異，驗證床墊體動與護理睡眠紀錄的一致性。第五個主題是信度與診斷一致性。組內相關係數 ICC 把總變異拆成人與人之間和同一個人內部，既確認評分者間信度達零點九零，也量出夜對夜穩定度約零點七二。接著受試者內變異係數與單夜分級錯誤模擬揭露：只睡一晚有百分之十四到十九的機率把病人分錯級，凸顯床墊能無痛累積多夜的價值。最後用 Cohen&#x27;s kappa 扣除亂猜巧合後看分類一致度，並用二乘二列聯表算出敏感度、特異度、陽性預測值與高達百分之九十五的陰性預測值。第六個主題是迴歸與混合效果模型。逐步校正等級迴歸從 M0 到 M5 一層層扣掉年齡、體重、藥物與住院天數，檢驗反向關聯會不會消失；基線分數校正變化分析專門防止起點高進步多的回歸均值陷阱；斜率對斜率分析比較個人生理與症狀的變化速度；異質變異穩健標準誤與傳統標準誤交叉核對，成功揪出小樣本假顯著；混合效果模型同時放進個人隨機起點與全體固定斜率，處理次數不等的重複評估；而受試者分層條件邏輯迴歸讓每位病人自己跟自己比，算出缺錄日複合急性勝算比三點四一倍、約束與保護室二十四點八倍，漂亮證實資訊性缺漏。第七與第八個主題是機器學習與效能評估。為了測試新病人實力，全程採用把一整位病人藏起來的留一受試者交叉驗證 LOSO-CV，並刻意並列留一夜 LOOCV 當照妖鏡呈現身份洩漏；連補值、過濾與標準化都鎖在訓練折裡做到零洩漏。模型涵蓋 Ridge、Elastic Net、限制深度的隨機森林、小步伐梯度提升，以及 L2 正則化邏輯迴歸。分類門檻採巢狀 Youden 切點與盛行率校準切點，將排序區辨與校準分開報告。最後用 R 平方與 MAE 檢驗連續誤差，並用 AUROC、病患內 AUROC 與 ΔAUROC 量化加入床墊帶來的預警增量。第九個主題是置換檢定與多重比較校正。假設三把答案隨機洗牌一千次，每次都把整套機器學習管線從頭重跑，算出最硬派的置換 p 值；假設四處理連續住院日時，用受試者內循環平移像轉動圓環般保留時間連續性；驗證多特徵預警 ΔAUROC 則用五百次受試者區塊置換。當同時做幾十上百項檢定時，一律套用 BH-FDR 算出校正後的 q 值，並嚴格區分『通過 FDR』與僅供探索參考的『名義顯著』。第十個主題是訊號處理與穩健性分析。帶通濾波與六十秒滑動窗頻譜主頻徹底解決次峰雙計，讓異常夜從一百零二夜降到五夜；振幅變異拆解發現中位數百分之七十三的振幅波動來自翻身姿勢，確立改用局部相對基準的原則；個人化基線偏離與滑動趨勢讓每位病人跟自己過去比，突破跨病人預警瓶頸；藥物事件研究對齊調藥日觀察短期標準化位移；特徵消融、逐一剔除受試者、對數轉換、首夜效應檢驗與陽性對照，則替整篇論文加上最後一道全方位防線。最後第十一個主題，是論文提及但未採用的十項方法，包括文獻提到的統合分析、因素分析、自然語言處理、裝置內建深度學習，以及作者明確排除的時間內插、MSI-6 綜合指數與舊版時域數峰法。懂得依照資料規模挑選最誠實的方法、果斷淘汰有瑕疵的做法，正是這篇論文最值得學習的統計思維。感謝收看這支總覽影片，想深入了解任何一個方法，歡迎直接點開對應編號的短片！</p></details>
+<p>介紹整篇論文的全部統計方法。</p></article></div></section><section><h2>描述性統計與資料清整</h2><div class="videogrid"><article class="card video player" id="video-01" data-video="1"><h3>影片 01｜描述性統計：平均數、中位數與百分比</h3><p>片長 1:31</p>
+<video controls playsinline preload="none" poster="assets/posters/01.jpg" aria-label="描述性統計：平均數、中位數與百分比">
+<source src="media/videos/01_%E6%8F%8F%E8%BF%B0%E6%80%A7%E7%B5%B1%E8%A8%88_%E5%B9%B3%E5%9D%87%E6%95%B8%E4%B8%AD%E4%BD%8D%E6%95%B8%E8%88%87%E7%99%BE%E5%88%86%E6%AF%94.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/01_%E6%8F%8F%E8%BF%B0%E6%80%A7%E7%B5%B1%E8%A8%88_%E5%B9%B3%E5%9D%87%E6%95%B8%E4%B8%AD%E4%BD%8D%E6%95%B8%E8%88%87%E7%99%BE%E5%88%86%E6%AF%94.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/01_%E6%8F%8F%E8%BF%B0%E6%80%A7%E7%B5%B1%E8%A8%88_%E5%B9%B3%E5%9D%87%E6%95%B8%E4%B8%AD%E4%BD%8D%E6%95%B8%E8%88%87%E7%99%BE%E5%88%86%E6%AF%94.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>大家好，這一支短片要介紹最基礎卻最重要的描述性統計，包括平均數、標準差、中位數、四分位距，還有次數與百分比。拿到一份研究資料時，我們第一個問題是：這群病人整體長什麼樣子？就像老師批完考卷，會先告訴大家全班平均幾分、中間那位同學考幾分，還有幾成的人及格。那麼什麼時候用平均數加標準差，什麼時候用中位數加四分位距呢？如果資料分布大致對稱，像一座左右平衡的山丘，就用平均數代表中心、標準差代表分散程度。但如果資料裡有少數極端值，例如住院天數有人住十天、有人住一百天，平均數就會被拉高，這時改用排在正中間的中位數，搭配中間百分之五十範圍的四分位距，才不會被極端值誤導。在這篇針對三十一位住院思覺失調症病人的研究中，作者用平均數、中位數、四分位距和百分比，完整呈現病人的年齡、頸圍、住院天數、睡眠呼吸中止症比例，以及有效監測夜數。因為臨床資料常常不對稱，挑選對的摘要指標，才能讓大家一眼看清這群病人的真實樣貌。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/001.html">1. 次數、百分比與比例</a></li><li><a href="methods/003.html">3. 平均值</a></li><li><a href="methods/005.html">5. 標準差</a></li><li><a href="methods/006.html">6. 中位數與四分位距</a></li></ul></article><article class="card video player" id="video-02" data-video="2"><h3>影片 02｜總睡眠時間加權平均與日期位移檢核</h3><p>片長 1:31</p>
+<video controls playsinline preload="none" poster="assets/posters/02.jpg" aria-label="總睡眠時間加權平均與日期位移檢核">
+<source src="media/videos/02_TST%E5%8A%A0%E6%AC%8A%E5%B9%B3%E5%9D%87%E8%88%87%E6%97%A5%E6%9C%9F%E4%BD%8D%E7%A7%BB%E6%AA%A2%E6%A0%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/02_TST%E5%8A%A0%E6%AC%8A%E5%B9%B3%E5%9D%87%E8%88%87%E6%97%A5%E6%9C%9F%E4%BD%8D%E7%A7%BB%E6%AA%A2%E6%A0%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/02_TST%E5%8A%A0%E6%AC%8A%E5%B9%B3%E5%9D%87%E8%88%87%E6%97%A5%E6%9C%9F%E4%BD%8D%E7%A7%BB%E6%AA%A2%E6%A0%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這一支短片介紹資料清整中的兩個實用技巧：總睡眠時間加權平均，以及日期位移檢核。如果病人同一晚睡覺中途起身，倍靈指環可能會把那一晚分成一長一短兩段紀錄。這時候如果直接把兩段數值相加除以二，短短半小時的紀錄就會跟睡了五小時的紀錄占一樣重，整晚數值就會失真。加權平均的原理很簡單，就像算學期總成績一樣，學分越重的科目影響力越大。合併同夜分段紀錄時，總睡眠時間直接相加，比率和平均值按照每一段的總睡眠時間比例來加權，而最低血氧則取兩段裡面最低的那個數字。至於日期位移檢核，則是把指環和床墊故意錯開減一天、零天、加一天去配對，看哪一種配對成功最多。在這篇論文中，作者就是用總睡眠時間加權法合併分段夜晚，並且排除睡眠不足一百八十分鐘的過短紀錄。同時透過日期位移檢核，發現零天位移能配對七十三夜，明顯多於減一天的五十七夜與加一天的六十五夜，證實指環與床墊的日期沒有系統性錯位一天。把資料清乾淨，後面的統計才有意義。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/004.html">4. 加權平均</a></li><li><a href="methods/022.html">22. 日期位移診斷與精確配對</a></li></ul></article></div></section><section><h2>樣本數估計與信賴區間</h2><div class="videogrid"><article class="card video player" id="video-03" data-video="3"><h3>影片 03｜樣本數估計、檢定力與最小可偵測效應</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/03.jpg" aria-label="樣本數估計、檢定力與最小可偵測效應">
+<source src="media/videos/03_%E6%A8%A3%E6%9C%AC%E6%95%B8%E4%BC%B0%E8%A8%88%E8%88%87%E6%AA%A2%E5%AE%9A%E5%8A%9B_%E6%9C%80%E5%B0%8F%E5%8F%AF%E5%81%B5%E6%B8%AC%E6%95%88%E6%87%89.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/03_%E6%A8%A3%E6%9C%AC%E6%95%B8%E4%BC%B0%E8%A8%88%E8%88%87%E6%AA%A2%E5%AE%9A%E5%8A%9B_%E6%9C%80%E5%B0%8F%E5%8F%AF%E5%81%B5%E6%B8%AC%E6%95%88%E6%87%89.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/03_%E6%A8%A3%E6%9C%AC%E6%95%B8%E4%BC%B0%E8%A8%88%E8%88%87%E6%AA%A2%E5%AE%9A%E5%8A%9B_%E6%9C%80%E5%B0%8F%E5%8F%AF%E5%81%B5%E6%B8%AC%E6%95%88%E6%87%89.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這一支短片要講樣本數估計、檢定力，還有最小可偵測效應。想像你拿著放大鏡找東西，研究收的人數越多，這支放大鏡的倍率就越高。開工前算樣本數，是在估計要收多少位病人，才夠把真正的關聯抓出來；而檢定力設在百分之八十，代表如果關聯真的存在，我們有八成把握能偵測到它。從這張圖可以看到，橫軸是研究人數，縱軸是最小可偵測的相關強度。人數越少，曲線越高，代表只有很強的關聯才看得到；人數增加，曲線往下掉，連微弱的關聯也能被抓出來。當實際可分析的病人數是二十八人、檢定力設為零點八零時，相關係數的絕對值至少要達到零點五一以上，才有八成把握抓到。在這篇論文裡，作者在實際收案二十八人後，誠實計算了最小可偵測效應，指出這個樣本數對相關係數絕對值大於等於零點五一的中高度關聯才有八成檢定力。這樣做非常負責任，因為它提醒大家：沒有達到顯著，不代表微弱關聯完全不存在，只是這個樣本規模只能排除強烈關聯。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/014.html">14. 盛行率估計的樣本數計算</a></li><li><a href="methods/015.html">15. 相關分析的樣本數與檢定力計算</a></li><li><a href="methods/017.html">17. 最小可偵測效應</a></li></ul></article><article class="card video player" id="video-04" data-video="4"><h3>影片 04｜Clopper–Pearson 精確信賴區間</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/04.jpg" aria-label="Clopper–Pearson 精確信賴區間">
+<source src="media/videos/04_Clopper-Pearson%E7%B2%BE%E7%A2%BA%E4%BF%A1%E8%B3%B4%E5%8D%80%E9%96%93.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/04_Clopper-Pearson%E7%B2%BE%E7%A2%BA%E4%BF%A1%E8%B3%B4%E5%8D%80%E9%96%93.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/04_Clopper-Pearson%E7%B2%BE%E7%A2%BA%E4%BF%A1%E8%B3%B4%E5%8D%80%E9%96%93.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Clopper–Pearson 精確信賴區間。假設我們在二十八位病人裡，發現有十五位有睡眠呼吸中止症，比例大約是百分之五十三點六。但這只是抽樣結果，真實母體的盛行率大概落在哪個區間呢？當人數比較少的時候，課本常用的常態近似公式可能會算出超出零或超過百分之百的怪範圍，這時就需要精確法。Clopper–Pearson 精確法不走近似捷徑，而是直接用高中學過的二項分布機率公式，去找出兩個邊界：真實比例最低可以低到多少，仍有機會抽到我們看到的陽性人數；最高又可以高到多少。這樣算出來的九十五趴信賴區間，永遠乖乖落在百分之零到百分之百之間，而且在小樣本時特別穩健保守。在這篇論文的假設一裡，受試者人數是二十七到二十八人，屬於小樣本臨床研究。因此無論是倍靈指環還是非接觸床墊推算的盛行率，作者一律使用 Clopper–Pearson 精確法計算百分之九十五信賴區間，讓讀者不只看到單一百分比，也清楚看見合理的不確定範圍。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/018.html">18. Clopper–Pearson 精確信賴區間</a></li></ul></article><article class="card video player" id="video-05" data-video="5"><h3>影片 05｜意向篩檢上下界敏感度分析</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/05.jpg" aria-label="意向篩檢上下界敏感度分析">
+<source src="media/videos/05_%E6%84%8F%E5%90%91%E7%AF%A9%E6%AA%A2%E4%B8%8A%E4%B8%8B%E7%95%8C%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/05_%E6%84%8F%E5%90%91%E7%AF%A9%E6%AA%A2%E4%B8%8A%E4%B8%8B%E7%95%8C%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/05_%E6%84%8F%E5%90%91%E7%AF%A9%E6%AA%A2%E4%B8%8A%E4%B8%8B%E7%95%8C%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹意向篩檢上下界敏感度分析。假設全班三十一人考試，有三人缺考，只看有考的二十八人可能不夠完整。這時候我們可以做一個最誠實的壓力測試：先假設沒測到的三人全部都是陰性，算出最保守的下界；再假設那三人全部都是陽性，算出最樂觀的上界。看這張圖就非常清楚。在二十八位有有效倍靈指環紀錄的病人裡，有十五位達到睡眠呼吸中止症門檻。如果把全部三十一位收案病人都放回分母，假設另外三位都沒病，盛行率是三十一分之十五，也就是百分之四十八點四；假設那三位全都有病，就是三十一分之十八，百分之五十八點一。真實盛行率一定夾在這個區間裡。在這篇論文裡，作者正是用意向篩檢上下界來驗證假設一。即使採取最保守的假設，把沒測到指環的病人全部當作沒有睡眠呼吸中止症，盛行率依然高達百分之四十八點四。這說明高盛行率的發現非常穩固，不會因為少數人無法佩戴指環而翻盤。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/099.html">99. 意向篩檢上下界</a></li></ul></article><article class="card video player" id="video-06" data-video="6"><h3>影片 06｜受試者叢集拔靴法（Bootstrap）</h3><p>片長 1:29</p>
+<video controls playsinline preload="none" poster="assets/posters/06.jpg" aria-label="受試者叢集拔靴法（Bootstrap）">
+<source src="media/videos/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者叢集拔靴法，英文叫 Bootstrap。有些統計指標很複雜，例如機器學習模型預測準不準，或是兩個相關係數相減的差距，沒有簡單的課本公式可以算九十五趴信賴區間。拔靴法的巧思是：用電腦把原本的資料抽後放回，重複抽樣兩千次，每次都重算一次指標，看這兩千個結果落在哪個範圍。這裡有一個非常關鍵的細節：為什麼叫受試者『叢集』拔靴法？因為同一位病人睡了很多晚，這幾晚彼此很像、不是各自獨立的。如果把夜晚拆散亂抽，電腦會誤以為我們有超多獨立樣本，把信賴區間估得太窄。所以必須以『病人』為一整塊單位去抽後放回，抽到這位病人就把他的所有夜晚一起帶進來，重複兩千次，再取前後兩點五趴當作九十五趴信賴區間。在這篇論文的假設二與假設三中，作者都採用以受試者為單位的兩千次拔靴法，來估計模型預測表現、相關係數差值以及特徵消融增量的九十五趴信賴區間。這樣做既不需要強加常態分布假設，也不會因為同一位病人有很多晚而過度樂觀。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/019.html">19. 一般 95% 信賴區間與區間半寬</a></li><li><a href="methods/089.html">89. 受試者層級拔靴法</a></li></ul></article></div></section><section><h2>組間比較與無母數檢定</h2><div class="videogrid"><article class="card video player" id="video-07" data-video="7"><h3>影片 07｜Mann–Whitney U 檢定</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/07.jpg" aria-label="Mann–Whitney U 檢定">
+<source src="media/videos/07_Mann-Whitney_U%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/07_Mann-Whitney_U%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/07_Mann-Whitney_U%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這一支短片介紹 Mann–Whitney U 檢定。當我們想比較兩組人的某個數值有沒有差別，例如有睡眠呼吸中止症的病人，頸圍是不是比沒有的病人粗，人數少或資料有極端值時，直接比平均數很容易失真。Mann–Whitney U 檢定的聰明做法是：不管原始數字差多遠，把兩組人合起來從小到大排隊看名次。我們看這張圖解。把有病組和沒病組所有病人的數值混在一起，從最小排到最大，給每個人一個名次。你可以想像成讓兩組人兩兩捉對比大小，計算 A 組贏過 B 組幾次。如果兩組其實沒差別，名次應該會交錯混合在一起；但如果其中一組的名次明顯集中在高處，就代表兩組分布真的有顯著差異。在這篇論文的基本資料與危險因子分析中，作者用 Mann–Whitney U 檢定來比較睡眠呼吸中止症組與對照組在年齡、身體質量指數、頸圍、腰圍、住院天數和藥物劑量上的差異。這種無母數方法不假設資料呈鐘形曲線，也不怕極端值搗亂，非常適合臨床小樣本研究。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/039.html">39. Mann–Whitney U 檢定</a></li></ul></article><article class="card video player" id="video-08" data-video="8"><h3>影片 08｜Fisher 精確檢定</h3><p>片長 1:23</p>
+<video controls playsinline preload="none" poster="assets/posters/08.jpg" aria-label="Fisher 精確檢定">
+<source src="media/videos/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Fisher 精確檢定。當我們想看兩個分類之間有沒有關聯，例如有沒有抽菸和有沒有睡眠呼吸中止症，會把人數填進一個二乘二的表格。平常大樣本會用卡方檢定，但如果總人數只有二十幾人，某些格子甚至只有兩三個人，卡方近似就不準了，這時候就要請出 Fisher 精確檢定。Fisher 精確檢定的原理非常像高中數學的排列組合。它把表格最外面四個邊的總人數固定住，也就是男女各有幾人、有病沒病各有幾人都不變，然後用超幾何分布精確算出：如果性別跟生病完全無關，純粹隨機分配，剛好落成我們看到的這張表、甚至更極端的機率有多小。如果機率小於零點零五，就代表兩者可能真的有關聯。在這篇論文裡，作者比較睡眠呼吸中止症組與非呼吸中止症組在性別、吸菸以及各類藥物使用比例時，因為人數有限、格子裡的人數不多，全部採用 Fisher 精確檢定。這樣算出來的 p 值是數學上的精確機率，不會因為人數少而失準。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/040.html">40. Fisher 精確檢定</a></li></ul></article><article class="card video player" id="video-09" data-video="9"><h3>影片 09｜McNemar 檢定</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/09.jpg" aria-label="McNemar 檢定">
+<source src="media/videos/09_McNemar%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/09_McNemar%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/09_McNemar%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 McNemar 檢定。想像同一批病人，我們同時用倍靈指環和非接觸床墊來判斷他們有沒有睡眠呼吸中止症。這種同一群人測兩次的資料叫做配對資料。McNemar 檢定要回答的問題很精準：當兩種工具意見不同時，它們是兩邊各錯一半，還是明顯偏向同一邊系統性高估或低估？看這張二乘二表格，左上角和右下角是兩種工具意見一致的人，McNemar 檢定根本不管這兩格，它只盯著意見不一致的右上格 b 和左下格 c。如果沒有系統偏差，b 和 c 的人數應該差不多，就像丟公平硬幣正反面差不多一樣；如果一邊遠大於另一邊，p 值就會很小，提醒我們其中一個工具的切點偏掉了。在這篇論文的假設一裡，當作者把床墊預測模型直接套用原始切點，和倍靈指環做比對時，McNemar 檢定跑出 p 值等於零點零零四，立刻揪出明顯的系統性誤分。這就是為什麼作者決定不拿原始切點來報盛行率，而是改做切點校準，展現了非常嚴謹的統計把關。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/055.html">55. McNemar 檢定</a></li></ul></article></div></section><section><h2>相關分析</h2><div class="videogrid"><article class="card video player" id="video-10" data-video="10"><h3>影片 10｜Spearman 等級相關（ρ）</h3><p>片長 1:19</p>
+<video controls playsinline preload="none" poster="assets/posters/10.jpg" aria-label="Spearman 等級相關（ρ）">
+<source src="media/videos/10_Spearman%E7%AD%89%E7%B4%9A%E7%9B%B8%E9%97%9C.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/10_Spearman%E7%AD%89%E7%B4%9A%E7%9B%B8%E9%97%9C.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/10_Spearman%E7%AD%89%E7%B4%9A%E7%9B%B8%E9%97%9C.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這一支短片介紹這篇論文最常出現的相關分析：Spearman 等級相關，符號是希臘字母 rho。它回答的問題是：當一個指標變高時，另一個指標是不是也跟著單調變高，或者跟著變低？它跟傳統直線相關最大的不同，是先把兩組數字各自換成排名，再算名次之間像不像。看這張圖，左邊的點雖然不是排成一條完美的直線，甚至最右上角還有一個衝超高的離群點，但只要大趨勢是『你變大我也變大』，換成排名之後就會排得非常整齊。Spearman rho 介於負一到正一之間，正一代表名次完全同向，負一代表名次完全相反，零代表看不出單調趨勢。在這篇論文裡，Spearman 等級相關貫穿全部四個假設：從危險因子分析、呼吸中止症與精神症狀關聯，到評估床墊預測倍靈指環指標的排序準確度，全都以它為主力。因為臨床生理數據常有偏態與離群值，用名次來算相關既穩健又不容易被少數極端值牽著鼻子走。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/041.html">41. Spearman 等級相關</a></li></ul></article><article class="card video player" id="video-11" data-video="11"><h3>影片 11｜Pearson 線性相關（r）</h3><p>片長 1:17</p>
+<video controls playsinline preload="none" poster="assets/posters/11.jpg" aria-label="Pearson 線性相關（r）">
+<source src="media/videos/11_Pearson%E7%B7%9A%E6%80%A7%E7%9B%B8%E9%97%9C.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/11_Pearson%E7%B7%9A%E6%80%A7%E7%9B%B8%E9%97%9C.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/11_Pearson%E7%B7%9A%E6%80%A7%E7%9B%B8%E9%97%9C.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹大家在高中數學課本最常看到的 Pearson 線性相關，符號是小寫 r。它跟剛才的 Spearman 不同，不換名次，而是直接拿原始數字來算，專門衡量這些點有多貼近一條筆直的直線。如果兩個特徵幾乎成正比，r 的絕對值就會非常接近一。看這張散佈圖，當資料點緊緊貼著一條斜直線排開，Pearson 相關係數 r 就會接近正一或負一。正因它直接看原始比例，在機器學習前處理中特別好用：只要發現某兩個床墊特徵之間的 r 絕對值大於零點九五，就代表它們幾乎是雙胞胎，提供重複資訊，這時就可以安心濾掉其中一個。在這篇論文裡，Pearson 相關主要有兩個重要任務：第一是在假設三的機器學習前處理中，把相關係數絕對值大於零點九五的高度重複特徵過濾掉；第二是在假設四檢驗首夜效應時，追蹤排除首夜前後線性相關係數的變化，揭露出原本的微弱訊號其實來自監測第一晚。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/025.html">25. 共線性過濾</a></li><li><a href="methods/045.html">45. 以 r 標示的其他相關</a></li><li><a href="methods/126.html">126. 文獻中的一般相關係數</a></li></ul></article><article class="card video player" id="video-12" data-video="12"><h3>影片 12｜重複測量相關（Repeated Measures Correlation）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/12.jpg" aria-label="重複測量相關（Repeated Measures Correlation）">
+<source src="media/videos/12_%E9%87%8D%E8%A4%87%E6%B8%AC%E9%87%8F%E7%9B%B8%E9%97%9C.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/12_%E9%87%8D%E8%A4%87%E6%B8%AC%E9%87%8F%E7%9B%B8%E9%97%9C.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/12_%E9%87%8D%E8%A4%87%E6%B8%AC%E9%87%8F%E7%9B%B8%E9%97%9C.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹重複測量相關。如果每位病人都連續監測了十幾二十個晚上，我們千萬不能把幾百個夜晚全部混進同一鍋算普通相關係數，因為每個人天生體質不同。重複測量相關要問的是：撇開人與人的基準差異，就同一個人自己而言，今天某個生理指標變高時，另一個指標是不是也同步變化？看這張圖就能秒懂。圖裡不同顏色代表不同病人，每個人有自己習慣的基準高度，所以點群分布在不同位置。重複測量相關會幫每一位病人各自畫一條起點不同、但斜率相同的平行線，專門衡量『同一個人上下波動時』的共同趨勢，完全不受人與人天生差距的干擾。在這篇論文假設四的第七階段，作者用重複測量相關分析了二十三位病人、四百四十五個夜晚，發現床墊偵測到的短暫體動，和護理師記載的夜間睡眠時數呈現負零點四一六的顯著受試者內負相關。也就是說，同一位病人只要那晚在床上越常動，護理師看到的睡覺時間就越短，這成為床墊量測效度的有力證據。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/043.html">43. 重複測量相關與受試者內相關</a></li></ul></article><article class="card video player" id="video-13" data-video="13"><h3>影片 13｜等級雙列相關（Rank-biserial Correlation）</h3><p>片長 1:21</p>
+<video controls playsinline preload="none" poster="assets/posters/13.jpg" aria-label="等級雙列相關（Rank-biserial Correlation）">
+<source src="media/videos/13_%E7%AD%89%E7%B4%9A%E9%9B%99%E5%88%97%E7%9B%B8%E9%97%9C.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/13_%E7%AD%89%E7%B4%9A%E9%9B%99%E5%88%97%E7%9B%B8%E9%97%9C.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/13_%E7%AD%89%E7%B4%9A%E9%9B%99%E5%88%97%E7%9B%B8%E9%97%9C.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹等級雙列相關，英文叫 rank-biserial correlation。前面我們學過 Mann–Whitney U 檢定，它可以判斷兩組人的名次有沒有顯著差異。但是只看 p 值就像只知道比賽贏了，卻不知道是險勝一分還是大勝三十分。等級雙列相關就是用來量『兩組到底差多大』的效果量指標。它的原理非常直觀。想像從有病組和沒病組各隨機抽一位病人來比大小，把所有可能的配對都比完。如果每次都是 A 組比較高，r 就是正一；如果每次都是 A 組比較低，r 就是負一；如果兩組各贏一半，r 就是零。用公式來說，就是 A 組贏的比例減去 B 組贏的比例，簡單又好懂。在這篇論文的假設二裡，作者比較有睡眠呼吸中止症與沒有的兩組病人在收案時的激動因子分數，發現中位數分別是九點零和十三點零，等級雙列相關達到負零點七零。這代表這不只是統計上顯著，而且差距幅度相當大，讓讀者馬上掌握反向關聯的真實強度。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/042.html">42. 等級二系列相關</a></li></ul></article></div></section><section><h2>信度與診斷一致性</h2><div class="videogrid"><article class="card video player" id="video-14" data-video="14"><h3>影片 14｜組內相關係數（ICC 與單向隨機效果 ICC(1)）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/14.jpg" aria-label="組內相關係數（ICC 與單向隨機效果 ICC(1)）">
+<source src="media/videos/14_%E7%B5%84%E5%85%A7%E7%9B%B8%E9%97%9C%E4%BF%82%E6%95%B8_ICC.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/14_%E7%B5%84%E5%85%A7%E7%9B%B8%E9%97%9C%E4%BF%82%E6%95%B8_ICC.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/14_%E7%B5%84%E5%85%A7%E7%9B%B8%E9%97%9C%E4%BF%82%E6%95%B8_ICC.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹組內相關係數，簡稱 ICC。想像一台體重計，如果你每天站上去量，數字都差不多，只有換另一個人站上去時數字才會明顯改變，就代表這台體重計非常穩定。ICC 就是要衡量這種重複量測的穩定度，數值越接近一，代表一致性越高。看這張圖解，每個顏色代表一位病人不同夜晚的測量點。ICC 的核心想法是把全部數字的波動分成兩塊：一塊是人與人之間原本的差距，另一塊是同一個人自己夜與夜之間的亂跳。如果人與人的差距占了絕大部分，同一個人各晚都很集中，ICC 就會很高；單向隨機效果 ICC(1) 就是專門用來算多夜重複量測的這種穩定度。在這篇論文裡，ICC 用在兩個關鍵地方。第一個是在收案前，確認研究護理師與精神科住院醫師對症狀量表的評分者間信度高達零點九零。第二個是在假設一，算出倍靈指環與非接觸床墊指標的夜對夜單向隨機效果 ICC(1) 都是零點七二，說明病人各晚之間大致穩定，但也存在不可忽視的夜對夜波動。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/048.html">48. 單向隨機效果組內相關係數</a></li><li><a href="methods/049.html">49. 評分者間信度</a></li></ul></article><article class="card video player" id="video-15" data-video="15"><h3>影片 15｜受試者內變異係數與單夜分級錯誤模擬</h3><p>片長 1:25</p>
+<video controls playsinline preload="none" poster="assets/posters/15.jpg" aria-label="受試者內變異係數與單夜分級錯誤模擬">
+<source src="media/videos/15_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E8%AE%8A%E7%95%B0%E4%BF%82%E6%95%B8%E8%88%87%E5%96%AE%E5%A4%9C%E5%88%86%E7%B4%9A%E9%8C%AF%E8%AA%A4.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/15_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E8%AE%8A%E7%95%B0%E4%BF%82%E6%95%B8%E8%88%87%E5%96%AE%E5%A4%9C%E5%88%86%E7%B4%9A%E9%8C%AF%E8%AA%A4.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/15_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E8%AE%8A%E7%95%B0%E4%BF%82%E6%95%B8%E8%88%87%E5%96%AE%E5%A4%9C%E5%88%86%E7%B4%9A%E9%8C%AF%E8%AA%A4.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者內變異係數，以及單夜分級錯誤模擬。就算前面看到 ICC 有零點七二，臨床上還是得面對一個現實問題：如果只讓病人測一個晚上，結果剛好那一晚睡得特別好或特別差，會不會就把他分錯級了？這兩個指標就是專門量化單夜測量的風險。先看受試者內變異係數，算法是把同一位病人好幾晚的標準差，除以他自己的平均數，算出他自己內部晃動了百分之多少。接著看這張圖裡的紅虛線，那是嚴重度門檻。如果某位病人有些夜晚在線上、有些在線下，電腦就模擬只隨機挑一晚來判定，看看跟多夜平均相比，會有幾成機率分錯級。論文的計算結果非常發人深省：倍靈指環的受試者內變異係數中位數高達百分之五十二，有三成一的多夜病人數值曾來回跨越門檻五，只靠單夜分級的錯誤機率大約百分之十四；床墊指標單夜誤分率約百分之十九。這正說明為什麼不必穿戴、能自動累積十幾二十晚的非接觸床墊，在住院環境有獨特優勢。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/009.html">9. 變異係數</a></li><li><a href="methods/050.html">50. 單夜分級錯誤機率</a></li></ul></article><article class="card video player" id="video-16" data-video="16"><h3>影片 16｜Cohen&#x27;s κ（卡帕）一致性係數</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/16.jpg" aria-label="Cohen&#x27;s κ（卡帕）一致性係數">
+<source src="media/videos/16_Cohens_Kappa%E4%B8%80%E8%87%B4%E6%80%A7.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/16_Cohens_Kappa%E4%B8%80%E8%87%B4%E6%80%A7.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/16_Cohens_Kappa%E4%B8%80%E8%87%B4%E6%80%A7.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹柯恩卡帕一致性係數，符號是希臘字母 kappa。如果兩位醫師或兩種工具判斷病人有沒有生病，表面上有八成一致，這樣算很高嗎？不一定喔！如果九成的人本來都沒病，就算亂猜也會有很高的表面一致率。卡帕值的作用，就是把『純靠巧合就會對中』的分數先扣掉。看這個公式就很直覺：分子是實際觀察到的一致率，減去純粹隨機亂猜預期會達到的一致率；分母是扣掉隨機期望之後，剩下最多還能進步的空間。所以卡帕值等於一代表完美一致，等於零代表跟閉眼睛亂猜沒兩樣，如果出現負值甚至代表兩種工具常常唱反調。在這篇論文的假設一裡，作者用卡帕值評估非接觸床墊和參照工具倍靈指環在個人層級的分類一致性。更有意思的是，作者連倍靈指環自己跟自己比也算了卡帕值，發現首夜對平均夜是零點八五、最差夜對平均夜是零點七六，這說明參照工具本身就有變異，讓我們能用更客觀的眼光看待跨裝置一致性的上限。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/054.html">54. Cohen&#x27;s κ 一致性係數</a></li></ul></article><article class="card video player" id="video-17" data-video="17"><h3>影片 17｜2×2 列聯表：敏感度、特異度、陽性與陰性預測值</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/17.jpg" aria-label="2×2 列聯表：敏感度、特異度、陽性與陰性預測值">
+<source src="media/videos/17_2x2%E5%88%97%E8%81%AF%E8%A1%A8_%E6%95%8F%E6%84%9F%E5%BA%A6%E7%89%B9%E7%95%B0%E5%BA%A6%E8%88%87%E9%A0%90%E6%B8%AC%E5%80%BC.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/17_2x2%E5%88%97%E8%81%AF%E8%A1%A8_%E6%95%8F%E6%84%9F%E5%BA%A6%E7%89%B9%E7%95%B0%E5%BA%A6%E8%88%87%E9%A0%90%E6%B8%AC%E5%80%BC.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/17_2x2%E5%88%97%E8%81%AF%E8%A1%A8_%E6%95%8F%E6%84%9F%E5%BA%A6%E7%89%B9%E7%95%B0%E5%BA%A6%E8%88%87%E9%A0%90%E6%B8%AC%E5%80%BC.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹醫學篩檢最核心的四個指標：敏感度、特異度、陽性預測值，以及陰性預測值。把篩檢結果和參照工具的真實狀態畫成一張二乘二列聯表，就會出現真陽性、偽陽性、偽陰性、真陰性四個格子。這四個指標就像四個不同角度的鏡頭，幫我們看透一個篩檢工具的優缺點。看這張二乘二圖解非常容易記。直著看兩欄，是從『真實狀態』出發：有病的人被抓到幾成叫敏感度，沒病的人被正確放行幾成叫特異度。橫著看兩列，是從『篩檢結果』出發：工具亮紅燈時真的有病的機率叫陽性預測值；工具亮綠燈時真的沒病的機率叫陰性預測值。在這篇論文的假設一裡，以倍靈指環作為參照工具，非接觸床墊在中重度門檻的敏感度是百分之七十五、特異度百分之八十二、陽性預測值百分之四十三，而陰性預測值高達百分之九十五。這告訴臨床人員：它不適合單獨確診，但如果床墊判為陰性，就有很高的把握排除中重度睡眠呼吸中止症。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/051.html">51. 2×2 交叉分類表</a></li><li><a href="methods/052.html">52. 敏感度與特異度</a></li><li><a href="methods/053.html">53. 陽性預測值與陰性預測值</a></li></ul></article></div></section><section><h2>迴歸與混合效果模型</h2><div class="videogrid"><article class="card video player" id="video-18" data-video="18"><h3>影片 18｜逐步校正等級迴歸（M0 至 M5）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/18.jpg" aria-label="逐步校正等級迴歸（M0 至 M5）">
+<source src="media/videos/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/18_%E9%80%90%E6%AD%A5%E6%A0%A1%E6%AD%A3%E7%AD%89%E7%B4%9A%E8%BF%B4%E6%AD%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹逐步校正等級迴歸。在臨床觀察中，我們常看到兩件事有相關，但這會不會只是背後的第三個因素造成的假象？比如說年紀、體重、或是抗精神病藥物的劑量。逐步校正等級迴歸的做法，是先把數值轉成穩健的等級，再像剝洋蔥一樣，從未校正的 M0 模型開始，一層一層把可能的干擾因子放進來控制。看這張流程圖：M0 是完全不校正的原始關聯；M1 加入年齡、性別、身體質量指數、抗精神病藥劑量與鎮靜藥；M2 再加上住院天數的對數；M3 再加上指環佩戴覆蓋率；M4 與 M5 則進一步做單獨體重校正與失敗夜數校正。每加進一層，我們就觀察原本的迴歸係數有沒有縮水或消失。在這篇論文的假設二裡，作者發現睡眠呼吸中止指標越高，收案時的激動因子分數反而越低。為了確認這不是體重、年齡、或鎮靜藥物造成的錯覺，作者建立了從 M0 到 M5 的逐步校正等級迴歸，結果每一層校正完後反向關聯依然存在，讓後續探討背後選樣機制的推論更加紮實。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/060.html">60. 逐步校正等級迴歸</a></li><li><a href="methods/067.html">67. 共變項校正與藥物控制</a></li></ul></article><article class="card video player" id="video-19" data-video="19"><h3>影片 19｜基線分數校正之變化分析（檢驗回歸均值）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/19.jpg" aria-label="基線分數校正之變化分析（檢驗回歸均值）">
+<source src="media/videos/19_%E5%9F%BA%E7%B7%9A%E5%88%86%E6%95%B8%E6%A0%A1%E6%AD%A3%E4%B9%8B%E8%AE%8A%E5%8C%96%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/19_%E5%9F%BA%E7%B7%9A%E5%88%86%E6%95%B8%E6%A0%A1%E6%AD%A3%E4%B9%8B%E8%AE%8A%E5%8C%96%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/19_%E5%9F%BA%E7%B7%9A%E5%88%86%E6%95%B8%E6%A0%A1%E6%AD%A3%E4%B9%8B%E8%AE%8A%E5%8C%96%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹基線分數校正之變化分析，它是專門用來揪出『回歸均值』陷阱的方法。在醫院裡，收案時症狀特別嚴重的病人，住一陣子之後分數往往下降得特別多；反過來，原本症狀就比較輕的病人，下降空間自然很小。如果直接拿前後分數相減去跟別的指標做比較，就會把『起點本來就高』誤認成『改善特別快』。看這張圖，紅線起點高、下降陡，藍線起點低、下降平，乍看紅線改善比較多。基線分數校正分析（也就是統計文獻著名的 Vickers 與 Altman 方法）把『收案時的起點分數』直接放進迴歸模型裡當控制變項，相當於站在同一個起跑線上，去問：在原本嚴重度一樣的病人之間，暴露變項還跟改善幅度有關嗎？在這篇論文的假設二裡，由於兩組病人在收案時的起點分數原本就不一樣，作者特別採用基線分數校正之變化分析來檢驗回歸均值。這個步驟非常重要，它防止研究者把單純的『起點高低不同』誤解成『睡眠呼吸中止症影響治療進步速度』。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/061.html">61. 基線校正之變化分析</a></li></ul></article><article class="card video player" id="video-20" data-video="20"><h3>影片 20｜斜率對斜率分析（Slope-on-Slope）</h3><p>片長 1:18</p>
+<video controls playsinline preload="none" poster="assets/posters/20.jpg" aria-label="斜率對斜率分析（Slope-on-Slope）">
+<source src="media/videos/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹斜率對斜率分析。每位病人住院的時間長短不同，有人測了三次量表、有人測了六次。如果我們想知道：呼吸指標隨時間越變越平穩的病人，他的精神症狀是不是也同步改善得比較快？這時候就可以先幫每位病人算出自己的時間變化斜率，再把兩種斜率放在一起比。看這張兩步驟圖解：左邊先針對每一位病人，各自畫出他的呼吸特徵隨住院天數變化的斜率，以及症狀分數隨時間變化的斜率；右邊再把這二十一位病人每人變成一個點，橫軸是生理斜率、縱軸是症狀斜率，看這些點有沒有排成同向或反向的趨勢。在這篇論文假設四的第二階段，作者對二十一位病人執行了六十四項斜率對斜率檢定，檢驗呼吸特徵隨時間的變化斜率是否和精神症狀變化斜率同步。結果校正多重比較後沒有任何一項達顯著，反而幫忙揭露出早期看到的邊緣相關其實是監測首夜效應造成的。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/065.html">65. 斜率對斜率與時間趨勢分析</a></li></ul></article><article class="card video player" id="video-21" data-video="21"><h3>影片 21｜線性模型與異質變異穩健標準誤</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/21.jpg" aria-label="線性模型與異質變異穩健標準誤">
+<source src="media/videos/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/21_%E7%B7%9A%E6%80%A7%E6%A8%A1%E5%9E%8B%E8%88%87%E7%95%B0%E8%B3%AA%E8%AE%8A%E7%95%B0%E7%A9%A9%E5%81%A5%E6%A8%99%E6%BA%96%E8%AA%A4.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹線性模型與異質變異穩健標準誤。一般線性迴歸有個隱藏前提，就是資料點在趨勢線上下散開的寬度到處都差不多。但如果左邊的點緊緊貼著線、右邊的點卻像扇子一樣散得很開，這種現象叫異質變異，會讓傳統的標準誤和 p 值失真，因此統計學家發明了異質變異穩健標準誤。穩健標準誤的做法，是不用單一平均寬度來代表全場誤差，而是直接拿每個資料點自己的殘差平方去修正誤差估計。不過在人數只有二十幾人的小樣本裡，穩健標準誤有時反而會被單一離群值拉低、製造出假顯著，所以最嚴謹的做法，是同時對照傳統標準誤，並且檢查拿掉離群值後結果還在不在。這篇論文假設四的第四階段就是一個極佳的教材示範：當作者跑線性模型時，異質變異穩健標準誤原本曾跳出看似顯著的結果，但一換回傳統標準誤並排除離群值後，顯著性就完全消失了。作者選擇誠實呈現這個對照並判定不顯著，完美示範了怎麼防止小樣本的假陽性。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/064.html">64. 線性模型與異質變異穩健標準誤</a></li></ul></article><article class="card video player" id="video-22" data-video="22"><h3>影片 22｜混合效果模型（Mixed Effects Model）</h3><p>片長 1:22</p>
+<video controls playsinline preload="none" poster="assets/posters/22.jpg" aria-label="混合效果模型（Mixed Effects Model）">
+<source src="media/videos/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/22_%E6%B7%B7%E5%90%88%E6%95%88%E6%9E%9C%E6%A8%A1%E5%9E%8B.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹混合效果模型。住院病人每隔一週就會重新評估一次精神症狀，有人評估兩次、有人評估八次，總共一百多次。如果把這上百筆資料當成一百個互不相干的人去跑普通迴歸，統計上是不允許的。混合效果模型就是為這種重複測量資料量身打造的利器。為什麼叫『混合』呢？因為它把兩種效果混在同一個模型裡。第一種叫固定效果，代表我們最想估計的全體共同關係，例如呼吸指標每增加一單位，症狀分數平均變多少；第二種叫隨機效果，允許每一位病人有自己專屬的基準高度。它還能優雅處理每個人評估次數不一致的情況，不會浪費任何一筆有效資料。在這篇論文的假設四第一與第三階段，作者就是用混合效果模型來分析二十八位病人、一百次配對評估的縱貫資料。它既承認每位病人原本的症狀基準不同，又能妥善處理住院天數與評估次數不一的狀況，給出最乾淨的重複測量估計。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/063.html">63. 混合效果模型</a></li></ul></article><article class="card video player" id="video-23" data-video="23"><h3>影片 23｜受試者分層條件邏輯迴歸與勝算比（OR）</h3><p>片長 1:36</p>
+<video controls playsinline preload="none" poster="assets/posters/23.jpg" aria-label="受試者分層條件邏輯迴歸與勝算比（OR）">
+<source src="media/videos/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹這篇論文最亮眼的方法之一：受試者分層條件邏輯迴歸，以及它算出來的勝算比。假設我們想知道，在床墊沒有錄到資料的日子裡，病人發生激躁、約束、或緊急肌肉注射的風險是不是比較高？如果把不同病人混著比，很容易被個人原本病情輕重干擾。條件邏輯迴歸的高明之處，就是讓每位病人『自己跟自己比』。看這張圖解，每位病人的住院日都被框在自己的分層裡，模型只比對這位病人自己『有錄到的日子』跟『沒錄到的日子』，看看哪一邊比較常出現急性事件。這樣一來，性別、年齡、天生體質這些不會天天變的因素，全部自動消掉！模型最後算出的勝算比 OR，等於一代表沒差，等於二代表勝算是平時的兩倍。在這篇論文的假設四第八階段，作者用受試者分層條件邏輯迴歸，校正住院天數與藥物後發現：在同一個病人身上，床墊缺錄那天的複合急性嚴重勝算是三點四一倍，激躁是兩點六三倍，緊急肌肉注射是兩點零一倍，約束或保護室更高達二十四點八倍。這項漂亮的分析證實了資訊性缺漏——沒錄到訊號的日子，往往正是病人最不穩定的時刻。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/062.html">62. 條件邏輯迴歸</a></li><li><a href="methods/081.html">81. 勝算比</a></li><li><a href="methods/109.html">109. 資訊性缺漏與非隨機缺漏分析</a></li></ul></article></div></section><section><h2>機器學習與交叉驗證</h2><div class="videogrid"><article class="card video player" id="video-24" data-video="24"><h3>影片 24｜留一受試者交叉驗證（LOSO-CV）與巢狀驗證</h3><p>片長 1:29</p>
+<video controls playsinline preload="none" poster="assets/posters/24.jpg" aria-label="留一受試者交叉驗證（LOSO-CV）與巢狀驗證">
+<source src="media/videos/24_%E7%95%99%E4%B8%80%E5%8F%97%E8%A9%A6%E8%80%85%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOSO-CV%E8%88%87%E5%B7%A2%E7%8B%80%E9%A9%97%E8%AD%89.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/24_%E7%95%99%E4%B8%80%E5%8F%97%E8%A9%A6%E8%80%85%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOSO-CV%E8%88%87%E5%B7%A2%E7%8B%80%E9%A9%97%E8%AD%89.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/24_%E7%95%99%E4%B8%80%E5%8F%97%E8%A9%A6%E8%80%85%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOSO-CV%E8%88%87%E5%B7%A2%E7%8B%80%E9%A9%97%E8%AD%89.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這一支短片介紹留一受試者交叉驗證，簡稱 LOSO-CV，以及更嚴格的巢狀交叉驗證。在醫院裡，我們最在乎的不是模型記不記得住老病人，而是明天新住進來一位從未見過的病人時，模型還準不準。LOSO-CV 的做法，就是每次把一整位病人的所有夜晚全部藏起來當測試題，只用其他病人的資料來訓練模型，輪流讓二十六位病人都當過一次新病人。看這張圖解，外層有二十六個回合，每一回合都把其中一位病人的所有夜晚完整鎖在保險箱裡。那模型要怎麼挑最佳參數或切點呢？答案是『巢狀驗證』：只能在剩下的二十五位病人裡，再依病人分組切成五折做內部模擬考，選好最佳參數後，才去考保險箱裡那位新病人。整個過程連一丁點測試資料都不會外洩。在這篇論文的假設一、假設三與假設四裡，留一受試者交叉驗證與巢狀驗證是貫穿全場的最高防線。它確保無論是挑篩檢切點、預測倍靈指環指標，還是建立提前一到三天預警模型，我們看到的成績都是面對全新病人時的真實實力，絕不灌水。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/056.html">56. 巢狀 LOSO Youden 切點</a></li><li><a href="methods/077.html">77. 留一受試者交叉驗證</a></li><li><a href="methods/079.html">79. 內層分組五折交叉驗證與網格搜尋</a></li><li><a href="methods/080.html">80. 交叉驗證外預測</a></li></ul></article><article class="card video player" id="video-25" data-video="25"><h3>影片 25｜留一夜交叉驗證（LOOCV）與身份洩漏</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/25.jpg" aria-label="留一夜交叉驗證（LOOCV）與身份洩漏">
+<source src="media/videos/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/25_%E7%95%99%E4%B8%80%E5%A4%9C%E4%BA%A4%E5%8F%89%E9%A9%97%E8%AD%89_LOOCV%E8%88%87%E8%BA%AB%E4%BB%BD%E6%B4%A9%E6%BC%8F.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹留一夜交叉驗證，簡稱 LOOCV，以及它為什麼會引發『身份洩漏』。如果一位病人有三個夜晚的資料，LOOCV 只抽其中一晚當考題，卻把同一個人的另外兩晚留在訓練集裡。結果模型不需要真的學會睡眠呼吸的規律，它只要認出『喔，這個波形風格是剛才看過的那個人』，就能把答案猜得很準。對比這張圖左右兩邊，左邊 LOSO-CV 把同一位病人的全部夜晚都移出訓練集；右邊 LOOCV 只抽出一個夜晚，同一個人的其他夜晚依然留在左邊讓模型偷學。這種做法會讓模型看起來準得嚇人，但其實只是在『認人』，一換到從沒見過的新病人身上，表現就會大幅滑落。這篇論文在假設三表四之八做了一個非常精彩的示範：作者刻意把嚴格的 LOSO-CV 和寬鬆的 LOOCV 並排呈現。以覺醒次數為例，在 LOSO 下相關係數只有零點二五，屬於名義顯著；換成 LOOCV 卻瞬間暴衝到零點六零。這個對照清楚提醒學界：只要忘記按病人分組切分資料，身份洩漏就會製造出虛假的高準確度。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/078.html">78. 留一夜交叉驗證</a></li></ul></article><article class="card video player" id="video-26" data-video="26"><h3>影片 26｜零洩漏資料前處理（補值、剔除、過濾與標準化）</h3><p>片長 1:25</p>
+<video controls playsinline preload="none" poster="assets/posters/26.jpg" aria-label="零洩漏資料前處理（補值、剔除、過濾與標準化）">
+<source src="media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹零洩漏資料前處理。資料在送進機器學習模型前，通常要先經過四道清潔程序：用中位數補齊缺漏值、剔除幾乎不會變動的近零變異特徵、過濾高度重複的共線性特徵，以及把單位統一的 z 標準化。但魔鬼藏在細節裡：如果先把全部資料混在一起做這四步，就已經把測試集的資訊偷偷洩漏給模型了。看這張管線圖：每一次切分出訓練折和測試折後，中位數補值要填哪個數字、哪些特徵變異太小要刪掉、哪兩項特徵相關超過零點九五要過濾、以及 z 標準化的平均與標準差，通通只能從訓練折裡面算出來，然後拿著這把尺去量測試折。連內層挑參數的五折交叉驗證，也要每一折重新算一次。在這篇論文的假設三裡，面對一百零八項單位各異的床墊特徵，作者把中位數補值、近零變異剔除、共線性過濾與 z 標準化全部包進交叉驗證管線中，每一折都只在訓練資料裡重新擬合。這種零洩漏設計，確保我們看到的每一分預測力都是紮紮實實的真功夫。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/023.html">23. 中位數補值</a></li><li><a href="methods/024.html">24. 近零變異剔除</a></li><li><a href="methods/026.html">26. z 標準化</a></li><li><a href="methods/029.html">29. 零洩漏前處理</a></li><li><a href="methods/025.html">25. 共線性過濾</a></li></ul></article><article class="card video player" id="video-27" data-video="27"><h3>影片 27｜Ridge 迴歸（L2 正則化線性迴歸）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/27.jpg" aria-label="Ridge 迴歸（L2 正則化線性迴歸）">
+<source src="media/videos/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/27_Ridge%E8%BF%B4%E6%AD%B8_L2%E6%AD%A3%E5%89%87%E5%8C%96.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Ridge 迴歸，也就是 L2 正則化線性迴歸。想像一下，我們有一百零八個床墊特徵，卻只有六十四個配對夜晚。如果直接跑普通線性迴歸，方程式的未知數比資料還多，模型會瘋狂調整權重去死背訓練資料裡的每一個雜訊，遇到新病人就完全失準。Ridge 迴歸就是專門馴服這匹野馬的韁繩。看這個公式和柱狀圖：Ridge 迴歸不只要求預測誤差平方越小越好，還在後面加上一項『懲罰強度 alpha 乘上所有權重平方和』。這代表模型如果要把某個特徵的權重拉得很大，就會被重重罰分。結果所有特徵的權重都會被平滑地縮小，預測值也更穩定、不容易被雜訊帶偏。在這篇論文的假設三裡，Ridge 迴歸是表現最穩健的主力模型。作者在內層五折交叉驗證中，從零點一到一千之間自動挑選最適合的懲罰強度 alpha，最後在留一受試者驗證下，成功讓快速動眼期比例、呼吸中止指數等四項倍靈指環指標通過多重比較校正，展現了 L2 正則化在小樣本高維度資料上的強大威力。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/070.html">70. Ridge 迴歸</a></li></ul></article><article class="card video player" id="video-28" data-video="28"><h3>影片 28｜Elastic Net（彈性網）迴歸</h3><p>片長 1:20</p>
+<video controls playsinline preload="none" poster="assets/posters/28.jpg" aria-label="Elastic Net（彈性網）迴歸">
+<source src="media/videos/28_Elastic_Net%E8%BF%B4%E6%AD%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/28_Elastic_Net%E8%BF%B4%E6%AD%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/28_Elastic_Net%E8%BF%B4%E6%AD%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Elastic Net，中文叫彈性網迴歸。剛才的 Ridge 迴歸是把全部一百零八個特徵的權重都溫和縮小，但一個都不刪；另一種叫 Lasso 的 L1 懲罰則會把沒用的特徵權重直接砍成零，幫忙精簡模型。Elastic Net 就像一張有彈性的網子，把 L1 淘汰無用特徵和 L2 穩定相關特徵的優點合而為一。看這張對比圖就能秒懂：左邊是 Ridge，每個特徵都留著一點點小權重；右邊是 Elastic Net，不重要的特徵柱子直接變成零消失了，留下真正有訊號的特徵，而且彼此相關的好特徵會一起被溫和保留下來。至於 L1 和 L2 要各占幾成，則是交給內層交叉驗證的網格搜尋自動決定。在這篇論文的假設三裡，作者將 Elastic Net 納入四種預先設定的預測模型之一，透過內層網格搜尋自動調參，和 Ridge、隨機森林與梯度提升並排比較。這樣就能客觀檢驗：到底把沒用的床墊特徵砍成零會不會更準，還是保留全體平滑收縮的 Ridge 更穩健。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/071.html">71. Elastic Net 彈性網迴歸</a></li></ul></article><article class="card video player" id="video-29" data-video="29"><h3>影片 29｜隨機森林（Random Forest）</h3><p>片長 1:25</p>
+<video controls playsinline preload="none" poster="assets/posters/29.jpg" aria-label="隨機森林（Random Forest）">
+<source src="media/videos/29_%E9%9A%A8%E6%A9%9F%E6%A3%AE%E6%9E%97_Random_Forest.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/29_%E9%9A%A8%E6%A9%9F%E6%A3%AE%E6%9E%97_Random_Forest.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/29_%E9%9A%A8%E6%A9%9F%E6%A3%AE%E6%9E%97_Random_Forest.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹隨機森林，英文叫 Random Forest。前面的 Ridge 跟彈性網假設特徵和結果是直線關係，但萬一睡眠呼吸特徵需要『同時滿足兩個門檻』才有效，線性模型就抓不到了。隨機森林的做法非常有趣：它訓練三百棵決策樹，每棵樹隨機抽不同資料、隨機看不同特徵，最後讓三百棵樹一起投票或取平均。看這張圖解，三百棵小樹並排站著，各自拿到一份隨機抽樣的子資料，用簡單的幾道是非題往下分岔，最後把三百棵樹的預測值平均起來當作最終答案。特別要注意的是，因為這篇論文只有六十四個配對夜，作者刻意把每棵樹的深度限制在最多三層、每個葉節點至少要有三筆資料，防止森林長太複雜而死背雜訊。在這篇論文的假設一與假設三中，作者都納入了限制深度的隨機森林模型，一方面測試非線性方法能否在睡眠呼吸中止篩檢與指標預測上表現更好，另一方面也靠限制三百棵、深度三、葉節點至少三筆的保守設定，確保模型在小樣本下依然誠實穩健。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/072.html">72. 隨機森林</a></li></ul></article><article class="card video player" id="video-30" data-video="30"><h3>影片 30｜梯度提升（Gradient Boosting）</h3><p>片長 1:18</p>
+<video controls playsinline preload="none" poster="assets/posters/30.jpg" aria-label="梯度提升（Gradient Boosting）">
+<source src="media/videos/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/30_%E6%A2%AF%E5%BA%A6%E6%8F%90%E5%8D%87_Gradient_Boosting.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹梯度提升，英文叫 Gradient Boosting。如果說隨機森林是三百位評審各自獨立打分再取平均，那梯度提升就是一場『接力訂正考卷』的團隊賽。第一棵小樹先給出初步答案，接著算算看每一筆還差了多少誤差；第二棵小樹不重頭猜，而是專門負責修補第一棵樹留下的誤差，一棒接一棒往前推進。看這張接力圖解：每一棵新加入的小樹都很淺，深度只有兩層，而且它修補的幅度還會乘上零點零五的小小學習率，只往前微調一點點。這樣慢慢疊加六十棵樹，既能捕捉微妙的非線性組合，又不會因為步子邁太大而在六十四個夜晚裡過度擬合。在假設三的模型評比中，梯度提升與隨機森林、Ridge、彈性網並列四大家族。作者特地選用深度二、學習率零點零五、六十棵樹的保守配置，讓這個強大的接力模型在小樣本下也不會走火入魔，完整檢驗非線性預測的真實潛力。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/073.html">73. 梯度提升</a></li></ul></article><article class="card video player" id="video-31" data-video="31"><h3>影片 31｜邏輯迴歸與 L2 正則化邏輯迴歸</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/31.jpg" aria-label="邏輯迴歸與 L2 正則化邏輯迴歸">
+<source src="media/videos/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹邏輯迴歸，以及 L2 正則化邏輯迴歸。當我們想預測的結果是『有或沒有』的是非題，例如這位病人有沒有達到睡眠呼吸中止門檻，或是未來一到三天會不會出現新發激躁或約束，就不能用一般直線迴歸，因為直線會超出零跟一。邏輯迴歸用一條 S 型曲線，把特徵總分漂亮地壓成百分之零到一百的風險機率。看這張 S 型曲線圖：橫軸是各項特徵乘上權重後的總分，分數越往右，縱軸的發生機率就平滑地逼近百分之百；分數越往左，機率就平滑地逼近零。當同時放進好幾個臨床與床墊特徵時，再替權重加上 L2 正則化煞車，就不怕某個特徵權重暴衝，讓這條風險曲線在面對新病人時一樣穩定可靠。在這篇論文裡，L2 正則化邏輯迴歸扮演了非常關鍵的角色。在假設四的第八階段，作者用它來比較『只用臨床基線』跟『臨床加上床墊個人化偏離』兩種模型，結果發現在留一受試者驗證下，對未來一到三天新發激躁、約束或緊急肌肉注射的預警能力明顯提升了零點一零零，通過了多重比較校正。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/074.html">74. 邏輯迴歸與 L2 正則化邏輯迴歸</a></li><li><a href="methods/075.html">75. 臨床基線模型與多特徵模型</a></li></ul></article><article class="card video player" id="video-32" data-video="32"><h3>影片 32｜Youden 指數最佳切點法（巢狀 LOSO）</h3><p>片長 1:20</p>
+<video controls playsinline preload="none" poster="assets/posters/32.jpg" aria-label="Youden 指數最佳切點法（巢狀 LOSO）">
+<source src="media/videos/32_Youden%E6%8C%87%E6%95%B8%E6%9C%80%E4%BD%B3%E5%88%87%E9%BB%9E%E6%B3%95.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/32_Youden%E6%8C%87%E6%95%B8%E6%9C%80%E4%BD%B3%E5%88%87%E9%BB%9E%E6%B3%95.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/32_Youden%E6%8C%87%E6%95%B8%E6%9C%80%E4%BD%B3%E5%88%87%E9%BB%9E%E6%B3%95.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Youden 指數最佳切點法。當床墊算出一個連續的呼吸事件指數或風險機率，我們終究要畫一條分界線，決定超過多少分就亮紅燈判為高風險。線畫太低會一直誤報，畫太高又會漏抓病人。Youden 指數就是一個經典公式，幫我們找出兼顧敏感度與特異度的最佳平衡切點。看這張圖解，Youden 指數等於敏感度加特異度減一，幾何上剛好就是 ROC 曲線上離對角線垂直距離最高的那個點。更棒的是，這篇論文沒有偷懶拿全部病人一起找切點，而是用巢狀 LOSO：每一回合只用另外二十五位病人找出 Youden 最佳切點，再拿去判被留出的那一位新病人，徹底杜絕『看答案選門檻』的樂觀偏誤。在這篇論文的假設一裡，作者預先指定以五階段完整事件指數搭配巢狀 LOSO Youden 切點作為主要分類方法。正因為切點是在完全沒偷看測試病人的情況下決定的，最後呈現出的敏感度與特異度，才真正具有臨床參考價值。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/056.html">56. 巢狀 LOSO Youden 切點</a></li></ul></article><article class="card video player" id="video-33" data-video="33"><h3>影片 33｜盛行率校準切點（Prevalence-Calibrated Cutoff）</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/33.jpg" aria-label="盛行率校準切點（Prevalence-Calibrated Cutoff）">
+<source src="media/videos/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/33_%E7%9B%9B%E8%A1%8C%E7%8E%87%E6%A0%A1%E6%BA%96%E5%88%87%E9%BB%9E.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹盛行率校準切點。前面我們看過，Ridge 這類正則化模型有個天生特性：它會把預測值往平均數方向壓扁，讓最高分沒那麼高、最低分沒那麼低。如果直接拿原始臨床門檻去硬切被壓扁後的預測值，就會發生嚴重的系統性誤判。盛行率校準切點就是為了解決這個問題。看這張圖就能一眼明白：上面是倍靈指環寬廣的真實分布，下面是模型被壓扁的預測分布。如果直接套用紅線原始門檻，預測出來的陽性比例會整個歪掉。盛行率校準切點的做法，是依照訓練集原本的盛行率比例，在預測分數的對應分位數上畫出新的綠線切點，讓群體層級的陽性比例重新對齊真實世界。在這篇論文的假設一裡，作者發現床墊模型預測值的範圍明顯比倍靈指環窄，直接套原始門檻會出現顯著誤分。透過改用盛行率校準切點，並把『排序區辨』與『切點校準』分開報告，讓群體盛行率估計重新貼近參照工具，這是非常紮實的預測模型方法學實踐。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/057.html">57. 盛行率校準切點</a></li><li><a href="methods/058.html">58. 原始臨床切點與固定機率切點</a></li><li><a href="methods/059.html">59. 區辨與校準的分開報告</a></li></ul></article></div></section><section><h2>模型預測效能指標</h2><div class="videogrid"><article class="card video player" id="video-34" data-video="34"><h3>影片 34｜決定係數（R²）與平均絕對誤差（MAE）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/34.jpg" aria-label="決定係數（R²）與平均絕對誤差（MAE）">
+<source src="media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹評估連續預測模型的兩把尺：決定係數 R 平方，以及平均絕對誤差 MAE。只看相關係數只能知道高低排序對不對，卻不知道預測的數字本身到底偏了多少。MAE 直接告訴你平均猜錯幾單位，而 R 平方則拿模型去跟『永遠無腦猜平均數』的笨方法比高下。看這張圖，每一個點到對角線的垂直距離就是猜錯的誤差，全部取絕對值再平均就是 MAE，單位跟原本的指標一模一樣，非常直覺。至於 R 平方，在嚴格的交叉驗證中是有可能出現負數的！只要 R 平方大於零，代表模型真的贏過『一律猜訓練集平均值』的基準；如果是負數，就表示還不如直接猜平均。在論文假設三的表四之八裡，作者同時列出了相關係數、R 平方、MAE 以及只猜平均的基準 MAE。像快速動眼期比例和呼吸中止指數，雖然排序相關顯著、MAE 也略優於基準，但 R 平方只有零點零八和零點零三。這讓我們非常清醒地看見：非接觸床墊能抓住趨勢與風險排序，但不能當作精準量測儀器直接取代醫療診斷。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/084.html">84. 決定係數</a></li><li><a href="methods/085.html">85. 平均絕對誤差與基準預測</a></li></ul></article><article class="card video player" id="video-35" data-video="35"><h3>影片 35｜AUROC：合併、病患內與增量（ΔAUROC）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/35.jpg" aria-label="AUROC：合併、病患內與增量（ΔAUROC）">
+<source src="media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹醫學和機器學習最常見的分類成績單：AUROC，也就是受試者工作特徵曲線下面積，以及它在這篇論文中的進階變形：病患內 AUROC 和增量 ΔAUROC。AUROC 的白話意思超級好懂：隨機抽一個有事的夜晚和一個沒事的夜晚，模型有多大機率給有事的那晚打比較高的風險分數？零點五等於丟硬幣亂猜，一點零就是完美分開。看這張圖，橫軸是偽陽性率，縱軸是真陽性率，中間的虛線就是零點五的丟硬幣水準。曲線越往左上角拱起，下面的面積 AUROC 就越大。如果原本只靠臨床資料畫出灰線，加入床墊特徵後變成更高的藍線，兩條線中間多出來的面積就是 ΔAUROC，專門衡量『多加了床墊到底有沒有額外幫助』。在這篇論文的假設三與假設四裡，AUROC、病患內 AUROC 與 ΔAUROC 三管齊下。最亮眼的探索性發現是在提前一到三天預警分析中，把非接觸床墊的個人化基線偏離加到臨床基線模型後，對新發激躁、約束或緊急肌肉注射的合併 ΔAUROC 提升了正零點一零零，客觀量化了床墊帶來的額外預警價值。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/075.html">75. 臨床基線模型與多特徵模型</a></li><li><a href="methods/087.html">87. 受試者工作特徵曲線下面積</a></li><li><a href="methods/088.html">88. AUROC 增量</a></li></ul></article></div></section><section><h2>置換檢定與多重比較校正</h2><div class="videogrid"><article class="card video player" id="video-36" data-video="36"><h3>影片 36｜完整管線置換檢定（1,000 次）</h3><p>片長 1:34</p>
+<video controls playsinline preload="none" poster="assets/posters/36.jpg" aria-label="完整管線置換檢定（1,000 次）">
+<source src="media/videos/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹完整管線置換檢定。當我們跑完一套包含資料前處理、自動挑參數、留一受試者交叉驗證的機器學習模型，得到一個相關係數零點三五時，怎麼知道這不是碰巧猜中？完整管線置換檢定的做法超級硬派：把答案隨機洗牌一千次，每一次都逼整套管線從頭到尾重新跑完，看看在『完全沒有關聯』的平行宇宙裡，模型靠運氣能拿幾分。看這張圖，灰色山丘是把答案洗牌一千次後，整套機器學習管線靠運氣跑出來的分數分布，大部分都集中在零附近。紅色垂直線是我們在真實資料上跑出來的成績。如果這條紅線遠遠突出在灰色山丘的右側，一千次裡只有兩三次能靠運氣超過它，那麼置換 p 值就是大約零點零零三，證實模型真的抓到真實訊號。在這篇論文的假設三裡，作者對二十五項倍靈指環指標全都跑滿了一千次完整管線置換檢定。結果快速動眼期比例、呼吸中止指數等四項指標都跑出極低的置換 p 值，並順利通過多重比較校正。雖然算力花費很大，但這樣算出的顯著性完全經得起最嚴格的檢驗。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/090.html">90. 完整管線置換檢定</a></li></ul></article><article class="card video player" id="video-37" data-video="37"><h3>影片 37｜受試者內循環平移置換檢定（1,000 次）</h3><p>片長 1:26</p>
+<video controls playsinline preload="none" poster="assets/posters/37.jpg" aria-label="受試者內循環平移置換檢定（1,000 次）">
+<source src="media/videos/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者內循環平移置換檢定。連續住院十幾二十天的資料，昨天和今天的狀態通常是連貫的。如果做置換檢定時直接把每一天完全打散亂排，會破壞時間序列原本的連貫結構，導致 p 值被低估。循環平移的巧思，是把同一位病人的時間軸頭尾相接成圓環，整條一起隨機滑動幾格。看這張圓環圖解：原本第 1 天到第 15 天的臨床事件是一整條連續的帶子。我們把這條帶子頭尾相接，隨機往右轉動 k 天，超過尾巴的自動繞回開頭。這樣一來，連續好幾天發作的聚落結構完全保留，但原本今晚床墊訊號對到明天發作的因果時間對齊被徹底切斷，重複一千次就能算出最嚴謹的置換 p 值。在這篇論文假設四的第八階段，作者在檢驗二十四項床墊特徵能否提前一到三天預警臨床事件時，全面採用一千次受試者內循環平移置換檢定。這樣既守住了每個病人內部連續住院日的時間結構，又能嚴格驗證預警訊號不是時間自相關造成的假象。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/091.html">91. 受試者內循環平移置換檢定</a></li></ul></article><article class="card video player" id="video-38" data-video="38"><h3>影片 38｜受試者區塊置換檢定（500 次）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="assets/posters/38.jpg" aria-label="受試者區塊置換檢定（500 次）">
+<source src="media/videos/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/38_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8D%80%E5%A1%8A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者區塊置換檢定。前面看到在提前一到三天多特徵預警模型裡，加入床墊特徵讓 AUROC 增加了零點一零零。但這零點一零零的進步到底是不是運氣好？因為資料是按病人分群的多夜資料，而且模型跑的是完整的留一受試者交叉驗證，作者設計了五百次受試者區塊置換檢定來驗證這個增量。看這張圖，我們把每位病人的資料當作獨立區塊來處理，在破壞床墊特徵與未來事件真實關聯的同時，完整保留臨床基線與病人區塊結構。每次置換都重新跑 LOSO 模型並算出一次虛無的 ΔAUROC，重複五百次。如果真實的 ΔAUROC 遠高於絕大多數虛無結果，就證明床墊真的帶來實質的預警增量。在這篇論文的表四之十二裡，五百次受試者區塊置換檢定當了最終裁判：在全部提前一到三天的臨床終點中，只有新發激躁、約束或緊急肌肉注射的 ΔAUROC 達到正零點一零零、置換 p 值零點零零四、並通過族內多重比較校正。這種嚴格把關，讓探索性預警發現既可信又不過度解讀。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/088.html">88. AUROC 增量</a></li><li><a href="methods/092.html">92. 受試者區塊置換檢定</a></li></ul></article><article class="card video player" id="video-39" data-video="39"><h3>影片 39｜BH-FDR 偽發現率校正（分族、全域與三級判讀）</h3><p>片長 1:27</p>
+<video controls playsinline preload="none" poster="assets/posters/39.jpg" aria-label="BH-FDR 偽發現率校正（分族、全域與三級判讀）">
+<source src="media/videos/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/39_BH-FDR%E5%81%BD%E7%99%BC%E7%8F%BE%E7%8E%87%E6%A0%A1%E6%AD%A3.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹這篇論文最常出現的統計名詞：Benjamini–Hochberg 偽發現率校正，簡稱 BH-FDR，以及校正後的 q 值。如果我們只做一次檢定，p 值小於零點零五代表誤報機率不到百分之五；但如果一次做一百個檢定，就算資料全是亂數，光靠運氣也會蹦出五個假顯著！BH-FDR 就是專門解決多重比較假陽性的聰明方法。看這張圖就能秒懂 BH-FDR 的算法：把同一個檢定家族裡所有 p 值從最小排到最大，跟一條慢慢上升的斜線門檻比較，並換算成校正後的 q 值。這篇論文還定下清楚的三級判讀：q 小於零點零五才算通過多重比較校正；如果原始 p 小於零點零五但 q 大於等於零點零五，則誠實稱為『名義顯著』，只當探索參考，絕不當作定論。在這篇論文裡，BH-FDR 貫穿了假設二、假設三與假設四的全部檢定。作者不只依照預先設定的檢定族做分族校正，還同時報告更嚴格的全域校正，並嚴格遵守『通過 FDR』與『名義顯著』的三級判讀規則，是防止假陽性、展現研究誠信的最佳典範。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/094.html">94. 未校正 p 值</a></li><li><a href="methods/095.html">95. 分族 Benjamini–Hochberg 偽發現率校正</a></li><li><a href="methods/096.html">96. 全域偽發現率校正</a></li><li><a href="methods/097.html">97. 三級顯著性判讀</a></li></ul></article></div></section><section><h2>訊號處理與穩健性分析</h2><div class="videogrid"><article class="card video player" id="video-40" data-video="40"><h3>影片 40｜帶通濾波（0.10–0.60 Hz）與頻譜滑動窗主頻</h3><p>片長 1:24</p>
+<video controls playsinline preload="none" poster="assets/posters/40.jpg" aria-label="帶通濾波（0.10–0.60 Hz）與頻譜滑動窗主頻">
+<source src="media/videos/40_%E5%B8%B6%E9%80%9A%E6%BF%BE%E6%B3%A2%E8%88%87%E9%A0%BB%E8%AD%9C%E5%88%86%E6%9E%90_%E6%BB%91%E5%8B%95%E7%AA%97%E4%B8%BB%E9%A0%BB.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/40_%E5%B8%B6%E9%80%9A%E6%BF%BE%E6%B3%A2%E8%88%87%E9%A0%BB%E8%AD%9C%E5%88%86%E6%9E%90_%E6%BB%91%E5%8B%95%E7%AA%97%E4%B8%BB%E9%A0%BB.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/40_%E5%B8%B6%E9%80%9A%E6%BF%BE%E6%B3%A2%E8%88%87%E9%A0%BB%E8%AD%9C%E5%88%86%E6%9E%90_%E6%BB%91%E5%8B%95%E7%AA%97%E4%B8%BB%E9%A0%BB.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹訊號處理的兩大核心技術：零點一零到零點六零赫茲的帶通濾波，以及六十秒滑動窗頻譜主頻估計。光纖床墊收到的原始波形裡，混雜了翻身慢波、高頻雜訊和胸壁呼吸起伏。人類正常睡眠呼吸大約每分鐘六到三十六次，也就是零點一零到零點六零赫茲，帶通濾波就像一道篩子，只放行呼吸頻段通過。過濾出呼吸波之後，如果只靠傳統數波峰的方法，遇到波形上有二次諧波小副峰的病人，會把一次呼吸誤算成兩次，導致呼吸速率被高估每分鐘五到十二次！改良演算法改用六十秒滑動窗做頻譜分析，先找出這段時間能量最強的局部主頻，再以這個主頻為引導去抓真正的呼吸波峰，副峰就再也騙不到它了。這項訊號處理改良在論文裡立了大功：品質控制結果顯示，呼吸速率誤差超過每分鐘三次的異常夜晚，從原本的一百零二夜一口氣降到只剩五夜。正因為把最底層的波形處理做好了，後面的特徵計算與統計模型才不會被假訊號誤導。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/031.html">31. 頻譜分析與頻譜規律性</a></li><li><a href="methods/032.html">32. 帶通濾波與呼吸峰偵測</a></li></ul></article><article class="card video player" id="video-41" data-video="41"><h3>影片 41｜振幅變異拆解（姿勢段切換的影響比例）</h3><p>片長 1:19</p>
+<video controls playsinline preload="none" poster="assets/posters/41.jpg" aria-label="振幅變異拆解（姿勢段切換的影響比例）">
+<source src="media/videos/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹振幅變異拆解。光纖床墊是靠感測身體壓在床上的胸壁微動來記錄呼吸，但病人晚上會翻身！從平躺翻成側睡，感測墊收到的訊號強度可能會瞬間差了好幾倍。振幅變異拆解就是要回答一個關鍵物理問題：整晚波形振幅的變化裡，到底有幾成只是翻身換姿勢造成的？看這張拆解圖非常震撼：把同一個晚上按翻身切成不同姿勢段後，計算組間變異占總變異的比例，結果發現竟然有中位數百分之七十三的夜內振幅變異，純粹來自姿勢段切換！而且同一個晚上不同姿勢段的平均振幅，中位數相差高達四點七倍。這項振幅變異拆解的發現，直接塑造了整篇論文最核心的方法學原則：既然百分之七十三的振幅波動都來自翻身姿勢，就絕對不能用固定的絕對振幅門檻去抓呼吸暫停。因此五階段事件演算法全面改以『前一百二十秒的局部相對基準』為參照，漂亮避開了姿勢增益的干擾。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/036.html">36. 振幅變異拆解</a></li></ul></article><article class="card video player" id="video-42" data-video="42"><h3>影片 42｜個人化基線偏離、前 K 夜校正與滑動趨勢</h3><p>片長 1:33</p>
+<video controls playsinline preload="none" poster="assets/posters/42.jpg" aria-label="個人化基線偏離、前 K 夜校正與滑動趨勢">
+<source src="media/videos/42_%E5%80%8B%E4%BA%BA%E5%8C%96%E5%9F%BA%E7%B7%9A%E5%81%8F%E9%9B%A2%E8%88%87%E6%BB%91%E5%8B%95%E8%B6%A8%E5%8B%A2.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/42_%E5%80%8B%E4%BA%BA%E5%8C%96%E5%9F%BA%E7%B7%9A%E5%81%8F%E9%9B%A2%E8%88%87%E6%BB%91%E5%8B%95%E8%B6%A8%E5%8B%A2.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/42_%E5%80%8B%E4%BA%BA%E5%8C%96%E5%9F%BA%E7%B7%9A%E5%81%8F%E9%9B%A2%E8%88%87%E6%BB%91%E5%8B%95%E8%B6%A8%E5%8B%A2.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹個人化基線偏離、前 K 夜個人基線校正，以及滑動趨勢。在跨病人預測時，每個人天生體質和呼吸節奏都不同，拿全病房統一的絕對數字來畫線常常失靈。真正敏銳的做法，是讓每位病人跟『自己平常的樣子』比，看看今晚是不是偏離了他自己的日常基線，或是最近三天正在明顯變差。看這張時間軸圖，有三個非常精細的設計：第一，前 K 夜校正測試了累積前三晚、四晚、五晚當個人基線；第二，滑動趨勢是用今晚數值減去前三個有紀錄夜晚的平均，專抓短期變化方向；第三，多特徵預警用的個人化基線偏離，是今晚減去同一病人該夜之前全部有紀錄夜晚的平均，而且只用過去、絕不偷看未來，也不除以該病人自己的標準差以免小樣本不穩。這組個人化方法是整篇論文假設四的重大突破。原本直接跨病人預測的 AUROC 只有零點三八到零點四九，幾乎跟丟硬幣一樣；但只要改用前 K 夜個人基線，隔天必要時給藥的預警能力就隨著 K 從三到五穩定爬升到零點七七，而在第八階段更成功讓提前一到三天急性事件預警提升了零點一零零。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/037.html">37. 個人化基線偏離與滑動趨勢</a></li></ul></article><article class="card video player" id="video-43" data-video="43"><h3>影片 43｜藥物事件研究（調藥前後標準化位移）</h3><p>片長 1:32</p>
+<video controls playsinline preload="none" poster="assets/posters/43.jpg" aria-label="藥物事件研究（調藥前後標準化位移）">
+<source src="media/videos/43_%E8%97%A5%E7%89%A9%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6_%E8%AA%BF%E8%97%A5%E5%89%8D%E5%BE%8C%E4%BD%8D%E7%A7%BB.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/43_%E8%97%A5%E7%89%A9%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6_%E8%AA%BF%E8%97%A5%E5%89%8D%E5%BE%8C%E4%BD%8D%E7%A7%BB.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/43_%E8%97%A5%E7%89%A9%E4%BA%8B%E4%BB%B6%E7%A0%94%E7%A9%B6_%E8%AA%BF%E8%97%A5%E5%89%8D%E5%BE%8C%E4%BD%8D%E7%A7%BB.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹藥物事件研究，英文叫 Event Study。住院期間每位病人調整藥物的日期都不一樣，如果只算整段住院的平均數，根本看不出調藥前後幾天的即時變化。事件研究法的巧思，是把每一次調藥的日期都對齊成第零天，專門比較調藥前三個晚上和調藥後三天之間的標準化位移。看這張對齊圖解：中間紅線是調藥生效的那一晚 t0，左邊是調藥前三個晚上，右邊是調藥當天到後兩晚，我們計算右邊減左邊移動了幾個標準差。而且這篇論文在資料稽核時超細心：原本看醫囑行數常把『同一種藥換單重開』誤判成加藥，作者改成『相異藥名加上夜間九點生效』才算真正調藥，確保事件點完全乾淨。在這篇論文的假設四第七階段，藥物事件研究發現抗精神病藥減量後，病人夜間嘆息樣大波每小時平均增加零點八八個標準差，而嗜睡日當晚穩定時數增加零點五五個標準差。同時作者也謹慎提醒，因為調藥本身是因應病情而做，存在適應症混雜，所以這個方法用來觀察短期關聯非常有效，但不做直接因果推論。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/069.html">69. 藥物事件研究</a></li><li><a href="methods/083.html">83. 標準化差異</a></li></ul></article><article class="card video player" id="video-44" data-video="44"><h3>影片 44｜特徵消融分析與逐一剔除受試者穩健性分析</h3><p>片長 1:34</p>
+<video controls playsinline preload="none" poster="assets/posters/44.jpg" aria-label="特徵消融分析與逐一剔除受試者穩健性分析">
+<source src="media/videos/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/44_%E7%89%B9%E5%BE%B5%E6%B6%88%E8%9E%8D%E8%88%87%E9%80%90%E4%B8%80%E5%89%94%E9%99%A4%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹兩個讓研究結論更有說服力的壓力測試：特徵消融分析，以及逐一剔除受試者分析。第一，如果我們新設計了一組五階段呼吸特徵，怎麼證明它真的有幫到模型，而不是可有可無？答案是『消融』——把它拆掉比比看！第二，如果整個研究的顯著結果只是靠某一位特別極端的病人硬撐起來的，那就太危險了，答案是『逐一剔除』——輪流刪掉每一個人重算一次！看左邊的特徵消融設計：作者把預測特徵分成三組上擂台比較——只用原本的八十五項、只用新開發的五階段二十三項、以及全部合併的一百零八項，再算它們表現的差值與拔靴信賴區間。看右邊的逐一剔除分析：從第一號到最後一號病人，每次故意拿掉一位重算相關係數，如果全部二十八次結果都穩穩待在同一個方向，就證明結論絕不是少數離群病人撐出來的。在這篇論文裡，假設三用特徵消融分析量化了五階段新特徵對預測倍靈指環指標的貢獻，而假設二用逐一剔除受試者分析驗證了反向關聯不會因為少掉任何一位病人就消失。經過這兩道壓力測試，研究結論的穩健度立刻提升一個檔次。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/101.html">101. 逐一剔除受試者</a></li><li><a href="methods/102.html">102. 消融分析</a></li></ul></article><article class="card video player" id="video-45" data-video="45"><h3>影片 45｜對數轉換（Log Transformation）</h3><p>片長 1:23</p>
+<video controls playsinline preload="none" poster="assets/posters/45.jpg" aria-label="對數轉換（Log Transformation）">
+<source src="media/videos/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/45_%E5%B0%8D%E6%95%B8%E8%BD%89%E6%8F%9B_Log%E8%BD%89%E6%8F%9B.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹高中數學大家最熟悉的工具在統計上的妙用：對數轉換，也就是取 Log。在醫院裡，像住院天數這種數字常常拖著一條長長的右尾巴——大多數人住兩三週，但偶爾有人住到一百多天。如果直接拿原始天數放進線性迴歸當校正變項，少數住很久的極端點就會產生超大槓桿，把整條線拉歪。看這張前後對比圖：左邊原始資料擠在左側、右邊拖著一根長尾巴；經過對數轉換變成右邊後，整個山丘瞬間變得左右對稱多了！因為對數會把極大的數字溫和壓縮，讓『十天變二十天』跟『二十天變四十天』這種同樣加倍的變化，在數線上變成一樣寬的距離，模型校正起來既公平又穩定。在這篇論文假設二的 M2 逐步校正模型裡，作者特別把住院天數先做對數轉換，再放進模型裡當作控制變項。這個看似簡單的高中數學技巧，有效防止了少數超長住院天數的病人主導整個迴歸校正，是生物統計裡最經典又實用的資料轉換工具。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/028.html">28. 對數轉換</a></li></ul></article><article class="card video player" id="video-46" data-video="46"><h3>影片 46｜首夜效應檢驗、陽性對照與多面向敏感度分析</h3><p>片長 1:38</p>
+<video controls playsinline preload="none" poster="assets/posters/46.jpg" aria-label="首夜效應檢驗、陽性對照與多面向敏感度分析">
+<source src="media/videos/46_%E9%A6%96%E5%A4%9C%E6%95%88%E6%87%89%E6%AA%A2%E9%A9%97%E8%88%87%E5%A4%9A%E9%9D%A2%E5%90%91%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/46_%E9%A6%96%E5%A4%9C%E6%95%88%E6%87%89%E6%AA%A2%E9%A9%97%E8%88%87%E5%A4%9A%E9%9D%A2%E5%90%91%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/46_%E9%A6%96%E5%A4%9C%E6%95%88%E6%87%89%E6%AA%A2%E9%A9%97%E8%88%87%E5%A4%9A%E9%9D%A2%E5%90%91%E6%95%8F%E6%84%9F%E5%BA%A6%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片把論文裡最後一組超重要的品質把關合在一起介紹：首夜效應檢驗、陽性對照，以及多面向敏感度分析。做研究最怕不小心把實驗室裡的假象當成大發現，例如病人監測第一晚睡不好造成的首夜效應，或是剛好選到某個特別門檻才跑出來的結果。這三個方法就是幫整篇論文做全面體檢的照妖鏡。看這張三合一體檢圖。第一，首夜效應檢驗發現，床墊第一晚的可能睡眠時數只有三點四一小時，明顯短於其後夜晚的四點零零小時；原本看到的邊緣負相關負零點三二五，一排除首夜就降到負零點一零二、完全不顯著！第二，陽性對照顯示床墊 OSA 樣事件時間百分比和倍靈指環平均數呈現正零點四七顯著正相關，證明床墊感測完全正常。第三，假設一換了七種不同定義，高盛行率結論全都一致。這篇論文之所以方法學極度嚴謹，正是因為作者沒有只報漂亮數字，而是主動用首夜效應檢驗抓出假訊號、用陽性對照確認感測器運作正常，再用七種定義與排除共用指環、排除鎮靜日等多面向敏感度分析反覆敲打自己的結論。這正是科學研究最可貴的精神。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/098.html">98. OSA 定義的敏感度分析</a></li><li><a href="methods/100.html">100. 排除特定資料的敏感度分析</a></li><li><a href="methods/104.html">104. 首夜效應檢驗</a></li><li><a href="methods/108.html">108. 陽性對照</a></li></ul></article></div></section><section><h2>論文提及但未採用方法</h2><div class="videogrid"><article class="card video player" id="video-47" data-video="47"><h3>影片 47｜論文提及但本研究未採用的 10 項方法總整理</h3><p>片長 3:30</p>
+<video controls playsinline preload="none" poster="assets/posters/47.jpg" aria-label="論文提及但本研究未採用的 10 項方法總整理">
+<source src="media/videos/47_%E8%AB%96%E6%96%87%E6%8F%90%E5%8F%8A%E4%BD%86%E6%9C%AA%E6%8E%A1%E7%94%A8%E4%B9%8B%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E6%95%B4%E7%90%86.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="media/subtitles/47_%E8%AB%96%E6%96%87%E6%8F%90%E5%8F%8A%E4%BD%86%E6%9C%AA%E6%8E%A1%E7%94%A8%E4%B9%8B%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E6%95%B4%E7%90%86.srt" download>下載字幕檔（SRT）</a>
+<a href="media/videos/47_%E8%AB%96%E6%96%87%E6%8F%90%E5%8F%8A%E4%BD%86%E6%9C%AA%E6%8E%A1%E7%94%A8%E4%B9%8B%E7%B5%B1%E8%A8%88%E6%96%B9%E6%B3%95%E7%B8%BD%E6%95%B4%E7%90%86.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支總整理短片，要帶大家一次看懂十項『論文裡有提到，但這篇研究其實沒有拿來做正式分析』的方法。讀論文時，分辨哪些是文獻背景、哪些是刻意排除的方法非常重要，因為『知道什麼工具不適合這批資料而果斷不用』，往往比盲目套用複雜演算法更有智慧。第一類是出現在文獻回顧與量表介紹的四項方法。一，統合分析，是把過去許多篇獨立研究的結果合併估計大結論，本論文是單一醫院的實證研究所以沒做。二，因素分析，是把三十題精神量表歸納成五個核心向度的多變量方法，本研究直接採用前人建立好的五因子公式，不重跑因素分析。三，Cronbach&#x27;s alpha，是量問卷各題目內部一致性的指標，出現在文獻背景。四，自然語言處理，是用電腦自動讀懂大量病歷文字的技術；本研究只用明確關鍵字與排除否定語境建立臨床旗標，不需複雜自然語言模型。第二類是三項理論概念與裝置內建方法。五，自相關，用來衡量時間序列今天跟昨天有多像，文獻提到它與系統臨界減速有關，但本研究採用個人基線偏離與滑動趨勢，未直接以自相關建預警模型。六，深度學習，出現在介紹倍靈指環這款參照工具時——是指環廠商內建用來推估呼吸中止指數的演算法；本研究只有六十四個配對夜，樣本太小不適合自己訓練深度學習。七，有向無環圖，簡稱 DAG，是用箭頭畫出因果路徑的圖論工具，論文只在討論因果與干擾概念時提及。第三類最精彩，是作者經過查核後『明確不使用或最終排除』的三項方法。八，時間內插，是把每週測一次的症狀分數強行內插成每天都有分數；作者明確拒絕這麼做，因為內插會憑空製造假資料，所以只對實際評估日分析。九，MSI-6 綜合指數，是把不同症狀向度的 z 分數硬平均成單一分數；因精神症狀各向度異質性高、混在一起會互相抵銷，最終排除不用。十，樣本熵與舊版時域數峰法衍生指標，因舊版數峰會發生次峰雙計高估呼吸速率，正式分析全面排除，改採帶通峰距與頻譜主頻法。總結這十項沒採用的方法，我們學到一個最重要的統計心法：做研究不是把聽起來最厲害的演算法全塞進去就好。不硬跑會過擬合的深度學習、不憑空做時間內插、不硬把異質症狀混成 MSI-6、果斷淘汰有次峰誤差的舊版數峰法——懂得克制與取捨，才是真正高水準的科學研究。</p></details>
+<p><strong>對應方法：</strong></p><ul><li><a href="methods/121.html">121. 系統性回顧與統合分析</a></li><li><a href="methods/124.html">124. Cronbach&#x27;s α 內部一致性</a></li><li><a href="methods/125.html">125. 因素分析</a></li><li><a href="methods/127.html">127. 深度學習</a></li><li><a href="methods/128.html">128. 自然語言處理</a></li><li><a href="methods/129.html">129. 自相關與臨界減速</a></li><li><a href="methods/131.html">131. 有向無環圖</a></li><li><a href="methods/133.html">133. 時間內插</a></li><li><a href="methods/134.html">134. 樣本熵</a></li><li><a href="methods/136.html">136. MSI-6 綜合指數</a></li></ul></article></div></section></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="assets/subtitles.js"></script><script src="assets/site.js"></script>
+</body></html>

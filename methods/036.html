@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>36. 振幅變異拆解｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 36 項</p><h1>36. 振幅變異拆解</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>振幅變異拆解；振幅變異之拆解；解釋比例 R²</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：分辨振幅變化有多少來自翻身或姿勢改變</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第五節，第 69 頁；附圖 5-1（第 129 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>一整晚床墊呼吸振幅忽大忽小，到底有多少是因為「真的喘氣變深變淺」，又有多少只是因為「病人翻身換姿勢」？</dd>
+<dt>大概怎麼做</dt><dd>把整晚依翻身切成好幾個同姿勢的片段，計算「不同姿勢段之間的差異」能解釋多少百分比的 log 振幅總變異（R²），以及同一晚不同姿勢段振幅相差幾倍。</dd>
+<dt>為什麼用它</dt><dd>如果不拆解，研究者會誤以為振幅變大就是換氣量變大；拆解出姿勢佔比後，才能證明為何必須放棄絕對振幅、改用局部相對基準。</dd>
+<dt>方法清單中的白話說明</dt><dd>把一夜內的振幅變化拆開，看姿勢段切換解釋了多少。中位數為 73%。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>全校成績的差異，一部分來自不同班級平均成績不同，另一部分來自同一班內同學之間的差異。</p></article><article class="card analogy"><h3>比喻 2</h3><p>一條路上不同路段的車速不同；總車速變化可以拆成路段之間的差異，以及同一路段內的變化。</p></article><article class="card analogy"><h3>比喻 3</h3><p>冰箱和客廳的溫度不同，一天中溫度的變化，可以分成換房間造成的差異和同一房間內的波動。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第七階段第 4 項分析）與五階段演算法設計依據</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第七階段第 4 項分析）與五階段演算法設計依據</dd>
+<dt>比較、描述或預測的對象</dt><dd>量化單夜內 nFOPT log 振幅變異由姿勢段切換解釋的比例（R²）以及同夜各姿勢段間之振幅倍數差</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>502 個有效 nFOPT 夜</dd>
+<dt>論文結果</dt><dd>夜內 log 振幅變異中位 73%（IQR 58–85%）由姿勢段切換解釋，同夜各姿勢段振幅相差中位 4.7 倍</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第三章第七節，第 41 頁；第四章第五節，第 69 頁；附錄一，第 111 頁；附錄五，第 129 頁</dd>
+<dt>相關表圖</dt><dd>附圖 5-1　<a href="#image-fig-10">查看 附圖 5-1</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>73% 來自換姿勢、同夜差 4.7 倍——這組數字是整篇論文最重要的訊號物理防呆證據：實習生看到床墊振幅變大時，絕不能直接說病人「吸氣量變大」，必須先考慮躺姿改變。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-10"><figure><a href="../assets/images/a10.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a10.png" width="2348" height="608" alt="論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。"></a><figcaption>論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。 <a href="../assets/images/a10.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="41"><h3>影片 41｜振幅變異拆解（姿勢段切換的影響比例）</h3><p>片長 1:19</p>
+<video controls playsinline preload="none" poster="../assets/posters/41.jpg" aria-label="振幅變異拆解（姿勢段切換的影響比例）">
+<source src="../media/videos/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/41_%E6%8C%AF%E5%B9%85%E8%AE%8A%E7%95%B0%E6%8B%86%E8%A7%A3_%E5%A7%BF%E5%8B%A2%E6%AE%B5%E5%BD%B1%E9%9F%BF.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹振幅變異拆解。光纖床墊是靠感測身體壓在床上的胸壁微動來記錄呼吸，但病人晚上會翻身！從平躺翻成側睡，感測墊收到的訊號強度可能會瞬間差了好幾倍。振幅變異拆解就是要回答一個關鍵物理問題：整晚波形振幅的變化裡，到底有幾成只是翻身換姿勢造成的？看這張拆解圖非常震撼：把同一個晚上按翻身切成不同姿勢段後，計算組間變異占總變異的比例，結果發現竟然有中位數百分之七十三的夜內振幅變異，純粹來自姿勢段切換！而且同一個晚上不同姿勢段的平均振幅，中位數相差高達四點七倍。這項振幅變異拆解的發現，直接塑造了整篇論文最核心的方法學原則：既然百分之七十三的振幅波動都來自翻身姿勢，就絕對不能用固定的絕對振幅門檻去抓呼吸暫停。因此五階段事件演算法全面改以『前一百二十秒的局部相對基準』為參照，漂亮避開了姿勢增益的干擾。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/035.html">← 上一個：35. 波形相似性與其他衍生比值</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/037.html">下一個：37. 個人化基線偏離與滑動趨勢 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

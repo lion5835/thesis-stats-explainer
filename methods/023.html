@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>23. 中位數補值｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-03.html">第 3 類：資料前處理與訊號統計特徵</a> › 第 23 項</p><h1>23. 中位數補值</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>中位數補值</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：處理模型特徵的缺值</dd><dt>出現位置</dt><dd>第三章第五節，第 34 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>108 個床墊特徵裡，偶爾有一兩個特徵在某一晚算不出來（缺值），機器學習模型不能吃空白，怎麼辦？</dd>
+<dt>大概怎麼做</dt><dd>用「訓練集」裡該特徵的中位數去填補缺漏的格子。</dd>
+<dt>為什麼用它</dt><dd>如果整晚刪掉會損失寶貴樣本；用中位數比用平均數更不怕極端值干擾，且只在訓練折內計算，不會把測試病人的資訊偷渡進來。</dd>
+<dt>方法清單中的白話說明</dt><dd>缺掉的數值用訓練資料的中位數補上，不使用測試病人的資料來算。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>班上有一位同學漏填身高，老師用其他同學身高的中位數暫時補上，避免被特別高或特別矮的同學影響。</p></article><article class="card analogy"><h3>比喻 2</h3><p>一週的零用錢紀錄漏了一天，用已知幾天的中間值補填；這只是估計，不是那天真正花的錢。</p></article><article class="card analogy"><h3>比喻 3</h3><p>整理一排水果的重量時，有一顆沒秤到，就用其餘水果重量的中位數填入。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（LOSO-CV 與 LOOCV 零洩漏前處理管線）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（LOSO-CV 與 LOOCV 零洩漏前處理管線）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在 64 配對夜、108 項 nFOPT 特徵進入 Ridge、Elastic Net、隨機森林與梯度提升模型前，以訓練折中位數填補少數特徵缺值</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人），每一外層折與內層折獨立擬合</dd>
+<dt>論文結果</dt><dd>作為零洩漏前處理第一步，支援 25 項 Belun 指標之完整交叉驗證與 1,000 次完整管線置換檢定</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁</dd>
+<dt>相關表圖</dt><dd>表 3-3</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>中位數補值只適合少數零星缺值（缺漏 &gt; 30% 的特徵已被直接剔除）；且切記絕不能先用全體資料算中位數再切交叉驗證，否則就是資料洩漏。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-03.html#category-figures">查看「資料前處理與訊號統計特徵」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="26"><h3>影片 26｜零洩漏資料前處理（補值、剔除、過濾與標準化）</h3><p>片長 1:25</p>
+<video controls playsinline preload="none" poster="../assets/posters/26.jpg" aria-label="零洩漏資料前處理（補值、剔除、過濾與標準化）">
+<source src="../media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/26_%E9%9B%B6%E6%B4%A9%E6%BC%8F%E8%B3%87%E6%96%99%E5%89%8D%E8%99%95%E7%90%86.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹零洩漏資料前處理。資料在送進機器學習模型前，通常要先經過四道清潔程序：用中位數補齊缺漏值、剔除幾乎不會變動的近零變異特徵、過濾高度重複的共線性特徵，以及把單位統一的 z 標準化。但魔鬼藏在細節裡：如果先把全部資料混在一起做這四步，就已經把測試集的資訊偷偷洩漏給模型了。看這張管線圖：每一次切分出訓練折和測試折後，中位數補值要填哪個數字、哪些特徵變異太小要刪掉、哪兩項特徵相關超過零點九五要過濾、以及 z 標準化的平均與標準差，通通只能從訓練折裡面算出來，然後拿著這把尺去量測試折。連內層挑參數的五折交叉驗證，也要每一折重新算一次。在這篇論文的假設三裡，面對一百零八項單位各異的床墊特徵，作者把中位數補值、近零變異剔除、共線性過濾與 z 標準化全部包進交叉驗證管線中，每一折都只在訓練資料裡重新擬合。這種零洩漏設計，確保我們看到的每一分預測力都是紮紮實實的真功夫。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/024.html">24. 近零變異剔除</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/026.html">26. z 標準化</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/029.html">29. 零洩漏前處理</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/025.html">25. 共線性過濾</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/022.html">← 上一個：22. 日期位移診斷與精確配對</a><a class="button" href="../category-03.html">回到本類別</a><a class="button" href="../methods/024.html">下一個：24. 近零變異剔除 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

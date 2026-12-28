@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>62. 條件邏輯迴歸｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 62 項</p><h1>62. 條件邏輯迴歸</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>條件邏輯迴歸；受試者分層之條件邏輯迴歸；同病人條件邏輯迴歸；精確條件邏輯迴歸；條件邏輯</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設二：逐夜床墊指標與臨床事件；假設四：缺錄日嚴重度與提前預警</dd><dt>出現位置</dt><dd>第三章第五節，第 34、36 頁；表 4-7（第 59 頁）；圖 4-3（第 60 頁）；表 4-10（第 72 頁）；圖 4-6（第 73 頁）；第五章第二節，第 89 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>想看「同一個人」在呼吸較差的夜晚（或沒錄到床墊的日子），發生二元事件（如約束、必要時給藥）的機率有沒有升高，怎麼完全排除人跟人之間的先天差異？</dd>
+<dt>大概怎麼做</dt><dd>把每位病人各自設成一個獨立分層（stratum），模型只在「同一個病人的有事件日 vs 無事件日」之間比較，算出勝算比（OR）；所有不隨時間變動的個人特質（性別、體型、基因、慢性病史）都會自動被抵銷掉。</dd>
+<dt>為什麼用它</dt><dd>這是追蹤二元臨床事件最乾淨的「自己跟自己比」模型，同時避免重複測量違背獨立性假設。</dd>
+<dt>方法清單中的白話說明</dt><dd>只拿同一位病人的不同日子互相比較，看某晚指標較高時，臨床事件是否比較常發生。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>只拿同一位同學自己的日子比較：他遲到的那天和沒遲到的那天，前一晚睡眠有什麼不同。</p></article><article class="card analogy"><h3>比喻 2</h3><p>同一位跑者在下雨天和晴天的比賽結果相比，不和其他跑者比，因此他固定的身高、習慣等因素不會造成差別。</p></article><article class="card analogy"><h3>比喻 3</h3><p>同一家店比較有辦活動和沒辦活動的日子，店的地點和規模固定不變，自然不會影響這種店內比較。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（受試者內逐夜 nFOPT OSA 相關指標 × 臨床事件）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（受試者內逐夜 nFOPT OSA 相關指標 × 臨床事件）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以個人內標準化之五階段完整事件指數 ×1.8、OSA 事件指數與 LOSO 預測 bAHI 為暴露，預測當日、次日及未來 1–3 日各類臨床事件</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>444 夜／23 人（共 87 項可估計檢定；暴力／自殺風險因個人內幾乎不變動，12 項不可估計）</dd>
+<dt>論文結果</dt><dd>僅 1 項通過 FDR：當日五階段完整事件指數 ×1.8 與任一必要時給藥 OR = 1.67（95% CI 1.22–2.29，p = .001，q = .043，68 件事件）；其餘如當日約束 OR = 1.92（p = .057）、未來 1–3 日預測 bAHI × 激躁 OR = 1.49（p = .018，q = .300）均未通過 FDR</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 58–60 頁</dd>
+<dt>相關表圖</dt><dd>表 4-7、圖 4-3</dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設四（第八階段：資訊性缺漏驗證——缺錄日 vs 有錄日及三時段拆解）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：資訊性缺漏驗證——缺錄日 vs 有錄日及三時段拆解）</dd>
+<dt>比較、描述或預測的對象</dt><dd>比較同一病人缺錄日與有錄日發生 7 項急性臨床事件之勝算比（粗 OR 與校正住院天數後 OR），並再拆成首次錄製前、中段缺錄與末次錄製後三時段</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>24 人（同時具缺錄與有錄日者；缺錄 352 天、有錄 443 天）；分時段 19–27 人</dd>
+<dt>論文結果</dt><dd>校正住院天數後 4 項通過 FDR：複合急性 OR = 3.41（95% CI 2.25–5.16，q &lt; .001）、約束／保護室 OR = 24.8（11.1–55.2，q &lt; .001）、激躁／暴力 OR = 2.63（1.34–5.16，q = .015）、緊急肌肉注射 OR = 2.01（1.16–3.46，q = .028）；幻聽／妄想（1.32）、CPZ 加量（1.47）、必要時給藥（0.84／0.85）無顯著。末次錄製後約束 OR 高達 63.5</dd>
+<dt>章節與論文印刷頁碼</dt><dd>中文摘要，第 III 頁；第三章第五節，第 36 頁；第四章第五節，第 69–72 頁</dd>
+<dt>相關表圖</dt><dd>表 4-10、圖 4-6　<a href="#image-fig-18">查看 表 4-10</a></dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設四（第八階段：單特徵受試者內提前 1–3 天預警，校正症狀與藥物）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：單特徵受試者內提前 1–3 天預警，校正症狀與藥物）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在受試者內循環平移篩出候選特徵後，以受試者分層條件邏輯迴歸估計每上升 1 個人內 SD 之校正 OR（校正當日症狀、必要時給藥、幻聽妄想、CPZ、排程鎮靜藥、苯二氮平類與住院天數）</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>各終點 6–14 人、187–349 夜（僅計同時有事件夜與無事件夜者）</dd>
+<dt>論文結果</dt><dd>振幅 CV 上升趨勢預測新發必要時給藥校正 OR = 1.95（95% CI 1.30–2.94，p = .001，校正 q = .040，唯一校正後通過族內 FDR）；相鄰振幅變異（1.69）、嘆息率（1.56）、呼吸速率趨勢預測新發幻聽／妄想（1.62）、靜止段水準預測惡化（0.62）、趨勢預測惡化 vs 好轉（0.47）、翻身後不規則比預測好轉（0.50）為校正後名義顯著</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 74–75 頁</dd>
+<dt>相關表圖</dt><dd>表 4-11　<a href="#image-fig-19">查看 表 4-11</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>條件邏輯迴歸有個重要特點：如果某位病人整個住院期間「從頭到尾都沒發生事件」（或每天都發生），他無法自己跟自己比，就會自動不計入該分析的人數（這就是為什麼表 4-11 某些終點只剩 6–14 人）。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-18"><figure><a href="../assets/images/a18.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a18.png" width="1301" height="528" alt="論文原圖表：表 4-10，論文第 72 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-10，論文第 72 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a18.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-19"><figure><a href="../assets/images/a19.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a19.png" width="1507" height="424" alt="論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a19.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="23"><h3>影片 23｜受試者分層條件邏輯迴歸與勝算比（OR）</h3><p>片長 1:36</p>
+<video controls playsinline preload="none" poster="../assets/posters/23.jpg" aria-label="受試者分層條件邏輯迴歸與勝算比（OR）">
+<source src="../media/videos/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/23_%E5%8F%97%E8%A9%A6%E8%80%85%E5%88%86%E5%B1%A4%E6%A2%9D%E4%BB%B6%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87%E5%8B%9D%E7%AE%97%E6%AF%94.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹這篇論文最亮眼的方法之一：受試者分層條件邏輯迴歸，以及它算出來的勝算比。假設我們想知道，在床墊沒有錄到資料的日子裡，病人發生激躁、約束、或緊急肌肉注射的風險是不是比較高？如果把不同病人混著比，很容易被個人原本病情輕重干擾。條件邏輯迴歸的高明之處，就是讓每位病人『自己跟自己比』。看這張圖解，每位病人的住院日都被框在自己的分層裡，模型只比對這位病人自己『有錄到的日子』跟『沒錄到的日子』，看看哪一邊比較常出現急性事件。這樣一來，性別、年齡、天生體質這些不會天天變的因素，全部自動消掉！模型最後算出的勝算比 OR，等於一代表沒差，等於二代表勝算是平時的兩倍。在這篇論文的假設四第八階段，作者用受試者分層條件邏輯迴歸，校正住院天數與藥物後發現：在同一個病人身上，床墊缺錄那天的複合急性嚴重勝算是三點四一倍，激躁是兩點六三倍，緊急肌肉注射是兩點零一倍，約束或保護室更高達二十四點八倍。這項漂亮的分析證實了資訊性缺漏——沒錄到訊號的日子，往往正是病人最不穩定的時刻。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/081.html">81. 勝算比</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/109.html">109. 資訊性缺漏與非隨機缺漏分析</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/061.html">← 上一個：61. 基線校正之變化分析</a><a class="button" href="../category-06.html">回到本類別</a><a class="button" href="../methods/063.html">下一個：63. 混合效果模型 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

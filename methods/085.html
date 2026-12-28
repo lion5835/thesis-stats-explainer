@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>85. 平均絕對誤差與基準預測｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 85 項</p><h1>85. 平均絕對誤差與基準預測</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>MAE；基準 MAE；以訓練集平均預測之基準 MAE</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：預測值和實際值平均差多少</dd><dt>出現位置</dt><dd>第四章第四節，表 4-8（第 63 頁）；圖 4-4（第 64 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>模型每次猜的數字，平均會跟真實數值差多少（例如差幾次／小時、差幾分鐘）？有沒有比「閉著眼睛全部猜平均」還準？</dd>
+<dt>大概怎麼做</dt><dd>把每一晚「|預測值 − 實測值|」全部加起來取平均就是 MAE；同時算出「什麼特徵都不用、一律猜訓練集平均」時的誤差當作基準 MAE，兩者並列對照。</dd>
+<dt>為什麼用它</dt><dd>MAE 用跟原指標完全一樣的單位（次／小時、分鐘、%），高中生和護理師一看就懂誤差有多大，不會被抽象的 R² 搞糊塗。</dd>
+<dt>方法清單中的白話說明</dt><dd>把每次預測誤差去掉正負號後取平均，並和「每次都猜訓練集平均值」比較。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>三次猜體重分別差 +1、−2、+3 公斤，不管方向，平均每次差 2 公斤。</p></article><article class="card analogy"><h3>比喻 2</h3><p>導航預測到達時間，每次實際早到或晚到幾分鐘都算誤差，取平均就是平均絕對誤差。</p></article><article class="card analogy"><h3>比喻 3</h3><p>一個預測方法每次都猜全班平均；新方法必須和這個簡單方法比較，才知道有沒有真的猜得比較準。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（25 項 Belun 指標之 LOSO Ridge MAE 與基準 MAE 對照）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（25 項 Belun 指標之 LOSO Ridge MAE 與基準 MAE 對照）</dd>
+<dt>比較、描述或預測的對象</dt><dd>並列每一項 Belun 指標之 LOSO MAE 與「以訓練集平均預測之基準 MAE」</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>4 項 FDR 顯著指標之 MAE（基準 MAE）：REM% 11.60（12.13）、bAHI 7.83（8.35）次／小時、REM 分鐘 42.96（47.18）分鐘、ODI4 7.58（7.97）；不可對應指標如 TST 83.82（81.98）反而差於直接猜平均</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第四節，第 63 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8　<a href="#image-fig-17">查看 表 4-8</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>看 bAHI 的 MAE = 7.83 次／小時（對照基準 8.35）：平均一晚會差到將近 8 次／小時，而正常與輕度 OSA 的門檻才 5 次／小時——這再次直白證明 nFOPT 只能排序初篩，不能定量。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-04"><figure><a href="../assets/images/a4.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a4.png" width="1598" height="727" alt="論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。"></a><figcaption>論文原圖表：圖 4-4，論文第 64 頁。原圖左上方兩個面板：實測值與交叉驗證外預測值。 <a href="../assets/images/a4.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="34"><h3>影片 34｜決定係數（R²）與平均絕對誤差（MAE）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/34.jpg" aria-label="決定係數（R²）與平均絕對誤差（MAE）">
+<source src="../media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹評估連續預測模型的兩把尺：決定係數 R 平方，以及平均絕對誤差 MAE。只看相關係數只能知道高低排序對不對，卻不知道預測的數字本身到底偏了多少。MAE 直接告訴你平均猜錯幾單位，而 R 平方則拿模型去跟『永遠無腦猜平均數』的笨方法比高下。看這張圖，每一個點到對角線的垂直距離就是猜錯的誤差，全部取絕對值再平均就是 MAE，單位跟原本的指標一模一樣，非常直覺。至於 R 平方，在嚴格的交叉驗證中是有可能出現負數的！只要 R 平方大於零，代表模型真的贏過『一律猜訓練集平均值』的基準；如果是負數，就表示還不如直接猜平均。在論文假設三的表四之八裡，作者同時列出了相關係數、R 平方、MAE 以及只猜平均的基準 MAE。像快速動眼期比例和呼吸中止指數，雖然排序相關顯著、MAE 也略優於基準，但 R 平方只有零點零八和零點零三。這讓我們非常清醒地看見：非接觸床墊能抓住趨勢與風險排序，但不能當作精準量測儀器直接取代醫療診斷。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/084.html">84. 決定係數</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/084.html">← 上一個：84. 決定係數</a><a class="button" href="../category-08.html">回到本類別</a><a class="button" href="../methods/086.html">下一個：86. 預測值與實測值的迴歸斜率 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

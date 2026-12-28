@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>40. Fisher 精確檢定｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-04.html">第 4 類：組間比較與相關分析</a> › 第 40 項</p><h1>40. Fisher 精確檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>Fisher 精確檢定</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一：比較兩組的性別、吸菸與用藥等類別資料</dd><dt>出現位置</dt><dd>第三章第五節，第 33 頁；第四章第一節，表 4-1（第 44 頁），第 44–45 頁</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>把人數少少的病人分成 2×2 四格（例如「有／無 OSA」×「男／女」），怎麼精確判斷兩邊比例有沒有差？</dd>
+<dt>大概怎麼做</dt><dd>固定四格的邊際總人數，直接把所有可能排列組合的精確機率加起來算 p 值，完全不需要大樣本近似。</dd>
+<dt>為什麼用它</dt><dd>傳統卡方檢定在格子裡人數少於 5（例如 OSA 組只有 1 人用 clozapine、2 人吸菸）時會失準，Fisher 精確檢定在小樣本下永遠正確。</dd>
+<dt>方法清單中的白話說明</dt><dd>比較兩組中某件事發生的比例，適合人數少的資料。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>兩個小組人數很少，記錄每組喜歡和不喜歡某部電影的人數，列出所有可能的分配方式，精確算出這種差異有多罕見。</p></article><article class="card analogy"><h3>比喻 2</h3><p>把固定數量的紅球和白球分給兩個人，列舉所有分法，計算目前這種分配或更極端分配的機率。</p></article><article class="card analogy"><h3>比喻 3</h3><p>兩個小班級比較誰有帶午餐，在各班人數和帶午餐總人數固定下，直接計算所有可能表格的機率。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 3 個）</h2><article class="card context" id="context-1"><h3>情境 1｜基本特性之類別變項組間比較</h3><dl>
+<dt>假設或研究問題</dt><dd>基本特性之類別變項組間比較</dd>
+<dt>比較、描述或預測的對象</dt><dd>比較 Belun OSA 組與非 OSA 組在性別（男性）、目前吸菸、使用苯二氮平類／Z 類與使用 clozapine 之比例差異</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>28 人（OSA 15 人 vs 非 OSA 13 人）</dd>
+<dt>論文結果</dt><dd>4 項皆無顯著差異：男性 p &gt; .99、目前吸菸 p &gt; .99、苯二氮平類／Z 類 p = .655、clozapine p = .311</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第一節，第 45 頁</dd>
+<dt>相關表圖</dt><dd>表 4-1　<a href="#image-fig-13">查看 表 4-1</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設一（nFOPT 五階段高風險組之性別危險因子比較）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設一（nFOPT 五階段高風險組之性別危險因子比較）</dd>
+<dt>比較、描述或預測的對象</dt><dd>比較 nFOPT 五階段完整事件指數高風險組與非高風險組之男性比例</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>27 人（高風險 14 人 vs 非高風險 13 人）</dd>
+<dt>論文結果</dt><dd>高風險組男性 10/14（71%）vs 非高風險組 5/13（38%），p = .128（未達顯著）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 33 頁；第四章第二節，第 51 頁</dd>
+<dt>相關表圖</dt><dd>表 4-4</dd>
+</dl></article><article class="card context" id="context-3"><h3>情境 3｜假設二（唯一符合原假設方向之訊號：非出院末錄後伴隨急性事件）</h3><p class="note"><strong>檢定名稱：</strong>論文這段文字沒有寫出使用哪一種檢定，因此不推定檢定名稱。 使用情境說明文件也將此比較列在 Fisher 精確檢定之下；請以未指明檢定名稱的方式理解。<a href="../methods/110.html#context-1">前往第 110 項</a>。</p><dl>
+<dt>假設或研究問題</dt><dd>假設二（唯一符合原假設方向之訊號：非出院末錄後伴隨急性事件）</dd>
+<dt>比較、描述或預測的對象</dt><dd>比較 nFOPT 預測 bAHI 最高之 3 人與其餘 21 人發生「非出院末錄後伴隨急性事件」之比例</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>24 人（最高 3 人 vs 其餘 21 人）</dd>
+<dt>論文結果</dt><dd>最高 3 人中 3/3 全部發生，其餘 21 人中為 3/21（p = .002，族內 q = .074；五階段指數同方向 p = .015）；因人數極少且結局依賴錄製終點，僅列為假說</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第三節，第 58 頁</dd>
+<dt>相關表圖</dt><dd>無獨立圖表</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>Fisher 精確檢定只看當下四格人數是不是極端，本身不能控制其他混雜變項（像年齡或藥物），且當某組只有 3 人時，只要改 1 個人的結果 p 值就會劇烈變動。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-13"><figure><a href="../assets/images/a13.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a13.png" width="1274" height="446" alt="論文原圖表：表 4-1，論文第 44 頁。原表節錄：表頭與前幾列。"></a><figcaption>論文原圖表：表 4-1，論文第 44 頁。原表節錄：表頭與前幾列。 <a href="../assets/images/a13.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="8"><h3>影片 08｜Fisher 精確檢定</h3><p>片長 1:23</p>
+<video controls playsinline preload="none" poster="../assets/posters/08.jpg" aria-label="Fisher 精確檢定">
+<source src="../media/videos/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/08_Fisher%E7%B2%BE%E7%A2%BA%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹 Fisher 精確檢定。當我們想看兩個分類之間有沒有關聯，例如有沒有抽菸和有沒有睡眠呼吸中止症，會把人數填進一個二乘二的表格。平常大樣本會用卡方檢定，但如果總人數只有二十幾人，某些格子甚至只有兩三個人，卡方近似就不準了，這時候就要請出 Fisher 精確檢定。Fisher 精確檢定的原理非常像高中數學的排列組合。它把表格最外面四個邊的總人數固定住，也就是男女各有幾人、有病沒病各有幾人都不變，然後用超幾何分布精確算出：如果性別跟生病完全無關，純粹隨機分配，剛好落成我們看到的這張表、甚至更極端的機率有多小。如果機率小於零點零五，就代表兩者可能真的有關聯。在這篇論文裡，作者比較睡眠呼吸中止症組與非呼吸中止症組在性別、吸菸以及各類藥物使用比例時，因為人數有限、格子裡的人數不多，全部採用 Fisher 精確檢定。這樣算出來的 p 值是數學上的精確機率，不會因為人數少而失準。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/039.html">← 上一個：39. Mann–Whitney U 檢定</a><a class="button" href="../category-04.html">回到本類別</a><a class="button" href="../methods/041.html">下一個：41. Spearman 等級相關 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

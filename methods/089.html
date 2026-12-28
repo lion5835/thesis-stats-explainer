@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>89. 受試者層級拔靴法｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-09.html">第 9 類：重抽樣與置換檢定</a> › 第 89 項</p><h1>89. 受試者層級拔靴法</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>bootstrap；受試者 bootstrap；受試者叢集 bootstrap</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設一至三：估計 ICC、相關差值與模型效能的信賴區間</dd><dt>出現位置</dt><dd>第三章第五節，第 34–35 頁；附圖 2-2（第 120 頁）；附圖 3-2（第 123 頁）；附圖 4-1（第 125 頁）；附表 4-3（第 128 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>每位病人有很多個夜晚（叢集資料），套用一般公式算信賴區間會因為忽略「同一人多晚不獨立」而過窄，怎麼辦？</dd>
+<dt>大概怎麼做</dt><dd>把「整位病人（連同他全部夜晚）」當作一包不可拆散的單位，有放回地隨機重抽 26 人（重複 2,000 次），每次重算 ρ、AUROC 或差值 Δρ，取這 2,000 次結果的 2.5% 到 97.5% 分位當作 95% 信賴區間。</dd>
+<dt>為什麼用它</dt><dd>完整尊重「夜晚鑲嵌在病人裡」的叢集結構（Field &amp; Welsh, 2007），確保信賴區間不會虛偽變窄。</dd>
+<dt>方法清單中的白話說明</dt><dd>以整位病人為單位，重複抽樣再重算。同一人的夜晚會一起被抽到。假設三與附圖 3-2 使用 2,000 次。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>把每位同學整學期的紀錄裝進一個信封，抽一個信封就拿走他的全部紀錄；抄下後放回，再抽下一次，同一個信封可能被抽到多次。</p></article><article class="card analogy"><h3>比喻 2</h3><p>從一箱家庭相簿中有放回地抽樣，每次抽到一個家庭，就使用這個家庭的所有照片，重複很多次看結果變化多大。</p></article><article class="card analogy"><h3>比喻 3</h3><p>把全班每個人的資料當作一張卡，抽卡、記錄、放回，抽滿相同人數後算一次平均；重複很多遍，就能看出平均數會變動多少。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設二（Belun 與三種 nFOPT 暴露之配對相關差值 Δ|ρ| 信賴區間）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設二（Belun 與三種 nFOPT 暴露之配對相關差值 Δ|ρ| 信賴區間）</dd>
+<dt>比較、描述或預測的對象</dt><dd>在 26 位共同受試者上以受試者層級 bootstrap 估計 nFOPT 與 Belun 暴露對 40 項結局之 Δρ 與 Δ|ρ| 的 95% CI</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>26 位共同受試者</dd>
+<dt>論文結果</dt><dd>OSA 事件指數對收案時 Marder 激動 Δ|ρ| = −.35（95% CI −.59 至 −.01），其餘均未顯著增強</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 34 頁；第四章第三節，第 55 頁；附錄三，第 123 頁</dd>
+<dt>相關表圖</dt><dd>表 3-3、附圖 3-2　<a href="#image-fig-09">查看 附圖 3-2</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設三（25 項 Belun 指標 LOSO ρ、二元 AUROC 與五階段消融 Δρ 之 95% CI）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（25 項 Belun 指標 LOSO ρ、二元 AUROC 與五階段消融 Δρ 之 95% CI）</dd>
+<dt>比較、描述或預測的對象</dt><dd>以 2,000 次受試者叢集 bootstrap 估計表 4-8 所有指標之 LOSO ρ、bAHI ≥ 5／≥ 15 之 AUROC 及附表 4-3 消融配對差值 Δρ 的 95% CI</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 位受試者為抽樣單位）</dd>
+<dt>論文結果</dt><dd>例如 REM% ρ = .44（.19–.64）、bAHI ρ = .35（.01–.65）、bAHI ≥ 15 AUROC = .72（.46–.92）；bAHI 消融 Δρ(c − a) = +.06（−.09 至 +.22，跨過 0）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 63、65 頁；附錄四，第 128 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8、附表 4-3　<a href="#image-fig-17">查看 表 4-8</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>以「人」為單位重抽（叢集 bootstrap）比以「夜」為單位重抽嚴格得多：如果錯用「夜」來重抽，CI 會窄很多而製造假顯著。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-07"><figure><a href="../assets/images/a7.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a7.png" width="1259" height="907" alt="論文原圖表：附圖 2-2，論文第 120 頁。原圖左上方 A：2×2 表、敏感度、特異度與 Cohen&#x27;s κ。"></a><figcaption>論文原圖表：附圖 2-2，論文第 120 頁。原圖左上方 A：2×2 表、敏感度、特異度與 Cohen&#x27;s κ。 <a href="../assets/images/a7.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-09"><figure><a href="../assets/images/a9.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a9.png" width="1885" height="982" alt="論文原圖表：附圖 3-2，論文第 123 頁。原圖節錄：左側為結局名稱，右側為相關強度差值與信賴區間；下方接上原圖橫軸與圖例。"></a><figcaption>論文原圖表：附圖 3-2，論文第 123 頁。原圖節錄：左側為結局名稱，右側為相關強度差值與信賴區間；下方接上原圖橫軸與圖例。 <a href="../assets/images/a9.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="6"><h3>影片 06｜受試者叢集拔靴法（Bootstrap）</h3><p>片長 1:29</p>
+<video controls playsinline preload="none" poster="../assets/posters/06.jpg" aria-label="受試者叢集拔靴法（Bootstrap）">
+<source src="../media/videos/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/06_%E5%8F%97%E8%A9%A6%E8%80%85%E5%8F%A2%E9%9B%86%E6%8B%94%E9%9D%B4%E6%B3%95_Bootstrap.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者叢集拔靴法，英文叫 Bootstrap。有些統計指標很複雜，例如機器學習模型預測準不準，或是兩個相關係數相減的差距，沒有簡單的課本公式可以算九十五趴信賴區間。拔靴法的巧思是：用電腦把原本的資料抽後放回，重複抽樣兩千次，每次都重算一次指標，看這兩千個結果落在哪個範圍。這裡有一個非常關鍵的細節：為什麼叫受試者『叢集』拔靴法？因為同一位病人睡了很多晚，這幾晚彼此很像、不是各自獨立的。如果把夜晚拆散亂抽，電腦會誤以為我們有超多獨立樣本，把信賴區間估得太窄。所以必須以『病人』為一整塊單位去抽後放回，抽到這位病人就把他的所有夜晚一起帶進來，重複兩千次，再取前後兩點五趴當作九十五趴信賴區間。在這篇論文的假設二與假設三中，作者都採用以受試者為單位的兩千次拔靴法，來估計模型預測表現、相關係數差值以及特徵消融增量的九十五趴信賴區間。這樣做既不需要強加常態分布假設，也不會因為同一位病人有很多晚而過度樂觀。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/019.html">19. 一般 95% 信賴區間與區間半寬</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/088.html">← 上一個：88. AUROC 增量</a><a class="button" href="../category-09.html">回到本類別</a><a class="button" href="../methods/090.html">下一個：90. 完整管線置換檢定 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

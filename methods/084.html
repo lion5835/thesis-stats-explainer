@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>84. 決定係數｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-08.html">第 8 類：預測效能與效果量</a> › 第 84 項</p><h1>84. 決定係數</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>R²；交叉驗證外 R²；可解釋變異量</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：預測值能解釋實際指標多少變化</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；第四章第四節，第 61、67 頁；表 4-8（第 63 頁）；附圖 4-1（第 125 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>預測模型不只排得出高低，那它猜出來的數值本身，到底能解釋實測數值總變異的百分之幾？</dd>
+<dt>大概怎麼做</dt><dd>把模型預測誤差的平方和，拿來跟「最笨的基準：全部猜訓練集平均值」的誤差平方和比較。R² = 1 代表完美猜中，R² = 0 代表跟猜平均一樣，交叉驗證外 R² 甚至可以是負數（代表猜得比直接猜平均還差）。</dd>
+<dt>為什麼用它</dt><dd>專門用來戳破「ρ 顯著就以為能替代原儀器」的錯覺：唯有 R² 夠高，預測數值才能直接拿來做定量診斷。</dd>
+<dt>方法清單中的白話說明</dt><dd>看模型預測的數值比直接用平均值好多少。R² 很低或小於 0，表示即使排序有些對應，數值預測仍不準。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>大家都猜平均分數時誤差很大；如果一個模型猜得完全正確，R² 是 1。</p></article><article class="card analogy"><h3>比喻 2</h3><p>預測明天氣溫，若模型和「每天都猜平均值」一樣準，R² 是 0；若比猜平均值更差，R² 會是負數。</p></article><article class="card analogy"><h3>比喻 3</h3><p>用一條規則預測每月電費，把它的平方誤差和一律猜平均值的平方誤差相比，看減少了多少誤差。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（25 項 Belun 指標之 LOSO-CV／LOOCV 定量解釋力與四模型、消融比較）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（25 項 Belun 指標之 LOSO-CV／LOOCV 定量解釋力與四模型、消融比較）</dd>
+<dt>比較、描述或預測的對象</dt><dd>計算 108 項特徵（及 4 種模型、五階段消融）預測 25 項 Belun 指標之交叉驗證外 R²</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>LOSO Ridge 下 4 項 FDR 顯著指標之 R² 僅為：REM 分鐘 .11、REM% .08、ODI4 .07、bAHI .03；其餘多數指標為 0 或負值（如 TST −.06、TIB −.12、NREM −.14）；LOOCV 下因身份洩漏 R² 升至 .28–.35</dd>
+<dt>章節與論文印刷頁碼</dt><dd>中文摘要，第 III 頁；第三章第五節，第 35 頁；第四章第四節，第 61–63、67 頁；附錄四，第 126、128 頁</dd>
+<dt>相關表圖</dt><dd>表 4-8、附表 4-1、附表 4-3　<a href="#image-fig-17">查看 表 4-8</a></dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜假設四（第七階段：振幅變異拆解之解釋比例 R²）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第七階段：振幅變異拆解之解釋比例 R²）</dd>
+<dt>比較、描述或預測的對象</dt><dd>計算單夜內姿勢段切換所能解釋之 log 振幅變異比例 R²</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>502 個有效 nFOPT 夜</dd>
+<dt>論文結果</dt><dd>中位解釋比例 R² 達 73%（IQR 58–85%）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第四章第五節，第 69 頁；附錄五，第 129 頁</dd>
+<dt>相關表圖</dt><dd>附圖 5-1　<a href="#image-fig-10">查看 附圖 5-1</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>bAHI 的 LOSO R² 只有 0.03（3%），這句話一定要跟實習生講透：它代表床墊的排序確實優於亂猜（ρ = .35，q = .031），但數值誤差仍然很大，絕對不能說「床墊量出來的 bAHI 可以直接取代倍靈指環」。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-10"><figure><a href="../assets/images/a10.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a10.png" width="2348" height="608" alt="論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。"></a><figcaption>論文原圖表：附圖 5-1，論文第 129 頁。原圖下半部：振幅變異拆解的分布。 <a href="../assets/images/a10.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="34"><h3>影片 34｜決定係數（R²）與平均絕對誤差（MAE）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/34.jpg" aria-label="決定係數（R²）與平均絕對誤差（MAE）">
+<source src="../media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/34_%E6%B1%BA%E5%AE%9A%E4%BF%82%E6%95%B8R2%E8%88%87%E5%B9%B3%E5%9D%87%E7%B5%95%E5%B0%8D%E8%AA%A4%E5%B7%AEMAE.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹評估連續預測模型的兩把尺：決定係數 R 平方，以及平均絕對誤差 MAE。只看相關係數只能知道高低排序對不對，卻不知道預測的數字本身到底偏了多少。MAE 直接告訴你平均猜錯幾單位，而 R 平方則拿模型去跟『永遠無腦猜平均數』的笨方法比高下。看這張圖，每一個點到對角線的垂直距離就是猜錯的誤差，全部取絕對值再平均就是 MAE，單位跟原本的指標一模一樣，非常直覺。至於 R 平方，在嚴格的交叉驗證中是有可能出現負數的！只要 R 平方大於零，代表模型真的贏過『一律猜訓練集平均值』的基準；如果是負數，就表示還不如直接猜平均。在論文假設三的表四之八裡，作者同時列出了相關係數、R 平方、MAE 以及只猜平均的基準 MAE。像快速動眼期比例和呼吸中止指數，雖然排序相關顯著、MAE 也略優於基準，但 R 平方只有零點零八和零點零三。這讓我們非常清醒地看見：非接觸床墊能抓住趨勢與風險排序，但不能當作精準量測儀器直接取代醫療診斷。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/085.html">85. 平均絕對誤差與基準預測</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/083.html">← 上一個：83. 標準化差異</a><a class="button" href="../category-08.html">回到本類別</a><a class="button" href="../methods/085.html">下一個：85. 平均絕對誤差與基準預測 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

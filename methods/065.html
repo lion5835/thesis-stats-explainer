@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>65. 斜率對斜率與時間趨勢分析｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-06.html">第 6 類：迴歸與重複測量模型</a> › 第 65 項</p><h1>65. 斜率對斜率與時間趨勢分析</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>斜率對斜率；受試者內加時間趨勢；每小時斜率</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四第二階段：床墊訊號隨時間的變化，是否對應症狀隨時間的變化</dd><dt>出現位置</dt><dd>附錄一，第 110 頁；附錄五，附表 5-2（第 136 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>病人住院期間症狀本來就會隨時間慢慢改善，呼吸特徵也可能隨時間變化，怎麼確認兩者不是「剛好都隨住院天數一起變」的假相關？</dd>
+<dt>大概怎麼做</dt><dd>「斜率對斜率」是先幫每位病人算出住院期間 nFOPT 特徵隨時間變化的斜率，以及症狀分數隨時間變化的斜率，再看這兩個斜率有沒有相關；「受試者內加時間趨勢」則是直接在模型裡放進時間（住院天數）當控制項。</dd>
+<dt>為什麼用它</dt><dd>排除「住院久了大家都變好」這個共同時間趨勢造成的假關聯。</dd>
+<dt>方法清單中的白話說明</dt><dd>斜率表示隨時間上升或下降的速度。模型中加入時間趨勢，是為了考慮住院越久本身可能帶來的變化。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>先算每位同學每週讀書時間增加多少、成績增加多少，再看讀書時間增加較快的人，成績是否也增加較快。</p></article><article class="card analogy"><h3>比喻 2</h3><p>每位跑者都有自己的速度變化曲線，先算出各自的進步速度，再比較進步速度和訓練量變化速度。</p></article><article class="card analogy"><h3>比喻 3</h3><p>兩家店的營業額都隨月份自然成長，分析廣告效果時把時間因素放進去，避免把時間帶來的成長當成廣告效果。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 2 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第二階段：斜率對斜率與受試者內加時間趨勢）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第二階段：斜率對斜率與受試者內加時間趨勢）</dd>
+<dt>比較、描述或預測的對象</dt><dd>檢驗每位病人住院期間 nFOPT 呼吸特徵時間斜率與 PANSS 症狀時間斜率之關聯，並於受試者內模型加入時間趨勢控制</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>21 位具足夠多時點之受試者（64 項檢定）</dd>
+<dt>論文結果</dt><dd>斜率對斜率與受試者內加時間趨勢均未通過 FDR（最小 q = .987／.985）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>附錄五，第 136 頁</dd>
+<dt>相關表圖</dt><dd>附表 5-2</dd>
+</dl></article><article class="card context" id="context-2"><h3>情境 2｜舊版特徵淘汰清單（每小時斜率）</h3><dl>
+<dt>假設或研究問題</dt><dd>舊版特徵淘汰清單（每小時斜率）</dd>
+<dt>比較、描述或預測的對象</dt><dd>舊版時域數峰呼吸速率之「每小時斜率」因受次峰雙計污染，列入 10 項淘汰舊特徵</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>444 夜／26 人品管</dd>
+<dt>論文結果</dt><dd>已全面排除，不納入最終 108 項特徵</dd>
+<dt>章節與論文印刷頁碼</dt><dd>附錄一，第 111 頁</dd>
+<dt>相關表圖</dt><dd>表 3-2</dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>在縱貫追蹤研究裡，兩個都隨時間單調上升或下降的指標（例如住院第 1 天到第 30 天）就算毫無關係也很容易算出高相關，加入時間趨勢或做斜率對斜率就是防止這種「共同時間假象」。</p></div></section><section id="figures"><h2>相關圖表</h2><p>圖文清單沒有收錄這個方法直接引用的圖表。<a href="../category-06.html#category-figures">查看「迴歸與重複測量模型」類別的示意圖表</a></p></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="20"><h3>影片 20｜斜率對斜率分析（Slope-on-Slope）</h3><p>片長 1:18</p>
+<video controls playsinline preload="none" poster="../assets/posters/20.jpg" aria-label="斜率對斜率分析（Slope-on-Slope）">
+<source src="../media/videos/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/20_%E6%96%9C%E7%8E%87%E5%B0%8D%E6%96%9C%E7%8E%87%E5%88%86%E6%9E%90.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹斜率對斜率分析。每位病人住院的時間長短不同，有人測了三次量表、有人測了六次。如果我們想知道：呼吸指標隨時間越變越平穩的病人，他的精神症狀是不是也同步改善得比較快？這時候就可以先幫每位病人算出自己的時間變化斜率，再把兩種斜率放在一起比。看這張兩步驟圖解：左邊先針對每一位病人，各自畫出他的呼吸特徵隨住院天數變化的斜率，以及症狀分數隨時間變化的斜率；右邊再把這二十一位病人每人變成一個點，橫軸是生理斜率、縱軸是症狀斜率，看這些點有沒有排成同向或反向的趨勢。在這篇論文假設四的第二階段，作者對二十一位病人執行了六十四項斜率對斜率檢定，檢驗呼吸特徵隨時間的變化斜率是否和精神症狀變化斜率同步。結果校正多重比較後沒有任何一項達顯著，反而幫忙揭露出早期看到的邊緣相關其實是監測首夜效應造成的。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/064.html">← 上一個：64. 線性模型與異質變異穩健標準誤</a><a class="button" href="../category-06.html">回到本類別</a><a class="button" href="../methods/066.html">下一個：66. 個人內固定效應校正 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

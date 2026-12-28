@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>75. 臨床基線模型與多特徵模型｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-07.html">第 7 類：預測模型與交叉驗證</a> › 第 75 項</p><h1>75. 臨床基線模型與多特徵模型</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>臨床基線模型；臨床＋nFOPT 模型；多特徵模型；單特徵</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：加入床墊訊號後，是否比只用臨床資料更能預測後續事件</dd><dt>出現位置</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 76 頁；表 4-12（第 77 頁）；圖 4-8（第 78 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>護理師原本就有當天的臨床紀錄與用藥資訊，加上 nFOPT 床墊之後，預測未來 1–3 天惡化到底有沒有「比原本的臨床資訊更厲害」？</dd>
+<dt>大概怎麼做</dt><dd>先只用現有的臨床資訊建一個「臨床基線模型」（對照組），再把 nFOPT 多特徵加進去建「臨床＋nFOPT 模型」（實驗組），算出兩者 AUROC 的差值（ΔAUROC），同時跟「單特徵」條件邏輯迴歸互相印證。</dd>
+<dt>為什麼用它</dt><dd>一個新儀器就算單獨預測力看起來不錯，如果它猜到的全都是護理師早就知道的資訊，那臨床就沒有多花錢裝感測墊的必要；只有「增量價值」顯著才有臨床意義。</dd>
+<dt>方法清單中的白話說明</dt><dd>先用既有臨床資料做一個模型，再加入床墊特徵，比較兩者的表現。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>先只用過去的成績預測下次考試，再加上睡眠和出席資料，看新加入的資料是否讓預測更好。</p></article><article class="card analogy"><h3>比喻 2</h3><p>先只看天空顏色預測下雨，再加上濕度和風向，比較加入前後的預測能力。</p></article><article class="card analogy"><h3>比喻 3</h3><p>先用地點估計房價，再加上坪數和屋齡，檢查多加的資訊有沒有帶來額外幫助。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第八階段：提前 1–3 天預警之單特徵 vs 多特徵與臨床基線對照）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：提前 1–3 天預警之單特徵 vs 多特徵與臨床基線對照）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對 7 項（及圖 4-8 註記共 9 項）未來 1–3 天終點，並列「最佳 nFOPT 模型」、「臨床基線模型」與「臨床＋nFOPT 模型」之合併與病患內 AUROC 及增量 ΔAUROC</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>可錄得夜晚（表 4-12 各終點 6–22 人）</dd>
+<dt>論文結果</dt><dd>新發激躁／約束／緊急肌肉注射：臨床基線合併 .467／病患內 .586，加入 nFOPT 後 ΔAUROC = +.100（q = .048）／病患內 +.053（q = .048），為唯一通過 FDR 之增量；惡化 vs 穩定病患內增量 +.225（p = .032，q = .13，名義顯著）；非出院連續缺錄增量 −.066（無預警力）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 36 頁；第四章第五節，第 76–79 頁</dd>
+<dt>相關表圖</dt><dd>表 4-12、圖 4-8　<a href="#image-fig-20">查看 表 4-12</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>臨床基線模型在本研究裡有時出現合併 AUROC &lt; .5（例如新發幻聽／妄想僅 .234），那是因為不同病人事件基準率差很大造成的 LOSO 負偏誤，所以比較增量時一定要同時看「病患內 AUROC」與置換檢定 p 值。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-20"><figure><a href="../assets/images/a20.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a20.png" width="1546" height="405" alt="論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-12，論文第 77 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a20.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="31"><h3>影片 31｜邏輯迴歸與 L2 正則化邏輯迴歸</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/31.jpg" aria-label="邏輯迴歸與 L2 正則化邏輯迴歸">
+<source src="../media/videos/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/31_%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8%E8%88%87L2%E6%AD%A3%E5%89%87%E5%8C%96%E9%82%8F%E8%BC%AF%E8%BF%B4%E6%AD%B8.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹邏輯迴歸，以及 L2 正則化邏輯迴歸。當我們想預測的結果是『有或沒有』的是非題，例如這位病人有沒有達到睡眠呼吸中止門檻，或是未來一到三天會不會出現新發激躁或約束，就不能用一般直線迴歸，因為直線會超出零跟一。邏輯迴歸用一條 S 型曲線，把特徵總分漂亮地壓成百分之零到一百的風險機率。看這張 S 型曲線圖：橫軸是各項特徵乘上權重後的總分，分數越往右，縱軸的發生機率就平滑地逼近百分之百；分數越往左，機率就平滑地逼近零。當同時放進好幾個臨床與床墊特徵時，再替權重加上 L2 正則化煞車，就不怕某個特徵權重暴衝，讓這條風險曲線在面對新病人時一樣穩定可靠。在這篇論文裡，L2 正則化邏輯迴歸扮演了非常關鍵的角色。在假設四的第八階段，作者用它來比較『只用臨床基線』跟『臨床加上床墊個人化偏離』兩種模型，結果發現在留一受試者驗證下，對未來一到三天新發激躁、約束或緊急肌肉注射的預警能力明顯提升了零點一零零，通過了多重比較校正。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/074.html">74. 邏輯迴歸與 L2 正則化邏輯迴歸</a> <span class="badge used">本研究使用</span></li></ul></details><p>這支影片同時說明多個相關內容，本方法是其中一部分。</p><article class="card video player" data-video="35"><h3>影片 35｜AUROC：合併、病患內與增量（ΔAUROC）</h3><p>片長 1:28</p>
+<video controls playsinline preload="none" poster="../assets/posters/35.jpg" aria-label="AUROC：合併、病患內與增量（ΔAUROC）">
+<source src="../media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/35_AUROC_%E5%90%88%E4%BD%B5%E8%88%87%E7%97%85%E6%82%A3%E5%85%A7%E5%8F%8A%E5%A2%9E%E9%87%8F.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹醫學和機器學習最常見的分類成績單：AUROC，也就是受試者工作特徵曲線下面積，以及它在這篇論文中的進階變形：病患內 AUROC 和增量 ΔAUROC。AUROC 的白話意思超級好懂：隨機抽一個有事的夜晚和一個沒事的夜晚，模型有多大機率給有事的那晚打比較高的風險分數？零點五等於丟硬幣亂猜，一點零就是完美分開。看這張圖，橫軸是偽陽性率，縱軸是真陽性率，中間的虛線就是零點五的丟硬幣水準。曲線越往左上角拱起，下面的面積 AUROC 就越大。如果原本只靠臨床資料畫出灰線，加入床墊特徵後變成更高的藍線，兩條線中間多出來的面積就是 ΔAUROC，專門衡量『多加了床墊到底有沒有額外幫助』。在這篇論文的假設三與假設四裡，AUROC、病患內 AUROC 與 ΔAUROC 三管齊下。最亮眼的探索性發現是在提前一到三天預警分析中，把非接觸床墊的個人化基線偏離加到臨床基線模型後，對新發激躁、約束或緊急肌肉注射的合併 ΔAUROC 提升了正零點一零零，客觀量化了床墊帶來的額外預警價值。</p></details>
+</article><details><summary>同一支影片對應的其他方法</summary><ul class="methodlist"><li><a href="../methods/087.html">87. 受試者工作特徵曲線下面積</a> <span class="badge used">本研究使用</span></li><li><a href="../methods/088.html">88. AUROC 增量</a> <span class="badge used">本研究使用</span></li></ul></details></section><div class="pager"><a class="button" href="../methods/074.html">← 上一個：74. 邏輯迴歸與 L2 正則化邏輯迴歸</a><a class="button" href="../category-07.html">回到本類別</a><a class="button" href="../methods/076.html">下一個：76. 多模態融合 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

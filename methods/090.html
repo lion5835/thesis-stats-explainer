@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>90. 完整管線置換檢定｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-09.html">第 9 類：重抽樣與置換檢定</a> › 第 90 項</p><h1>90. 完整管線置換檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>置換檢定；完整管線之 1,000 次置換檢定；完整管線置換；完整流程置換檢定；置換 p</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設三：檢查模型預測是否只是偶然</dd><dt>出現位置</dt><dd>第三章第五節，第 35 頁；表 3-3（第 38 頁）；表 4-8（第 63 頁）；圖 4-5（第 66 頁）；附圖 4-1（第 125 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>經過補值、過濾、標準化、內層調參和 26 折 LOSO 之後才算出來的 ρ = .35，到底是真的有預測力，還是這套複雜流程純靠亂猜也能跑出來的？</dd>
+<dt>大概怎麼做</dt><dd>把答案（Belun 指標）隨機打亂 1,000 次，而且每一次打亂後，都把「整個前處理＋內層調參＋外層 26 折交叉驗證」從頭完整重跑一遍！看這 1,000 次純亂猜裡有幾次能跑出比真實資料更高的 ρ，那個比例就是置換 p 值。</dd>
+<dt>為什麼用它</dt><dd>如果只在最後一步打亂預測值，沒有重跑前處理與模型訓練，仍可能低估假陽性；完整管線置換檢定是最鐵面無私的顯著性裁判。</dd>
+<dt>方法清單中的白話說明</dt><dd>把資料的對應關係打亂，每次都重新跑完整的分析流程，共 1,000 次，再看原本的結果是否明顯比較好。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>把考卷答案全部打亂，再讓整個讀書和考試流程從頭做一次；重複很多次，看亂配的答案能得到多好的成績。</p></article><article class="card analogy"><h3>比喻 2</h3><p>把每位球員和隨機配對的成績放在一起，重新訓練並測試模型，檢查真正的配對是否比隨機配對更好。</p></article><article class="card analogy"><h3>比喻 3</h3><p>洗牌後重新跑完整套分析，連前面的資料整理和參數選擇也重做，才能公平比較真實結果和偶然結果。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設三（25 項 Belun 指標之 LOSO-CV／LOOCV、四模型比較與五階段消融顯著性檢定）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設三（25 項 Belun 指標之 LOSO-CV／LOOCV、四模型比較與五階段消融顯著性檢定）</dd>
+<dt>比較、描述或預測的對象</dt><dd>執行 1,000 次完整管線置換檢定，計算每項指標之置換 p 值，再送入 25 項結局之 BH-FDR 校正</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>64 個主要配對夜（26 人）</dd>
+<dt>論文結果</dt><dd>LOSO Ridge 下 4 項通過 FDR：REM% 置換 p &lt; .001（q = .025）、bAHI p = .003（q = .031）、REM 分鐘 p = .004（q = .031）、ODI4 p = .005（q = .031）；覺醒次數 p = .015、覺醒指數 p = .033 名義顯著；血氧、睡眠時間與脈率均不顯著（p = .086–.950）</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 35、38 頁；第三章第七節，第 41 頁；第四章第四節，第 63 頁；附錄四，第 126、128 頁</dd>
+<dt>相關表圖</dt><dd>表 3-3、表 4-8、附表 4-1、附表 4-3　<a href="#image-fig-17">查看 表 4-8</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>1,000 次置換代表最小可報告的置換 p 值是 &lt; .001；它非常可靠，但只檢定「有沒有比隨機亂猜好」，不告訴你數值誤差夠不夠小（數值誤差要看 R² 與 MAE）。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-17"><figure><a href="../assets/images/a17.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a17.png" width="1203" height="337" alt="論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-8，論文第 63 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a17.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-05"><figure><a href="../assets/images/a5.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a5.png" width="1200" height="692" alt="論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。"></a><figcaption>論文原圖表：圖 4-5，論文第 66 頁。原圖左上方：Ridge 留一受試者交叉驗證的特徵消融比較。 <a href="../assets/images/a5.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="36"><h3>影片 36｜完整管線置換檢定（1,000 次）</h3><p>片長 1:34</p>
+<video controls playsinline preload="none" poster="../assets/posters/36.jpg" aria-label="完整管線置換檢定（1,000 次）">
+<source src="../media/videos/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/36_%E5%AE%8C%E6%95%B4%E7%AE%A1%E7%B7%9A%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹完整管線置換檢定。當我們跑完一套包含資料前處理、自動挑參數、留一受試者交叉驗證的機器學習模型，得到一個相關係數零點三五時，怎麼知道這不是碰巧猜中？完整管線置換檢定的做法超級硬派：把答案隨機洗牌一千次，每一次都逼整套管線從頭到尾重新跑完，看看在『完全沒有關聯』的平行宇宙裡，模型靠運氣能拿幾分。看這張圖，灰色山丘是把答案洗牌一千次後，整套機器學習管線靠運氣跑出來的分數分布，大部分都集中在零附近。紅色垂直線是我們在真實資料上跑出來的成績。如果這條紅線遠遠突出在灰色山丘的右側，一千次裡只有兩三次能靠運氣超過它，那麼置換 p 值就是大約零點零零三，證實模型真的抓到真實訊號。在這篇論文的假設三裡，作者對二十五項倍靈指環指標全都跑滿了一千次完整管線置換檢定。結果快速動眼期比例、呼吸中止指數等四項指標都跑出極低的置換 p 值，並順利通過多重比較校正。雖然算力花費很大，但這樣算出的顯著性完全經得起最嚴格的檢驗。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/089.html">← 上一個：89. 受試者層級拔靴法</a><a class="button" href="../category-09.html">回到本類別</a><a class="button" href="../methods/091.html">下一個：91. 受試者內循環平移置換檢定 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>

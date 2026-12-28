@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>91. 受試者內循環平移置換檢定｜汪恩寧碩士論文統計方法</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#content">跳到主要內容</a>
+<header><div class="header-in"><div class="brand"><a href="../index.html">汪恩寧碩士論文｜統計方法互動說明</a>
+<div class="fonts" aria-label="調整字體大小"><button type="button" data-font="down" aria-label="縮小字體">字小一點</button><button type="button" data-font="reset">標準字體</button><button type="button" data-font="up" aria-label="放大字體">字大一點</button></div></div></div>
+<nav class="mainnav" aria-label="主要導覽"><a href="../index.html">首頁</a><a href="../methods.html" aria-current="page">方法總覽</a><a href="../categories.html">依類別瀏覽</a><a href="../contexts.html">全部使用情境</a><a href="../videos.html">影片</a><a href="../unused.html">論文提到但未採用的方法</a><a href="../figures.html">圖表</a></nav></header>
+<main id="content"><p class="crumb"><a href="../index.html">首頁</a> › <a href="../category-09.html">第 9 類：重抽樣與置換檢定</a> › 第 91 項</p><h1>91. 受試者內循環平移置換檢定</h1><p><span class="badge used">本研究使用</span></p><ul class="toc" aria-label="本頁內容"><li><a href="#principle">原理</a></li><li><a href="#analogies">3 個生活比喻</a></li><li><a href="#contexts">所有使用情境</a></li><li><a href="#figures">相關圖表</a></li><li><a href="#video">解說影片</a></li></ul><section class="card"><h2>論文原詞</h2><p>受試者內循環平移置換檢定；循環平移置換；病患內排序循環平移；循環平移</p><dl><dt>用在哪裡（方法清單摘要）</dt><dd>假設四：單特徵提前預警是否只是偶然</dd><dt>出現位置</dt><dd>第三章第五節，第 36 頁；表 3-3（第 38 頁）；表 4-11（第 75 頁）；圖 4-7（第 76 頁）</dd></dl></section><section id="principle"><h2>原理：用簡單的話理解</h2><div class="card"><dl>
+<dt>它在回答什麼問題</dt><dd>每位病人連續好幾十天的住院紀錄都有「時間自相關」（今天激躁、明天通常也激躁），如果把每天完全打散亂洗，會破壞時間連續性讓 p 值太寬鬆，怎麼辦？</dd>
+<dt>大概怎麼做</dt><dd>把每位病人的時間序列想像成一條頭尾相接的環狀帶子，隨機選一個起點整條「循環平移」幾格（相對順序和連續幾天發作的塊狀結構完全保留，但今晚床墊跟原本的未來 1–3 天已經錯開），重複 1,000 次來算置換 p 值。</dd>
+<dt>為什麼用它</dt><dd>在時間序列預警研究裡，普通隨機洗牌會低估假陽性；循環平移既打斷「床墊與症狀的真實對應」，又完整保留病人原本的病程連續性，是最嚴謹的時間序列置換法。</dd>
+<dt>方法清單中的白話說明</dt><dd>在同一位病人內，把時間序列循環移動，保留個人資料的大致連續性，共做 1,000 次。</dd>
+</dl></div></section><section id="analogies"><h2>3 個日常生活比喻</h2><p>以下比喻是為了幫助理解而另外舉的例子，不是論文中的研究資料。</p><div class="grid3"><article class="card analogy"><h3>比喻 1</h3><p>把一週的日記排成圓圈，整體往後轉兩天，日記原本的先後順序不變，但和另一份天氣紀錄的對應日期改變了。</p></article><article class="card analogy"><h3>比喻 2</h3><p>手錶上的刻度不動，把另一圈可轉動的標記整圈旋轉，相鄰標記仍相鄰，只是對到的時間不同。</p></article><article class="card analogy"><h3>比喻 3</h3><p>把一串連續的歌曲循環移動幾首，原本連在一起的歌曲仍在一起，但和影片畫面的配對被打亂。</p></article></div></section><section id="contexts"><h2>論文裡所有使用情境（共 1 個）</h2><article class="card context" id="context-1"><h3>情境 1｜假設四（第八階段：24 項 nFOPT 單特徵提前 1–3 天預警之顯著性檢定）</h3><dl>
+<dt>假設或研究問題</dt><dd>假設四（第八階段：24 項 nFOPT 單特徵提前 1–3 天預警之顯著性檢定）</dd>
+<dt>比較、描述或預測的對象</dt><dd>對每個終點之單特徵水準與滑動趨勢執行 1,000 次受試者內循環平移置換檢定，並進行族內 BH-FDR 校正</dd>
+<dt>對象與樣本（幾人、幾夜）</dt><dd>可錄得夜晚（表 4-11 各終點 6–14 人、187–349 夜）</dd>
+<dt>論文結果</dt><dd>篩出振幅 CV 趨勢（p = .002，q = .032）、相鄰振幅變異（p = .002，q = .032）、嘆息率（p = .001，q = .032）、呼吸速率趨勢（p = .001，q = .048）、靜止段水準與趨勢（p = .001，q = .048）及翻身後不規則比（p = .001，q = .048），並進一步以條件邏輯迴歸校正藥物與症狀</dd>
+<dt>章節與論文印刷頁碼</dt><dd>第三章第五節，第 36、38 頁；第四章第五節，第 75–76 頁</dd>
+<dt>相關表圖</dt><dd>表 3-3、表 4-11、圖 4-7　<a href="#image-fig-19">查看 表 4-11</a>、<a href="#image-fig-06">查看 圖 4-7</a></dd>
+</dl></article><div class="reminder"><h2>給實習生的一句提醒</h2><p>循環平移置換保護我們不被「時間自相關」騙到，但仍需像本論文一樣再接著跑校正藥物與當日症狀的條件邏輯迴歸，因為平移本身不會幫你控制共變項。</p></div></section><section id="figures"><h2>相關圖表</h2><div id="image-fig-19"><figure><a href="../assets/images/a19.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a19.png" width="1507" height="424" alt="論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。"></a><figcaption>論文原圖表：表 4-11，論文第 75 頁。原表節錄：選取部分欄位與前幾列，灰線表示省略的欄位。 <a href="../assets/images/a19.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div><div id="image-fig-06"><figure><a href="../assets/images/a6.png" target="_blank" rel="noopener" title="開啟原尺寸圖片"><img loading="eager" src="../assets/images/a6.png" width="3019" height="1443" alt="論文原圖表：圖 4-7，論文第 76 頁。原圖上半部：當夜水準的標準化差異；灰線下方接上原圖底部的欄位名稱。"></a><figcaption>論文原圖表：圖 4-7，論文第 76 頁。原圖上半部：當夜水準的標準化差異；灰線下方接上原圖底部的欄位名稱。 <a href="../assets/images/a6.png" target="_blank" rel="noopener">開啟原尺寸圖片</a></figcaption></figure></div></section><section id="video"><h2>解說影片</h2><article class="card video player" data-video="37"><h3>影片 37｜受試者內循環平移置換檢定（1,000 次）</h3><p>片長 1:26</p>
+<video controls playsinline preload="none" poster="../assets/posters/37.jpg" aria-label="受試者內循環平移置換檢定（1,000 次）">
+<source src="../media/videos/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4" type="video/mp4"></video>
+<div class="caption" aria-live="off">字幕會隨影片播放顯示</div>
+<div class="controls"><button type="button" data-sub aria-pressed="true">關閉字幕</button>
+<a href="../media/subtitles/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.srt" download>下載字幕檔（SRT）</a>
+<a href="../media/videos/37_%E5%8F%97%E8%A9%A6%E8%80%85%E5%85%A7%E5%BE%AA%E7%92%B0%E5%B9%B3%E7%A7%BB%E7%BD%AE%E6%8F%9B%E6%AA%A2%E5%AE%9A.mp4">開啟影片檔</a></div>
+<details><summary>閱讀這支影片的完整字幕</summary><p>這支短片介紹受試者內循環平移置換檢定。連續住院十幾二十天的資料，昨天和今天的狀態通常是連貫的。如果做置換檢定時直接把每一天完全打散亂排，會破壞時間序列原本的連貫結構，導致 p 值被低估。循環平移的巧思，是把同一位病人的時間軸頭尾相接成圓環，整條一起隨機滑動幾格。看這張圓環圖解：原本第 1 天到第 15 天的臨床事件是一整條連續的帶子。我們把這條帶子頭尾相接，隨機往右轉動 k 天，超過尾巴的自動繞回開頭。這樣一來，連續好幾天發作的聚落結構完全保留，但原本今晚床墊訊號對到明天發作的因果時間對齊被徹底切斷，重複一千次就能算出最嚴謹的置換 p 值。在這篇論文假設四的第八階段，作者在檢驗二十四項床墊特徵能否提前一到三天預警臨床事件時，全面採用一千次受試者內循環平移置換檢定。這樣既守住了每個病人內部連續住院日的時間結構，又能嚴格驗證預警訊號不是時間自相關造成的假象。</p></details>
+</article></section><div class="pager"><a class="button" href="../methods/090.html">← 上一個：90. 完整管線置換檢定</a><a class="button" href="../category-09.html">回到本類別</a><a class="button" href="../methods/092.html">下一個：92. 受試者區塊置換檢定 →</a></div></main>
+<footer>本網站整合統計方法清單、使用情境說明與解說影片。引用頁碼皆為論文印刷頁碼。倍靈指環是參照工具，多導睡眠檢查（PSG）是診斷黃金標準。</footer>
+<a class="top" href="#top">回到頁首</a>
+<script src="../assets/subtitles.js"></script><script src="../assets/site.js"></script>
+</body></html>
